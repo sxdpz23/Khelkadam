@@ -1,0 +1,770 @@
+[
+  {
+    "id": 1201,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Nouns",
+    "question": "Which word names a place?",
+    "options": [
+      "quickly",
+      "happy",
+      "market",
+      "jump"
+    ],
+    "correct_index": 2,
+    "hint": "Think of a place where people buy things.",
+    "source": "generated"
+  },
+  {
+    "id": 1202,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Verbs",
+    "question": "Which word tells what someone does?",
+    "options": [
+      "table",
+      "run",
+      "soft",
+      "green"
+    ],
+    "correct_index": 1,
+    "hint": "It is an action word.",
+    "source": "generated"
+  },
+  {
+    "id": 1203,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Adjectives",
+    "question": "Which word describes the mango in “a ripe mango”?",
+    "options": [
+      "ripe",
+      "a",
+      "and",
+      "mango"
+    ],
+    "correct_index": 0,
+    "hint": "Look for the word that tells what the mango is like.",
+    "source": "generated"
+  },
+  {
+    "id": 1204,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Articles",
+    "question": "Which indefinite article fits before “elephant”?",
+    "options": [
+      "an",
+      "a"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the first sound in elephant.",
+    "source": "generated"
+  },
+  {
+    "id": 1205,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Tenses",
+    "question": "Choose the word that completes the sentence: Yesterday, we __ to the park.",
+    "options": [
+      "go",
+      "going",
+      "goes",
+      "went"
+    ],
+    "correct_index": 3,
+    "hint": "Yesterday tells you the action is in the past.",
+    "source": "generated"
+  },
+  {
+    "id": 1206,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "Aarav and I made a kite. __ flew it together.",
+    "options": [
+      "It",
+      "We",
+      "She",
+      "He"
+    ],
+    "correct_index": 1,
+    "hint": "Choose a word that includes the speaker and Aarav.",
+    "source": "generated"
+  },
+  {
+    "id": 1207,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which sentence is a question?",
+    "options": [
+      "Here comes the bus!",
+      "The bus is red.",
+      "Where is the bus?",
+      "The bus is here."
+    ],
+    "correct_index": 2,
+    "hint": "Look for the sentence asking for information.",
+    "source": "generated"
+  },
+  {
+    "id": 1208,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Vocabulary",
+    "question": "What does “enormous” mean?",
+    "options": [
+      "very slow",
+      "very quiet",
+      "very small",
+      "very big"
+    ],
+    "correct_index": 3,
+    "hint": "Picture a whale beside a tiny fish.",
+    "source": "generated"
+  },
+  {
+    "id": 1209,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Tara carried an umbrella because clouds filled the sky. What weather did she expect?",
+    "options": [
+      "a clear dry day",
+      "rain",
+      "dry dusty winds",
+      "no change in the sky"
+    ],
+    "correct_index": 1,
+    "hint": "An umbrella can keep her dry.",
+    "source": "generated"
+  },
+  {
+    "id": 1210,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Alphabetical order",
+    "question": "Which word comes first in a dictionary?",
+    "options": [
+      "dog",
+      "apple",
+      "cat",
+      "ball"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the first letters.",
+    "source": "generated"
+  },
+  {
+    "id": 1211,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Nouns",
+    "question": "Which is a proper noun?",
+    "options": [
+      "river",
+      "Maharashtra",
+      "state",
+      "mountain"
+    ],
+    "correct_index": 1,
+    "hint": "A proper noun names a particular place or person.",
+    "source": "generated"
+  },
+  {
+    "id": 1212,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Nouns",
+    "question": "Which is a common noun in “Pune is a city”?",
+    "options": [
+      "city",
+      "Pune",
+      "is"
+    ],
+    "correct_index": 0,
+    "hint": "Look for a general name rather than a specific one.",
+    "source": "generated"
+  },
+  {
+    "id": 1213,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Nouns",
+    "question": "Which noun names a group of birds?",
+    "options": [
+      "flock",
+      "stack",
+      "bunch",
+      "herd"
+    ],
+    "correct_index": 0,
+    "hint": "Think of birds flying together.",
+    "source": "generated"
+  },
+  {
+    "id": 1214,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Nouns",
+    "question": "Choose a collective noun: a __ of keys.",
+    "options": [
+      "bunch",
+      "team",
+      "flock",
+      "herd"
+    ],
+    "correct_index": 0,
+    "hint": "Think of keys joined on one ring.",
+    "source": "generated"
+  },
+  {
+    "id": 1215,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Nouns",
+    "question": "Which word names a quality rather than a physical object?",
+    "options": [
+      "river",
+      "kindness",
+      "pencil",
+      "cupboard"
+    ],
+    "correct_index": 1,
+    "hint": "Some nouns name things you cannot hold.",
+    "source": "generated"
+  },
+  {
+    "id": 1216,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Nouns",
+    "question": "In “The children planted trees,” which noun names the people?",
+    "options": [
+      "trees",
+      "children",
+      "the",
+      "planted"
+    ],
+    "correct_index": 1,
+    "hint": "Ask who carried out the action.",
+    "source": "generated"
+  },
+  {
+    "id": 1217,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Plural nouns",
+    "question": "What is the plural of city?",
+    "options": [
+      "cityes",
+      "cities",
+      "citys"
+    ],
+    "correct_index": 1,
+    "hint": "The consonant before y changes how the plural is formed.",
+    "source": "generated"
+  },
+  {
+    "id": 1218,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Plural nouns",
+    "question": "What is the plural of leaf?",
+    "options": [
+      "leafs",
+      "leafes",
+      "leaves"
+    ],
+    "correct_index": 2,
+    "hint": "The ending changes before s is added.",
+    "source": "generated"
+  },
+  {
+    "id": 1219,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Plural nouns",
+    "question": "Which sentence uses the plural of mouse correctly?",
+    "options": [
+      "Two mouses hid in the box.",
+      "Two mices hid in the box.",
+      "Two mice hid in the box."
+    ],
+    "correct_index": 2,
+    "hint": "This noun has an irregular plural.",
+    "source": "generated"
+  },
+  {
+    "id": 1220,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Plural nouns",
+    "question": "What is the plural of tooth?",
+    "options": [
+      "teeths",
+      "teeth",
+      "tooths"
+    ],
+    "correct_index": 1,
+    "hint": "The vowel changes instead of adding s.",
+    "source": "generated"
+  },
+  {
+    "id": 1221,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Plural nouns",
+    "question": "Which noun stays the same for one and many?",
+    "options": [
+      "sheep",
+      "bus",
+      "box",
+      "child"
+    ],
+    "correct_index": 0,
+    "hint": "Try saying one and two before each word.",
+    "source": "generated"
+  },
+  {
+    "id": 1222,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Possession",
+    "question": "Which phrase means the bag belongs to one girl?",
+    "options": [
+      "the girl bag",
+      "the girl's bag",
+      "the girls bag"
+    ],
+    "correct_index": 1,
+    "hint": "An apostrophe can show ownership.",
+    "source": "generated"
+  },
+  {
+    "id": 1223,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Possession",
+    "question": "“The boys' bats” means the bats belong to __.",
+    "options": [
+      "nobody",
+      "more than one boy",
+      "one boy only"
+    ],
+    "correct_index": 1,
+    "hint": "Look at the apostrophe after the plural s.",
+    "source": "generated"
+  },
+  {
+    "id": 1224,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "Replace “Ravi and Sita” in “Ravi and Sita are reading.”",
+    "options": [
+      "They",
+      "She",
+      "It",
+      "He"
+    ],
+    "correct_index": 0,
+    "hint": "The replacement refers to two people.",
+    "source": "generated"
+  },
+  {
+    "id": 1225,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "Choose the correct word: Please give the pencil to __.",
+    "options": [
+      "my",
+      "I",
+      "me"
+    ],
+    "correct_index": 2,
+    "hint": "After to, use the form for the person receiving it.",
+    "source": "generated"
+  },
+  {
+    "id": 1226,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "Which word completes “This book is mine; that one is __”?",
+    "options": [
+      "your",
+      "yours",
+      "you"
+    ],
+    "correct_index": 1,
+    "hint": "The word must stand alone without a noun after it.",
+    "source": "generated"
+  },
+  {
+    "id": 1227,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "Which word refers to the speaker and other people?",
+    "options": [
+      "it",
+      "he",
+      "she",
+      "we"
+    ],
+    "correct_index": 3,
+    "hint": "The speaker is part of the group.",
+    "source": "generated"
+  },
+  {
+    "id": 1228,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "Choose the matching pair: I and __.",
+    "options": [
+      "me",
+      "them",
+      "her",
+      "him"
+    ],
+    "correct_index": 0,
+    "hint": "The two forms should refer to the same person.",
+    "source": "generated"
+  },
+  {
+    "id": 1229,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "In “The elephant waved its trunk,” what does its refer to?",
+    "options": [
+      "the elephant",
+      "the trunk",
+      "the reader"
+    ],
+    "correct_index": 0,
+    "hint": "Find the animal that owns the trunk.",
+    "source": "generated"
+  },
+  {
+    "id": 1230,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Verbs",
+    "question": "Which word is the verb in “Rain fills the pond”?",
+    "options": [
+      "pond",
+      "rain",
+      "fills",
+      "the"
+    ],
+    "correct_index": 2,
+    "hint": "Find the action in the sentence.",
+    "source": "generated"
+  },
+  {
+    "id": 1231,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Verbs",
+    "question": "Choose the correct verb: The girls __ every morning.",
+    "options": [
+      "walking",
+      "walk",
+      "walks"
+    ],
+    "correct_index": 1,
+    "hint": "A plural subject takes the matching present-tense form.",
+    "source": "generated"
+  },
+  {
+    "id": 1232,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Verbs",
+    "question": "Choose the correct verb: My brother __ cricket.",
+    "options": [
+      "playing",
+      "play",
+      "plays"
+    ],
+    "correct_index": 2,
+    "hint": "The subject is one person.",
+    "source": "generated"
+  },
+  {
+    "id": 1233,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Verbs",
+    "question": "Which sentence shows an action happening now?",
+    "options": [
+      "She is drawing.",
+      "She drew yesterday.",
+      "She will draw tomorrow."
+    ],
+    "correct_index": 0,
+    "hint": "Look for the form with is and an -ing word.",
+    "source": "generated"
+  },
+  {
+    "id": 1234,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Verbs",
+    "question": "Which word completes “They __ finished their work”?",
+    "options": [
+      "have",
+      "has",
+      "having"
+    ],
+    "correct_index": 0,
+    "hint": "Match the helping verb to they.",
+    "source": "generated"
+  },
+  {
+    "id": 1235,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Verbs",
+    "question": "Which sentence gives an instruction?",
+    "options": [
+      "Close the gate.",
+      "Is the gate open?",
+      "The gate is green."
+    ],
+    "correct_index": 0,
+    "hint": "Find the sentence telling someone what to do.",
+    "source": "generated"
+  },
+  {
+    "id": 1236,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Past tense",
+    "question": "What is the past tense of eat?",
+    "options": [
+      "eatened",
+      "eated",
+      "ate"
+    ],
+    "correct_index": 2,
+    "hint": "It is an irregular verb.",
+    "source": "generated"
+  },
+  {
+    "id": 1237,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Past tense",
+    "question": "Choose the past-tense sentence.",
+    "options": [
+      "We will play tomorrow.",
+      "We played yesterday.",
+      "We play daily."
+    ],
+    "correct_index": 1,
+    "hint": "Look for an action that has already happened.",
+    "source": "generated"
+  },
+  {
+    "id": 1238,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Past tense",
+    "question": "Complete: Last night, I __ a storybook.",
+    "options": [
+      "reads",
+      "reading",
+      "read"
+    ],
+    "correct_index": 2,
+    "hint": "The written form can stay the same even when its pronunciation changes.",
+    "source": "generated"
+  },
+  {
+    "id": 1239,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Past tense",
+    "question": "What is the past tense of carry?",
+    "options": [
+      "carried",
+      "carryed",
+      "carrys"
+    ],
+    "correct_index": 0,
+    "hint": "Change the final y before adding the ending.",
+    "source": "generated"
+  },
+  {
+    "id": 1240,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Past tense",
+    "question": "Complete: Yesterday, the wind __ strongly.",
+    "options": [
+      "blows",
+      "blew",
+      "blow"
+    ],
+    "correct_index": 1,
+    "hint": "Use the form for a finished action.",
+    "source": "generated"
+  },
+  {
+    "id": 1241,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Future tense",
+    "question": "Which sentence tells about the future?",
+    "options": [
+      "We visited Ajanta.",
+      "We will visit Ajanta.",
+      "We are at Ajanta now."
+    ],
+    "correct_index": 1,
+    "hint": "Look for an action that has not happened yet.",
+    "source": "generated"
+  },
+  {
+    "id": 1242,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Future tense",
+    "question": "Complete: Tomorrow, Meera __ her grandmother.",
+    "options": [
+      "called",
+      "calls yesterday",
+      "will call"
+    ],
+    "correct_index": 2,
+    "hint": "Tomorrow points to a later time.",
+    "source": "generated"
+  },
+  {
+    "id": 1243,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Tense consistency",
+    "question": "Choose the correct pair: Yesterday I __; today I __.",
+    "options": [
+      "walk; walked",
+      "walks; walking",
+      "walked; walk"
+    ],
+    "correct_index": 2,
+    "hint": "Match each verb to its time word.",
+    "source": "generated"
+  },
+  {
+    "id": 1244,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Adjectives",
+    "question": "In “three bright flowers,” which word describes colour or appearance?",
+    "options": [
+      "three",
+      "flowers",
+      "bright"
+    ],
+    "correct_index": 2,
+    "hint": "One word tells number; another tells what the flowers look like.",
+    "source": "generated"
+  },
+  {
+    "id": 1245,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Adjectives",
+    "question": "Which phrase describes size?",
+    "options": [
+      "a sweet mango",
+      "a red apple",
+      "a tiny ant"
+    ],
+    "correct_index": 2,
+    "hint": "Look for a word about how big something is.",
+    "source": "generated"
+  },
+  {
+    "id": 1246,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Adjectives",
+    "question": "Which is the correct comparison?",
+    "options": [
+      "tallest than",
+      "tall than",
+      "taller than"
+    ],
+    "correct_index": 2,
+    "hint": "Use the comparing form when speaking about two.",
+    "source": "generated"
+  },
+  {
+    "id": 1247,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Adjectives",
+    "question": "Of three runners, who is described as the fastest?",
+    "options": [
+      "all three must be equal",
+      "the one with the highest speed",
+      "the one with the lowest speed"
+    ],
+    "correct_index": 1,
+    "hint": "The -est form compares someone with a whole group.",
+    "source": "generated"
+  },
+  {
+    "id": 1248,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Adjectives",
+    "question": "Choose the correct word: This box is __ than that one.",
+    "options": [
+      "heaviest",
+      "heavier",
+      "heavy"
+    ],
+    "correct_index": 1,
+    "hint": "The word than signals a comparison of two.",
+    "source": "generated"
+  },
+  {
+    "id": 1249,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Adjectives",
+    "question": "What is the superlative form of good?",
+    "options": [
+      "better",
+      "goodest",
+      "best"
+    ],
+    "correct_index": 2,
+    "hint": "This describing word changes irregularly.",
+    "source": "generated"
+  },
+  {
+    "id": 1250,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Adverbs",
+    "question": "Which word tells how in “She spoke softly”?",
+    "options": [
+      "spoke",
+      "softly",
+      "she"
+    ],
+    "correct_index": 1,
+    "hint": "Ask in what manner she spoke.",
+    "source": "generated"
+  }
+]

@@ -1,0 +1,753 @@
+[
+  {
+    "id": 901,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Light",
+    "question": "Which material lets most visible light pass through clearly?",
+    "options": [
+      "wood",
+      "brick",
+      "clear glass"
+    ],
+    "correct_index": 2,
+    "hint": "You can see objects through it.",
+    "source": "generated"
+  },
+  {
+    "id": 902,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Light",
+    "question": "Why should you never stare directly at the Sun?",
+    "options": [
+      "it will become smaller",
+      "it will follow you home",
+      "its intense light can harm eyes"
+    ],
+    "correct_index": 2,
+    "hint": "Bright sunlight is not safe to look at directly.",
+    "source": "generated"
+  },
+  {
+    "id": 903,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sound",
+    "question": "How is sound made by a plucked guitar string?",
+    "options": [
+      "the string vibrates",
+      "the string turns into air",
+      "the string stops all movement"
+    ],
+    "correct_index": 0,
+    "hint": "Watch the string moving rapidly back and forth.",
+    "source": "generated"
+  },
+  {
+    "id": 904,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sound",
+    "question": "Why is very loud sound unpleasant or harmful?",
+    "options": [
+      "it adds vitamins",
+      "it makes ears stronger automatically",
+      "it can affect hearing"
+    ],
+    "correct_index": 2,
+    "hint": "Ears need protection from excessive noise.",
+    "source": "generated"
+  },
+  {
+    "id": 905,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which material is attracted by an ordinary magnet?",
+    "options": [
+      "wood",
+      "glass",
+      "iron"
+    ],
+    "correct_index": 2,
+    "hint": "Think of some metal nails, not every metal.",
+    "source": "generated"
+  },
+  {
+    "id": 906,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which property makes rubber useful for an elastic band?",
+    "options": [
+      "it is as brittle as glass",
+      "it dissolves instantly in air",
+      "it can stretch and return toward its shape"
+    ],
+    "correct_index": 2,
+    "hint": "Think of pulling and releasing it gently.",
+    "source": "generated"
+  },
+  {
+    "id": 907,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which object will usually float in water?",
+    "options": [
+      "a dry cork",
+      "a stone",
+      "a steel nail"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a light material used in floating stoppers.",
+    "source": "generated"
+  },
+  {
+    "id": 908,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "What happens to sugar stirred into warm water?",
+    "options": [
+      "it dissolves",
+      "it becomes sand",
+      "it turns into a stone"
+    ],
+    "correct_index": 0,
+    "hint": "It may no longer be visible but is still in the water.",
+    "source": "generated"
+  },
+  {
+    "id": 909,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which mixture can a sieve separate well?",
+    "options": [
+      "dry pebbles from fine sand",
+      "sugar dissolved in tea",
+      "dissolved salt from water"
+    ],
+    "correct_index": 0,
+    "hint": "The pieces must differ enough in size for the holes.",
+    "source": "generated"
+  },
+  {
+    "id": 910,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Why is a towel useful for drying a spill?",
+    "options": [
+      "it repels every liquid",
+      "its fibres absorb water",
+      "it makes water solid"
+    ],
+    "correct_index": 1,
+    "hint": "Think about water entering the cloth.",
+    "source": "generated"
+  },
+  {
+    "id": 911,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Which nutrient helps build and repair the body?",
+    "options": [
+      "only added colouring",
+      "protein",
+      "only salt"
+    ],
+    "correct_index": 1,
+    "hint": "Pulses, eggs and many other foods can provide it.",
+    "source": "generated"
+  },
+  {
+    "id": 912,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why does the body need food?",
+    "options": [
+      "only to fill plates",
+      "for energy, growth and repair",
+      "to avoid ever drinking"
+    ],
+    "correct_index": 1,
+    "hint": "Food supports several jobs in the body.",
+    "source": "generated"
+  },
+  {
+    "id": 913,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why is fibre in food useful?",
+    "options": [
+      "it helps normal movement of waste through the digestive system",
+      "it makes bones disappear",
+      "it replaces all water"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the path food takes through the body.",
+    "source": "generated"
+  },
+  {
+    "id": 914,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why should fruit and vegetables be washed with clean water before eating?",
+    "options": [
+      "to add sugar inside",
+      "to remove surface dirt",
+      "to make every seed grow"
+    ],
+    "correct_index": 1,
+    "hint": "Think about what may be on their surfaces.",
+    "source": "generated"
+  },
+  {
+    "id": 915,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why should food be stored as instructed and checked before eating?",
+    "options": [
+      "all food keeps forever in sunlight",
+      "food never changes",
+      "unsuitable storage can let it spoil"
+    ],
+    "correct_index": 2,
+    "hint": "Temperature and time can affect food.",
+    "source": "generated"
+  },
+  {
+    "id": 916,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why is regular sleep important?",
+    "options": [
+      "it replaces all meals",
+      "it stops the need for activity",
+      "it helps the body and mind rest"
+    ],
+    "correct_index": 2,
+    "hint": "Think about feeling refreshed and alert.",
+    "source": "generated"
+  },
+  {
+    "id": 917,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Which practice supports dental health?",
+    "options": [
+      "brushing regularly with suitable toothpaste",
+      "never cleaning teeth",
+      "using teeth to crack stones"
+    ],
+    "correct_index": 0,
+    "hint": "Teeth need routine cleaning and care.",
+    "source": "generated"
+  },
+  {
+    "id": 918,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "What is a sensible response if someone offers you an unknown pill?",
+    "options": [
+      "do not take it and tell a trusted adult",
+      "share it with friends",
+      "swallow it to find out"
+    ],
+    "correct_index": 0,
+    "hint": "Medicine should come through responsible adult guidance.",
+    "source": "generated"
+  },
+  {
+    "id": 919,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why should stagnant water in unused containers be removed safely?",
+    "options": [
+      "it always becomes milk",
+      "mosquitoes can breed there",
+      "it cannot hold living things"
+    ],
+    "correct_index": 1,
+    "hint": "Think about small insects developing in standing water.",
+    "source": "generated"
+  },
+  {
+    "id": 920,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Shelter",
+    "question": "Why do houses in rainy places often have sloping roofs?",
+    "options": [
+      "to help rainwater run off",
+      "to stop air moving",
+      "to store all rain above bedrooms"
+    ],
+    "correct_index": 0,
+    "hint": "Think about water flowing downhill.",
+    "source": "generated"
+  },
+  {
+    "id": 921,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Shelter",
+    "question": "Why do homes need ventilation?",
+    "options": [
+      "to remove the need for windows or doors",
+      "to keep every room sealed forever",
+      "to allow air exchange"
+    ],
+    "correct_index": 2,
+    "hint": "Fresh air should be able to circulate.",
+    "source": "generated"
+  },
+  {
+    "id": 922,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Shelter",
+    "question": "What is a key purpose of a house foundation?",
+    "options": [
+      "to support the building",
+      "to cook food",
+      "to decorate the curtains"
+    ],
+    "correct_index": 0,
+    "hint": "Think about the part beneath the structure.",
+    "source": "generated"
+  },
+  {
+    "id": 923,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Shelter",
+    "question": "Which home design can help in places that flood?",
+    "options": [
+      "blocking all drainage",
+      "raising living areas above expected floodwater",
+      "putting every room below ground"
+    ],
+    "correct_index": 1,
+    "hint": "Keep living spaces away from rising water.",
+    "source": "generated"
+  },
+  {
+    "id": 924,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Clothing",
+    "question": "Why is light, breathable clothing often comfortable in hot weather?",
+    "options": [
+      "it prevents all sweating",
+      "it makes the Sun cold",
+      "it allows air movement and sweat to evaporate"
+    ],
+    "correct_index": 2,
+    "hint": "Think about heat leaving the body.",
+    "source": "generated"
+  },
+  {
+    "id": 925,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Clothing",
+    "question": "Why are waterproof outer layers useful in rain?",
+    "options": [
+      "they help stop water reaching inner clothes",
+      "they produce heat without limit",
+      "they turn rain into snow"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a barrier against raindrops.",
+    "source": "generated"
+  },
+  {
+    "id": 926,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "What does recycling mean?",
+    "options": [
+      "burning all rubbish",
+      "processing waste materials into usable materials or products",
+      "dumping every item together"
+    ],
+    "correct_index": 1,
+    "hint": "Think of making materials useful again.",
+    "source": "generated"
+  },
+  {
+    "id": 927,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "Which is an example of reusing?",
+    "options": [
+      "using an empty clean jar to store buttons",
+      "throwing a jar into a river",
+      "smashing it for fun"
+    ],
+    "correct_index": 0,
+    "hint": "The same object gets another job.",
+    "source": "generated"
+  },
+  {
+    "id": 928,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "Why should waste be sorted according to local collection rules?",
+    "options": [
+      "different waste types need different handling",
+      "bins change waste into air instantly",
+      "every item is edible"
+    ],
+    "correct_index": 0,
+    "hint": "Sorting helps treatment and recovery.",
+    "source": "generated"
+  },
+  {
+    "id": 929,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "Why should used batteries be kept out of ordinary play materials?",
+    "options": [
+      "they are safe sweets",
+      "they improve soil automatically",
+      "they can contain harmful substances and need proper disposal"
+    ],
+    "correct_index": 2,
+    "hint": "Ask an adult to use the appropriate collection route.",
+    "source": "generated"
+  },
+  {
+    "id": 930,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "Why is compost useful in a garden?",
+    "options": [
+      "it makes plants plastic",
+      "it replaces all sunlight",
+      "it adds organic matter to soil"
+    ],
+    "correct_index": 2,
+    "hint": "Think of returning decayed plant material to the ground.",
+    "source": "generated"
+  },
+  {
+    "id": 931,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "What is a public place?",
+    "options": [
+      "a place shared for community use",
+      "a private diary",
+      "only one person's locked cupboard"
+    ],
+    "correct_index": 0,
+    "hint": "Think of parks, public roads and libraries.",
+    "source": "generated"
+  },
+  {
+    "id": 932,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Why should public property be cared for?",
+    "options": [
+      "breaking it helps everyone",
+      "nobody uses it",
+      "many people depend on it"
+    ],
+    "correct_index": 2,
+    "hint": "Shared resources serve the whole community.",
+    "source": "generated"
+  },
+  {
+    "id": 933,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Why is every useful kind of work worthy of respect?",
+    "options": [
+      "different workers meet important needs",
+      "manual work has no value",
+      "only office work matters"
+    ],
+    "correct_index": 0,
+    "hint": "Think about how communities depend on many skills.",
+    "source": "generated"
+  },
+  {
+    "id": 934,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "What does cooperation mean?",
+    "options": [
+      "keeping all resources for oneself",
+      "working together toward a goal",
+      "refusing every task"
+    ],
+    "correct_index": 1,
+    "hint": "Team members contribute and help one another.",
+    "source": "generated"
+  },
+  {
+    "id": 935,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "How can a neighbourhood support a person using a wheelchair?",
+    "options": [
+      "block every ramp",
+      "keep accessible paths clear",
+      "put steps at every entrance"
+    ],
+    "correct_index": 1,
+    "hint": "Think about routes the person can use independently.",
+    "source": "generated"
+  },
+  {
+    "id": 936,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Why is it useful to know local emergency helpers?",
+    "options": [
+      "to make emergencies happen",
+      "to replace all safety habits",
+      "to seek appropriate help when needed"
+    ],
+    "correct_index": 2,
+    "hint": "Knowing where help comes from supports preparedness.",
+    "source": "generated"
+  },
+  {
+    "id": 937,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "Why do people preserve historical monuments?",
+    "options": [
+      "they need to be broken to be remembered",
+      "they help us learn about the past",
+      "they make history disappear"
+    ],
+    "correct_index": 1,
+    "hint": "Old structures can hold evidence of earlier lives.",
+    "source": "generated"
+  },
+  {
+    "id": 938,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "Ajanta is especially known for ancient caves with __.",
+    "options": [
+      "underwater railways",
+      "modern airport runways",
+      "paintings and sculptures"
+    ],
+    "correct_index": 2,
+    "hint": "Think of art made inside rock-cut caves.",
+    "source": "generated"
+  },
+  {
+    "id": 939,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "Why should visitors avoid writing on monument walls?",
+    "options": [
+      "it repairs the stone",
+      "it helps every old painting",
+      "it damages shared heritage"
+    ],
+    "correct_index": 2,
+    "hint": "Leave historical surfaces unchanged for others.",
+    "source": "generated"
+  },
+  {
+    "id": 940,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "What does cultural diversity mean?",
+    "options": [
+      "only one language exists",
+      "everyone must dress identically",
+      "people have varied languages, customs and traditions"
+    ],
+    "correct_index": 2,
+    "hint": "Different ways of life can belong to one community.",
+    "source": "generated"
+  },
+  {
+    "id": 941,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "How can people show national unity while having different customs?",
+    "options": [
+      "refuse to speak across groups",
+      "respect one another and work together",
+      "insist every custom disappear"
+    ],
+    "correct_index": 1,
+    "hint": "Shared belonging does not require identical habits.",
+    "source": "generated"
+  },
+  {
+    "id": 942,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Geography",
+    "question": "What does a map help us understand?",
+    "options": [
+      "only the taste of food",
+      "locations and routes",
+      "how loud a song is"
+    ],
+    "correct_index": 1,
+    "hint": "It shows places using symbols and positions.",
+    "source": "generated"
+  },
+  {
+    "id": 943,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Geography",
+    "question": "What does a map key explain?",
+    "options": [
+      "the map's weight",
+      "the meaning of its symbols",
+      "the lock on a classroom"
+    ],
+    "correct_index": 1,
+    "hint": "Small signs stand for features on the map.",
+    "source": "generated"
+  },
+  {
+    "id": 944,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Geography",
+    "question": "On most simple maps, which direction is shown at the top when north is upward?",
+    "options": [
+      "south",
+      "west",
+      "north"
+    ],
+    "correct_index": 2,
+    "hint": "Check the direction arrow before reading the map.",
+    "source": "generated"
+  },
+  {
+    "id": 945,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Geography",
+    "question": "What is a district?",
+    "options": [
+      "an administrative area within a state",
+      "a type of fruit",
+      "one room in a house"
+    ],
+    "correct_index": 0,
+    "hint": "States are divided into smaller areas for administration.",
+    "source": "generated"
+  },
+  {
+    "id": 946,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Geography",
+    "question": "Which city is the capital of Maharashtra?",
+    "options": [
+      "Kolkata",
+      "Mumbai",
+      "Chennai",
+      "Jaipur"
+    ],
+    "correct_index": 1,
+    "hint": "Think of Maharashtra's major city on the western coast.",
+    "source": "generated"
+  },
+  {
+    "id": 947,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Occupations",
+    "question": "Which worker designs buildings and plans their spaces?",
+    "options": [
+      "singer",
+      "fisherman",
+      "architect"
+    ],
+    "correct_index": 2,
+    "hint": "Think of drawing plans before construction.",
+    "source": "generated"
+  },
+  {
+    "id": 948,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Occupations",
+    "question": "Which worker repairs electrical systems?",
+    "options": [
+      "electrician",
+      "tailor",
+      "potter"
+    ],
+    "correct_index": 0,
+    "hint": "This work requires training to handle electricity safely.",
+    "source": "generated"
+  },
+  {
+    "id": 949,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Occupations",
+    "question": "Which occupation involves catching or farming fish?",
+    "options": [
+      "carpentry",
+      "weaving",
+      "fisheries work"
+    ],
+    "correct_index": 2,
+    "hint": "Think about food supplied from water.",
+    "source": "generated"
+  },
+  {
+    "id": 950,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Occupations",
+    "question": "Why are safety tools important in skilled work?",
+    "options": [
+      "they remove the need to learn",
+      "they are only decorations",
+      "they help reduce injuries"
+    ],
+    "correct_index": 2,
+    "hint": "Tools should be chosen for the task and its risks.",
+    "source": "generated"
+  }
+]

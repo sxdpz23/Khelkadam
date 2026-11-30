@@ -1,0 +1,43 @@
+{
+  "records": 1500,
+  "by_age": {
+    "3-5": 500,
+    "6-7": 500,
+    "8-9": 500
+  },
+  "per_age_subjects": {
+    "Math": 200,
+    "Language/English": 120,
+    "EVS/General Awareness": 110,
+    "Logic": 70
+  },
+  "exact_duplicate_prompts": 0,
+  "all_schema_checks": "pass",
+  "all_pdf_content_checks": "pass",
+  "thirty_batches_of_fifty": "pass",
+  "question_blocks_kept_on_one_page": "pass",
+  "pdf_pages": 325,
+  "option_counts": {
+    "4": 438,
+    "2": 134,
+    "3": 928
+  },
+  "answer_positions": {
+    "2": 395,
+    "0": 498,
+    "3": 124,
+    "1": 483
+  },
+  "source_counts": {
+    "html_existing": 16,
+    "generated": 1484
+  },
+  "age_start_pages": {
+    "3-5": 2,
+    "6-7": 104,
+    "8-9": 212
+  },
+  "json_sha256": "421fcba7d6faa096ad7d0379af8b7c8b3d33d2c94bc7323735c136d5756f01b6",
+  "pdf_sha256": "efffe6c4370b39ff90e2f05e482bba84d16e1b37b6d2b9dea89780e3934dc252",
+  "note": "Structural and text-presence checks complement, not replace, editorial and visual review."
+}

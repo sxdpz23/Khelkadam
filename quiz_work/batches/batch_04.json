@@ -1,0 +1,771 @@
+[
+  {
+    "id": 151,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "There are 3 plates with 2 laddus on each plate. How many laddus are there?",
+    "options": [
+      "9",
+      "8",
+      "5",
+      "6"
+    ],
+    "correct_index": 3,
+    "hint": "Count two for each plate.",
+    "source": "generated"
+  },
+  {
+    "id": 152,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Spelling",
+    "question": "Which spelling names a small animal that says woof?",
+    "options": [
+      "dog",
+      "god",
+      "ogd",
+      "dgo"
+    ],
+    "correct_index": 0,
+    "hint": "The word starts with d and ends with g.",
+    "source": "generated"
+  },
+  {
+    "id": 153,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Word meaning",
+    "question": "Which word means the opposite of noisy?",
+    "options": [
+      "loud",
+      "bright",
+      "quiet",
+      "fast"
+    ],
+    "correct_index": 2,
+    "hint": "Think of a library where people speak softly.",
+    "source": "generated"
+  },
+  {
+    "id": 154,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Which word rhymes with cake?",
+    "options": [
+      "look",
+      "lick",
+      "lake",
+      "cook"
+    ],
+    "correct_index": 2,
+    "hint": "Listen to the ending sound.",
+    "source": "generated"
+  },
+  {
+    "id": 155,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Alphabet",
+    "question": "Which letter comes before P?",
+    "options": [
+      "Q",
+      "N",
+      "O",
+      "R"
+    ],
+    "correct_index": 2,
+    "hint": "Say the alphabet ending at P.",
+    "source": "generated"
+  },
+  {
+    "id": 156,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentences",
+    "question": "Choose the word that completes the sentence: The baby is __.",
+    "options": [
+      "sleeping",
+      "sleeps",
+      "slept",
+      "sleep"
+    ],
+    "correct_index": 0,
+    "hint": "The word follows “is”.",
+    "source": "generated"
+  },
+  {
+    "id": 157,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names an animal?",
+    "options": [
+      "rabbit",
+      "run",
+      "read",
+      "round"
+    ],
+    "correct_index": 0,
+    "hint": "Look for a living creature rather than an action or a describing word.",
+    "source": "generated"
+  },
+  {
+    "id": 158,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word tells an action?",
+    "options": [
+      "soft",
+      "chair",
+      "yellow",
+      "dance"
+    ],
+    "correct_index": 3,
+    "hint": "Find something a person can do, not a thing or a description.",
+    "source": "generated"
+  },
+  {
+    "id": 159,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Amit put on boots because it was raining. Why did he wear them?",
+    "options": [
+      "to help him fly",
+      "to keep his feet dry",
+      "to sleep",
+      "to eat lunch"
+    ],
+    "correct_index": 1,
+    "hint": "Think about what rain makes wet.",
+    "source": "generated"
+  },
+  {
+    "id": 160,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Polite words",
+    "question": "You accidentally bump into a friend. What can you say?",
+    "options": [
+      "Happy birthday",
+      "Sorry",
+      "Good night",
+      "Welcome home"
+    ],
+    "correct_index": 1,
+    "hint": "Choose words that acknowledge the accident.",
+    "source": "generated"
+  },
+  {
+    "id": 161,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "Which word means more than one tree?",
+    "options": [
+      "treeing",
+      "treed",
+      "tree",
+      "trees"
+    ],
+    "correct_index": 3,
+    "hint": "Many naming words add s.",
+    "source": "generated"
+  },
+  {
+    "id": 162,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Why should we handle a rose stem carefully?",
+    "options": [
+      "it has sharp glass inside",
+      "it is always boiling hot",
+      "it may have sharp prickles"
+    ],
+    "correct_index": 2,
+    "hint": "Look closely at the stem before touching it.",
+    "source": "generated"
+  },
+  {
+    "id": 163,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal lives in water?",
+    "options": [
+      "fish",
+      "camel",
+      "monkey",
+      "goat"
+    ],
+    "correct_index": 0,
+    "hint": "It swims using fins.",
+    "source": "generated"
+  },
+  {
+    "id": 164,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Senses",
+    "question": "Which parts close quickly to protect your eyes when dust comes near?",
+    "options": [
+      "heels",
+      "elbows",
+      "kneecaps",
+      "eyelids"
+    ],
+    "correct_index": 3,
+    "hint": "Think about what moves when you blink.",
+    "source": "generated"
+  },
+  {
+    "id": 165,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "What should you do if you are lost in a crowded place?",
+    "options": [
+      "hide in traffic",
+      "ask a trusted adult or uniformed helper for help",
+      "run across the road",
+      "go away with a stranger"
+    ],
+    "correct_index": 1,
+    "hint": "Look for someone who can help you contact your family.",
+    "source": "generated"
+  },
+  {
+    "id": 166,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Who is your mother’s mother?",
+    "options": [
+      "aunt",
+      "grandmother",
+      "sister",
+      "daughter"
+    ],
+    "correct_index": 1,
+    "hint": "She is one of your grandparents.",
+    "source": "generated"
+  },
+  {
+    "id": 167,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Where should a banana peel go?",
+    "options": [
+      "a suitable food-waste bin",
+      "the middle of the road",
+      "a classroom desk",
+      "a river"
+    ],
+    "correct_index": 0,
+    "hint": "Put waste in an appropriate bin.",
+    "source": "generated"
+  },
+  {
+    "id": 168,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Clothing",
+    "question": "Why should wet clothes be dried before storing them in a cupboard?",
+    "options": [
+      "damp clothes can develop an unpleasant smell and mould",
+      "cupboards need wet clothes to grow",
+      "water makes clothes turn to metal"
+    ],
+    "correct_index": 0,
+    "hint": "Stored clothes should be clean and dry.",
+    "source": "generated"
+  },
+  {
+    "id": 169,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which transport can carry people across a river where there is no bridge?",
+    "options": [
+      "train on ordinary land tracks",
+      "ferry",
+      "bicycle without a bridge"
+    ],
+    "correct_index": 1,
+    "hint": "Choose transport designed to float on water.",
+    "source": "generated"
+  },
+  {
+    "id": 170,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which drink is best for quenching thirst during the day?",
+    "options": [
+      "clean water",
+      "paint",
+      "ink",
+      "soapy water"
+    ],
+    "correct_index": 0,
+    "hint": "Choose something safe to drink.",
+    "source": "generated"
+  },
+  {
+    "id": 171,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Day and night",
+    "question": "Why might an adult choose to walk a short distance instead of driving?",
+    "options": [
+      "walking creates more car smoke",
+      "walking uses no vehicle fuel and provides activity",
+      "cars cannot travel short distances"
+    ],
+    "correct_index": 1,
+    "hint": "Think about movement and pollution.",
+    "source": "generated"
+  },
+  {
+    "id": 172,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "A pattern should alternate red and blue. Find the error: red, blue, red, red, red, blue.",
+    "options": [
+      "the fourth colour should be blue",
+      "the second colour should be red",
+      "the first colour should be blue"
+    ],
+    "correct_index": 0,
+    "hint": "Check each position against the repeating pair.",
+    "source": "generated"
+  },
+  {
+    "id": 173,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Odd one out",
+    "question": "Which does not belong with the others?",
+    "options": [
+      "eraser",
+      "banana",
+      "ruler",
+      "pencil"
+    ],
+    "correct_index": 1,
+    "hint": "Three are used for schoolwork.",
+    "source": "generated"
+  },
+  {
+    "id": 174,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sequences",
+    "question": "Why is an orange peel usually put in a suitable food-waste bin rather than left on a path?",
+    "options": [
+      "someone could slip on it",
+      "paths need peels to stay clean",
+      "it will turn into a road sign"
+    ],
+    "correct_index": 0,
+    "hint": "Think about a person stepping on the peel.",
+    "source": "generated"
+  },
+  {
+    "id": 175,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which object goes with writing on a blackboard?",
+    "options": [
+      "soap",
+      "fork",
+      "chalk",
+      "pillow"
+    ],
+    "correct_index": 2,
+    "hint": "Teachers can make marks with it.",
+    "source": "generated"
+  },
+  {
+    "id": 176,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What is missing: 11, 13, 15, __, 19?",
+    "options": [
+      "18",
+      "16",
+      "20",
+      "17"
+    ],
+    "correct_index": 3,
+    "hint": "Count forward by twos.",
+    "source": "generated"
+  },
+  {
+    "id": 177,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Classification",
+    "question": "Which group contains only fruits?",
+    "options": [
+      "apple, chair, mango",
+      "apple, mango, banana",
+      "banana, shoe, apple",
+      "spoon, mango, cup"
+    ],
+    "correct_index": 1,
+    "hint": "All the items should be foods that grow on plants.",
+    "source": "generated"
+  },
+  {
+    "id": 178,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Direction",
+    "question": "A ball rolls into a box. Where is it now?",
+    "options": [
+      "under the floor",
+      "above the box",
+      "inside the box",
+      "behind the Sun"
+    ],
+    "correct_index": 2,
+    "hint": "Think about the word “into”.",
+    "source": "generated"
+  },
+  {
+    "id": 179,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Reasoning",
+    "question": "All three cups are empty. Is there water in any of the cups?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 1,
+    "hint": "What does empty mean?",
+    "source": "generated"
+  },
+  {
+    "id": 180,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Comparisons",
+    "question": "A ribbon is longer than a string. Which is shorter?",
+    "options": [
+      "string",
+      "ribbon"
+    ],
+    "correct_index": 0,
+    "hint": "Compare the two lengths.",
+    "source": "generated"
+  },
+  {
+    "id": 181,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sequences",
+    "question": "To write your name on a blank card, what must you do first?",
+    "options": [
+      "read the name you wrote",
+      "put the finished card away",
+      "pick up a pencil",
+      "erase the name you wrote"
+    ],
+    "correct_index": 2,
+    "hint": "You need something to write with.",
+    "source": "generated"
+  },
+  {
+    "id": 182,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Letter shapes",
+    "question": "Which letter has a round loop and a short tail: O or Q?",
+    "options": [
+      "O",
+      "Q"
+    ],
+    "correct_index": 1,
+    "hint": "Look for the extra little stroke.",
+    "source": "generated"
+  },
+  {
+    "id": 183,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Capital letters",
+    "question": "Which is the capital letter for m?",
+    "options": [
+      "N",
+      "W",
+      "M"
+    ],
+    "correct_index": 2,
+    "hint": "Match the small letter to its big partner.",
+    "source": "generated"
+  },
+  {
+    "id": 184,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Letter recognition",
+    "question": "Find the letter in this group.",
+    "options": [
+      "R",
+      "8",
+      "4"
+    ],
+    "correct_index": 0,
+    "hint": "Two are numbers, and one belongs in the alphabet.",
+    "source": "generated"
+  },
+  {
+    "id": 185,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Letter matching",
+    "question": "Which pair shows the same letter, big and small?",
+    "options": [
+      "T and l",
+      "T and f",
+      "T and t"
+    ],
+    "correct_index": 2,
+    "hint": "Say each letter name aloud.",
+    "source": "generated"
+  },
+  {
+    "id": 186,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Alphabet start",
+    "question": "What is the first letter of the alphabet?",
+    "options": [
+      "A",
+      "Z",
+      "D"
+    ],
+    "correct_index": 0,
+    "hint": "Start the alphabet song.",
+    "source": "generated"
+  },
+  {
+    "id": 187,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Alphabet end",
+    "question": "Which letter ends the alphabet?",
+    "options": [
+      "A",
+      "X",
+      "Z"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the very last sound in the alphabet song.",
+    "source": "generated"
+  },
+  {
+    "id": 188,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Letter order",
+    "question": "What is missing: D, E, __, G?",
+    "options": [
+      "J",
+      "F",
+      "H"
+    ],
+    "correct_index": 1,
+    "hint": "Say these letter names slowly in order.",
+    "source": "generated"
+  },
+  {
+    "id": 189,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Letter order",
+    "question": "Which pair is in alphabet order?",
+    "options": [
+      "M, L",
+      "L, M"
+    ],
+    "correct_index": 1,
+    "hint": "Sing the part after K.",
+    "source": "generated"
+  },
+  {
+    "id": 190,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which word starts with the b sound?",
+    "options": [
+      "ball",
+      "goat",
+      "fish"
+    ],
+    "correct_index": 0,
+    "hint": "Say the words and listen at the start.",
+    "source": "generated"
+  },
+  {
+    "id": 191,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which starts like moon?",
+    "options": [
+      "net",
+      "mat",
+      "top"
+    ],
+    "correct_index": 1,
+    "hint": "Listen to the sound made with your lips together.",
+    "source": "generated"
+  },
+  {
+    "id": 192,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which starts with the same sound as pig?",
+    "options": [
+      "hat",
+      "pot",
+      "log"
+    ],
+    "correct_index": 1,
+    "hint": "Stretch the first sound of pig.",
+    "source": "generated"
+  },
+  {
+    "id": 193,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which word starts with t?",
+    "options": [
+      "toy",
+      "boy",
+      "joy"
+    ],
+    "correct_index": 0,
+    "hint": "Say each word slowly.",
+    "source": "generated"
+  },
+  {
+    "id": 194,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which starts like dog?",
+    "options": [
+      "doll",
+      "kite",
+      "bell"
+    ],
+    "correct_index": 0,
+    "hint": "Listen only to the beginning sound.",
+    "source": "generated"
+  },
+  {
+    "id": 195,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "What sound starts the word fan?",
+    "options": [
+      "s",
+      "m",
+      "f"
+    ],
+    "correct_index": 2,
+    "hint": "Blow gently as you say the start of fan.",
+    "source": "generated"
+  },
+  {
+    "id": 196,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which starts like nest?",
+    "options": [
+      "nose",
+      "rose",
+      "toes"
+    ],
+    "correct_index": 0,
+    "hint": "Compare the first sound, not the last.",
+    "source": "generated"
+  },
+  {
+    "id": 197,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which word begins with h?",
+    "options": [
+      "den",
+      "pen",
+      "hen"
+    ],
+    "correct_index": 2,
+    "hint": "Say the word with a soft breath at the start.",
+    "source": "generated"
+  },
+  {
+    "id": 198,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which begins like goat?",
+    "options": [
+      "late",
+      "date",
+      "gate"
+    ],
+    "correct_index": 2,
+    "hint": "Listen to how goat begins.",
+    "source": "generated"
+  },
+  {
+    "id": 199,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which starts with the l sound?",
+    "options": [
+      "leaf",
+      "seed",
+      "bead"
+    ],
+    "correct_index": 0,
+    "hint": "Say each word and listen at the start.",
+    "source": "generated"
+  },
+  {
+    "id": 200,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Initial sounds",
+    "question": "Which begins like van?",
+    "options": [
+      "vest",
+      "nest",
+      "best"
+    ],
+    "correct_index": 0,
+    "hint": "Notice the buzzing sound at the start of van.",
+    "source": "generated"
+  }
+]

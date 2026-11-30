@@ -1,0 +1,749 @@
+[
+  {
+    "id": 751,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Which word does not rhyme with ring?",
+    "options": [
+      "wing",
+      "rain",
+      "sing"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the ending sounds.",
+    "source": "generated"
+  },
+  {
+    "id": 752,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Choose the rhyming pair.",
+    "options": [
+      "moon and spoon",
+      "moon and man",
+      "spoon and spin"
+    ],
+    "correct_index": 0,
+    "hint": "Say both words in each pair aloud.",
+    "source": "generated"
+  },
+  {
+    "id": 753,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Complete the rhyme: A goat wore a __.",
+    "options": [
+      "scarf",
+      "coat",
+      "cap"
+    ],
+    "correct_index": 1,
+    "hint": "Match the sound at the end of goat.",
+    "source": "generated"
+  },
+  {
+    "id": 754,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Which word rhymes with play?",
+    "options": [
+      "pie",
+      "pea",
+      "day"
+    ],
+    "correct_index": 2,
+    "hint": "Listen to the vowel sound at the end.",
+    "source": "generated"
+  },
+  {
+    "id": 755,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of early?",
+    "options": [
+      "soon",
+      "first",
+      "late"
+    ],
+    "correct_index": 2,
+    "hint": "Think about arriving after the expected time.",
+    "source": "generated"
+  },
+  {
+    "id": 756,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of near?",
+    "options": [
+      "far",
+      "close",
+      "beside"
+    ],
+    "correct_index": 0,
+    "hint": "Think of something a long distance away.",
+    "source": "generated"
+  },
+  {
+    "id": 757,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "Which word means the opposite of heavy?",
+    "options": [
+      "light",
+      "large",
+      "hard"
+    ],
+    "correct_index": 0,
+    "hint": "Think about how easy an object is to lift.",
+    "source": "generated"
+  },
+  {
+    "id": 758,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of smooth?",
+    "options": [
+      "bright",
+      "rough",
+      "round"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a bumpy surface.",
+    "source": "generated"
+  },
+  {
+    "id": 759,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "Choose the opposite of begin.",
+    "options": [
+      "finish",
+      "start",
+      "open"
+    ],
+    "correct_index": 0,
+    "hint": "Think of reaching the end of a task.",
+    "source": "generated"
+  },
+  {
+    "id": 760,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of above?",
+    "options": [
+      "beside",
+      "below",
+      "inside"
+    ],
+    "correct_index": 1,
+    "hint": "Picture one shelf higher than another.",
+    "source": "generated"
+  },
+  {
+    "id": 761,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Similar meanings",
+    "question": "Which word means almost the same as glad?",
+    "options": [
+      "angry",
+      "tired",
+      "happy"
+    ],
+    "correct_index": 2,
+    "hint": "Think of a pleased feeling.",
+    "source": "generated"
+  },
+  {
+    "id": 762,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Similar meanings",
+    "question": "Which word means very small?",
+    "options": [
+      "huge",
+      "wide",
+      "tiny"
+    ],
+    "correct_index": 2,
+    "hint": "Imagine something smaller than your fingernail.",
+    "source": "generated"
+  },
+  {
+    "id": 763,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Similar meanings",
+    "question": "Which word means almost the same as quick?",
+    "options": [
+      "slow",
+      "fast",
+      "still"
+    ],
+    "correct_index": 1,
+    "hint": "Think about moving without taking much time.",
+    "source": "generated"
+  },
+  {
+    "id": 764,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Similar meanings",
+    "question": "What does neat mean in “a neat desk”?",
+    "options": [
+      "noisy",
+      "broken",
+      "tidy"
+    ],
+    "correct_index": 2,
+    "hint": "Think of things put in their proper places.",
+    "source": "generated"
+  },
+  {
+    "id": 765,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names a thing in “The boy kicks a ball”?",
+    "options": [
+      "kicks",
+      "ball",
+      "a"
+    ],
+    "correct_index": 1,
+    "hint": "Find an object you can touch.",
+    "source": "generated"
+  },
+  {
+    "id": 766,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names a person in “The baker kneads dough”?",
+    "options": [
+      "baker",
+      "kneads",
+      "dough"
+    ],
+    "correct_index": 0,
+    "hint": "Find who is doing the action.",
+    "source": "generated"
+  },
+  {
+    "id": 767,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which is a name that needs a capital letter?",
+    "options": [
+      "Mira",
+      "table",
+      "garden"
+    ],
+    "correct_index": 0,
+    "hint": "A person's own name begins with a capital.",
+    "source": "generated"
+  },
+  {
+    "id": 768,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names a place to borrow books?",
+    "options": [
+      "bakery",
+      "garage",
+      "library"
+    ],
+    "correct_index": 2,
+    "hint": "Think about shelves of books for readers.",
+    "source": "generated"
+  },
+  {
+    "id": 769,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Choose the action in “The fish swims fast.”",
+    "options": [
+      "fast",
+      "swims",
+      "fish"
+    ],
+    "correct_index": 1,
+    "hint": "Ask what the fish does.",
+    "source": "generated"
+  },
+  {
+    "id": 770,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word completes “Birds __ nests”?",
+    "options": [
+      "round",
+      "build",
+      "blue"
+    ],
+    "correct_index": 1,
+    "hint": "Choose an action, not a colour or shape.",
+    "source": "generated"
+  },
+  {
+    "id": 771,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which action can a gardener do to dry soil?",
+    "options": [
+      "wear it",
+      "read it",
+      "water it"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what plants need.",
+    "source": "generated"
+  },
+  {
+    "id": 772,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes the bag in “a heavy bag”?",
+    "options": [
+      "a",
+      "heavy",
+      "bag"
+    ],
+    "correct_index": 1,
+    "hint": "Find the word telling what the bag is like.",
+    "source": "generated"
+  },
+  {
+    "id": 773,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes how a ripe banana may taste?",
+    "options": [
+      "sweet",
+      "noisy",
+      "sharp"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a word about taste.",
+    "source": "generated"
+  },
+  {
+    "id": 774,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Complete: The giraffe has a __ neck.",
+    "options": [
+      "loud",
+      "long",
+      "sour"
+    ],
+    "correct_index": 1,
+    "hint": "Think about its shape and size.",
+    "source": "generated"
+  },
+  {
+    "id": 775,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes a sound?",
+    "options": [
+      "smooth",
+      "loud",
+      "green"
+    ],
+    "correct_index": 1,
+    "hint": "Think of something your ears notice.",
+    "source": "generated"
+  },
+  {
+    "id": 776,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "What do we call more than one bus?",
+    "options": [
+      "buses",
+      "busies",
+      "buss"
+    ],
+    "correct_index": 0,
+    "hint": "Words ending in s often add es.",
+    "source": "generated"
+  },
+  {
+    "id": 777,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "What is the plural of box?",
+    "options": [
+      "boxies",
+      "boxs",
+      "boxes"
+    ],
+    "correct_index": 2,
+    "hint": "The ending needs an extra syllable.",
+    "source": "generated"
+  },
+  {
+    "id": 778,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "One child, two __.",
+    "options": [
+      "childes",
+      "childs",
+      "children"
+    ],
+    "correct_index": 2,
+    "hint": "This word does not simply add s.",
+    "source": "generated"
+  },
+  {
+    "id": 779,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "One foot, two __.",
+    "options": [
+      "feet",
+      "feets",
+      "foots"
+    ],
+    "correct_index": 0,
+    "hint": "The vowel changes in the plural.",
+    "source": "generated"
+  },
+  {
+    "id": 780,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "Which word is singular?",
+    "options": [
+      "leaves",
+      "branches",
+      "leaf"
+    ],
+    "correct_index": 2,
+    "hint": "Singular means just one.",
+    "source": "generated"
+  },
+  {
+    "id": 781,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "The puppy is asleep. __ is on the mat.",
+    "options": [
+      "It",
+      "They",
+      "We"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a word for one animal here.",
+    "source": "generated"
+  },
+  {
+    "id": 782,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "Sam and Ben are brothers. __ play together.",
+    "options": [
+      "They",
+      "It",
+      "He"
+    ],
+    "correct_index": 0,
+    "hint": "The word must refer to both boys.",
+    "source": "generated"
+  },
+  {
+    "id": 783,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "I am speaking to you. Which word means the person I am speaking to?",
+    "options": [
+      "he",
+      "they",
+      "you"
+    ],
+    "correct_index": 2,
+    "hint": "Think of how we address someone directly.",
+    "source": "generated"
+  },
+  {
+    "id": 784,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "“My name is Asha. __ like drawing.”",
+    "options": [
+      "They",
+      "I",
+      "She"
+    ],
+    "correct_index": 1,
+    "hint": "Asha is talking about herself.",
+    "source": "generated"
+  },
+  {
+    "id": 785,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Articles",
+    "question": "Choose a or an: __ apple.",
+    "options": [
+      "an",
+      "a"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the first sound of apple.",
+    "source": "generated"
+  },
+  {
+    "id": 786,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Articles",
+    "question": "Choose a or an: __ rabbit.",
+    "options": [
+      "a",
+      "an"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the consonant sound at the start.",
+    "source": "generated"
+  },
+  {
+    "id": 787,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Articles",
+    "question": "Choose a or an: __ umbrella.",
+    "options": [
+      "an",
+      "a"
+    ],
+    "correct_index": 0,
+    "hint": "Say umbrella and listen to its opening sound.",
+    "source": "generated"
+  },
+  {
+    "id": 788,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "The shoes are beneath the bed. Which word means beneath?",
+    "options": [
+      "over",
+      "beside",
+      "under"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the space below the bed.",
+    "source": "generated"
+  },
+  {
+    "id": 789,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "The book is __ the table, resting on its top.",
+    "options": [
+      "on",
+      "under",
+      "behind"
+    ],
+    "correct_index": 0,
+    "hint": "It touches the table's upper surface.",
+    "source": "generated"
+  },
+  {
+    "id": 790,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "The ball is __ the box; you must open it to take the ball out.",
+    "options": [
+      "in",
+      "beside",
+      "above"
+    ],
+    "correct_index": 0,
+    "hint": "The ball is enclosed by the box.",
+    "source": "generated"
+  },
+  {
+    "id": 791,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "A boy stands between two trees. Where is he?",
+    "options": [
+      "inside a tree",
+      "in the space separating them",
+      "above both trees"
+    ],
+    "correct_index": 1,
+    "hint": "Think of one tree on each side.",
+    "source": "generated"
+  },
+  {
+    "id": 792,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Which is a complete sentence?",
+    "options": [
+      "Under the tree",
+      "The dog runs.",
+      "The brown dog"
+    ],
+    "correct_index": 1,
+    "hint": "A complete sentence tells a whole idea.",
+    "source": "generated"
+  },
+  {
+    "id": 793,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Choose the correct order.",
+    "options": [
+      "Like we mangoes.",
+      "We like mangoes.",
+      "Mangoes we like the."
+    ],
+    "correct_index": 1,
+    "hint": "Start with who, then what they do.",
+    "source": "generated"
+  },
+  {
+    "id": 794,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Which word completes “She __ a red bag”?",
+    "options": [
+      "have",
+      "having",
+      "has"
+    ],
+    "correct_index": 2,
+    "hint": "Choose the form used with she.",
+    "source": "generated"
+  },
+  {
+    "id": 795,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Which word completes “They __ happy”?",
+    "options": [
+      "are",
+      "am",
+      "is"
+    ],
+    "correct_index": 0,
+    "hint": "The sentence talks about more than one person.",
+    "source": "generated"
+  },
+  {
+    "id": 796,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Which word completes “I __ ready”?",
+    "options": [
+      "is",
+      "am",
+      "are"
+    ],
+    "correct_index": 1,
+    "hint": "Choose the form used with I.",
+    "source": "generated"
+  },
+  {
+    "id": 797,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which sentence begins correctly?",
+    "options": [
+      "my dog is small.",
+      "mY dog is small.",
+      "My dog is small."
+    ],
+    "correct_index": 2,
+    "hint": "The first letter of a sentence is capitalized.",
+    "source": "generated"
+  },
+  {
+    "id": 798,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which mark separates items in “pens, books and rulers”?",
+    "options": [
+      "full stop",
+      "question mark",
+      "comma"
+    ],
+    "correct_index": 2,
+    "hint": "Look at the mark after pens.",
+    "source": "generated"
+  },
+  {
+    "id": 799,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which sentence needs a question mark?",
+    "options": [
+      "The blue bag is here",
+      "My bag is blue",
+      "Is your bag blue"
+    ],
+    "correct_index": 2,
+    "hint": "Find the sentence asking something.",
+    "source": "generated"
+  },
+  {
+    "id": 800,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which word must always be capitalized when it means yourself?",
+    "options": [
+      "me",
+      "I",
+      "my"
+    ],
+    "correct_index": 1,
+    "hint": "It stands alone as one letter.",
+    "source": "generated"
+  }
+]

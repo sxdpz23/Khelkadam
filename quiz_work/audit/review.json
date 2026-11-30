@@ -1,0 +1,499 @@
+{
+  "count": 181,
+  "distribution": {
+    "3-5": {
+      "Math": 12,
+      "Logic": 10,
+      "Language/English": 10,
+      "EVS/General Awareness": 10
+    },
+    "6-7": {
+      "Math": 29,
+      "Logic": 21,
+      "Language/English": 20,
+      "EVS/General Awareness": 20
+    },
+    "8-9": {
+      "Math": 18,
+      "Logic": 11,
+      "Language/English": 10,
+      "EVS/General Awareness": 10
+    }
+  },
+  "similarity_candidates": [
+    {
+      "ids": [
+        3,
+        90
+      ],
+      "similarity": 0.741,
+      "questions": [
+        "What comes next: red circle, blue square, red circle, ...?",
+        "What comes next: circle, square, square, circle, square, square, __?"
+      ]
+    },
+    {
+      "ids": [
+        4,
+        91
+      ],
+      "similarity": 0.776,
+      "questions": [
+        "Which one does not match?",
+        "Which one does not belong?"
+      ]
+    },
+    {
+      "ids": [
+        7,
+        97
+      ],
+      "similarity": 0.741,
+      "questions": [
+        "What number comes next: 3, 6, 9, ...?",
+        "What comes next: 10, 8, 6, 4, __?"
+      ]
+    },
+    {
+      "ids": [
+        7,
+        132
+      ],
+      "similarity": 0.704,
+      "questions": [
+        "What number comes next: 3, 6, 9, ...?",
+        "What comes next: 2, 4, 8, 16, __?"
+      ]
+    },
+    {
+      "ids": [
+        10,
+        11
+      ],
+      "similarity": 0.714,
+      "questions": [
+        "Solve: 36 + 28 = ?",
+        "Solve: 73 − 26 = ?"
+      ]
+    },
+    {
+      "ids": [
+        17,
+        18
+      ],
+      "similarity": 0.771,
+      "questions": [
+        "How many wheels does a bicycle have?",
+        "How many sides does a triangle have?"
+      ]
+    },
+    {
+      "ids": [
+        17,
+        62
+      ],
+      "similarity": 0.74,
+      "questions": [
+        "How many wheels does a bicycle have?",
+        "How many corners does a rectangle have?"
+      ]
+    },
+    {
+      "ids": [
+        18,
+        62
+      ],
+      "similarity": 0.822,
+      "questions": [
+        "How many sides does a triangle have?",
+        "How many corners does a rectangle have?"
+      ]
+    },
+    {
+      "ids": [
+        20,
+        61
+      ],
+      "similarity": 0.735,
+      "questions": [
+        "Which shape has four equal sides?",
+        "Which shape has three straight sides?"
+      ]
+    },
+    {
+      "ids": [
+        21,
+        22
+      ],
+      "similarity": 0.83,
+      "questions": [
+        "Which number comes after 4?",
+        "Which number comes before 7?"
+      ]
+    },
+    {
+      "ids": [
+        21,
+        64
+      ],
+      "similarity": 0.704,
+      "questions": [
+        "Which number comes after 4?",
+        "Which day comes after Monday?"
+      ]
+    },
+    {
+      "ids": [
+        22,
+        57
+      ],
+      "similarity": 0.73,
+      "questions": [
+        "Which number comes before 7?",
+        "Which number comes between 29 and 31?"
+      ]
+    },
+    {
+      "ids": [
+        25,
+        63
+      ],
+      "similarity": 0.87,
+      "questions": [
+        "Which is usually bigger?",
+        "Which is usually longer?"
+      ]
+    },
+    {
+      "ids": [
+        25,
+        147
+      ],
+      "similarity": 0.851,
+      "questions": [
+        "Which is usually bigger?",
+        "Which is usually heavier?"
+      ]
+    },
+    {
+      "ids": [
+        27,
+        28
+      ],
+      "similarity": 0.906,
+      "questions": [
+        "Which letter starts the word cat?",
+        "Which letter starts the word sun?"
+      ]
+    },
+    {
+      "ids": [
+        30,
+        70
+      ],
+      "similarity": 0.7,
+      "questions": [
+        "Which letter comes after B?",
+        "Which letter comes between H and J?"
+      ]
+    },
+    {
+      "ids": [
+        30,
+        155
+      ],
+      "similarity": 0.83,
+      "questions": [
+        "Which letter comes after B?",
+        "Which letter comes before P?"
+      ]
+    },
+    {
+      "ids": [
+        31,
+        32
+      ],
+      "similarity": 0.906,
+      "questions": [
+        "Which word rhymes with hat?",
+        "Which word rhymes with tree?"
+      ]
+    },
+    {
+      "ids": [
+        31,
+        73
+      ],
+      "similarity": 0.926,
+      "questions": [
+        "Which word rhymes with hat?",
+        "Which word rhymes with light?"
+      ]
+    },
+    {
+      "ids": [
+        31,
+        154
+      ],
+      "similarity": 0.906,
+      "questions": [
+        "Which word rhymes with hat?",
+        "Which word rhymes with cake?"
+      ]
+    },
+    {
+      "ids": [
+        32,
+        73
+      ],
+      "similarity": 0.873,
+      "questions": [
+        "Which word rhymes with tree?",
+        "Which word rhymes with light?"
+      ]
+    },
+    {
+      "ids": [
+        32,
+        154
+      ],
+      "similarity": 0.889,
+      "questions": [
+        "Which word rhymes with tree?",
+        "Which word rhymes with cake?"
+      ]
+    },
+    {
+      "ids": [
+        32,
+        161
+      ],
+      "similarity": 0.71,
+      "questions": [
+        "Which word rhymes with tree?",
+        "Which word means more than one tree?"
+      ]
+    },
+    {
+      "ids": [
+        34,
+        35
+      ],
+      "similarity": 0.906,
+      "questions": [
+        "What is the opposite of hot?",
+        "What is the opposite of up?"
+      ]
+    },
+    {
+      "ids": [
+        34,
+        74
+      ],
+      "similarity": 0.909,
+      "questions": [
+        "What is the opposite of hot?",
+        "What is the opposite of open?"
+      ]
+    },
+    {
+      "ids": [
+        35,
+        74
+      ],
+      "similarity": 0.926,
+      "questions": [
+        "What is the opposite of up?",
+        "What is the opposite of open?"
+      ]
+    },
+    {
+      "ids": [
+        39,
+        40
+      ],
+      "similarity": 0.762,
+      "questions": [
+        "What do you use to hear a song?",
+        "What do you use to smell a flower?"
+      ]
+    },
+    {
+      "ids": [
+        43,
+        81
+      ],
+      "similarity": 0.841,
+      "questions": [
+        "What should you use to wash your hands?",
+        "When should you wash your hands?"
+      ]
+    },
+    {
+      "ids": [
+        45,
+        163
+      ],
+      "similarity": 0.735,
+      "questions": [
+        "Which travels on water?",
+        "Which animal lives in water?"
+      ]
+    },
+    {
+      "ids": [
+        54,
+        133
+      ],
+      "similarity": 0.889,
+      "questions": [
+        "Which one is different?",
+        "Which item is different?"
+      ]
+    },
+    {
+      "ids": [
+        56,
+        101
+      ],
+      "similarity": 0.744,
+      "questions": [
+        "What number has 3 tens and 6 ones?",
+        "Which number has 4 hundreds, 2 tens and 9 ones?"
+      ]
+    },
+    {
+      "ids": [
+        56,
+        144
+      ],
+      "similarity": 0.853,
+      "questions": [
+        "What number has 3 tens and 6 ones?",
+        "Which number has 5 tens and no ones?"
+      ]
+    },
+    {
+      "ids": [
+        63,
+        147
+      ],
+      "similarity": 0.809,
+      "questions": [
+        "Which is usually longer?",
+        "Which is usually heavier?"
+      ]
+    },
+    {
+      "ids": [
+        70,
+        155
+      ],
+      "similarity": 0.754,
+      "questions": [
+        "Which letter comes between H and J?",
+        "Which letter comes before P?"
+      ]
+    },
+    {
+      "ids": [
+        73,
+        154
+      ],
+      "similarity": 0.836,
+      "questions": [
+        "Which word rhymes with light?",
+        "Which word rhymes with cake?"
+      ]
+    },
+    {
+      "ids": [
+        82,
+        124
+      ],
+      "similarity": 0.86,
+      "questions": [
+        "Which part of a plant usually grows under the soil?",
+        "Which part of a plant usually holds it in the soil?"
+      ]
+    },
+    {
+      "ids": [
+        97,
+        132
+      ],
+      "similarity": 0.84,
+      "questions": [
+        "What comes next: 10, 8, 6, 4, __?",
+        "What comes next: 2, 4, 8, 16, __?"
+      ]
+    },
+    {
+      "ids": [
+        101,
+        144
+      ],
+      "similarity": 0.8,
+      "questions": [
+        "Which number has 4 hundreds, 2 tens and 9 ones?",
+        "Which number has 5 tens and no ones?"
+      ]
+    },
+    {
+      "ids": [
+        112,
+        157
+      ],
+      "similarity": 0.8,
+      "questions": [
+        "Which word names a place?",
+        "Which word names an animal?"
+      ]
+    },
+    {
+      "ids": [
+        112,
+        158
+      ],
+      "similarity": 0.72,
+      "questions": [
+        "Which word names a place?",
+        "Which word tells an action?"
+      ]
+    },
+    {
+      "ids": [
+        113,
+        158
+      ],
+      "similarity": 0.7,
+      "questions": [
+        "Which word tells what someone does?",
+        "Which word tells an action?"
+      ]
+    },
+    {
+      "ids": [
+        116,
+        156
+      ],
+      "similarity": 0.784,
+      "questions": [
+        "Choose the word that completes the sentence: Yesterday, we __ to the park.",
+        "Choose the word that completes the sentence: The baby is __."
+      ]
+    },
+    {
+      "ids": [
+        157,
+        158
+      ],
+      "similarity": 0.731,
+      "questions": [
+        "Which word names an animal?",
+        "Which word tells an action?"
+      ]
+    }
+  ],
+  "note": "Similarity is a review aid, not a guarantee of semantic uniqueness."
+}

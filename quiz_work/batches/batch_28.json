@@ -1,0 +1,797 @@
+[
+  {
+    "id": 1351,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "What is 206 + 0?",
+    "options": [
+      "205",
+      "0",
+      "206",
+      "207"
+    ],
+    "correct_index": 2,
+    "hint": "Zero does not change a total when added.",
+    "source": "generated"
+  },
+  {
+    "id": 1352,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "A library has 235 storybooks and 168 information books. How many books altogether?",
+    "options": [
+      "413",
+      "393",
+      "403",
+      "503"
+    ],
+    "correct_index": 2,
+    "hint": "Combine the two categories.",
+    "source": "generated"
+  },
+  {
+    "id": 1353,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Two classes collect 176 and 149 seeds. What is the total?",
+    "options": [
+      "315",
+      "325",
+      "425",
+      "335"
+    ],
+    "correct_index": 1,
+    "hint": "Add the collections, carrying as needed.",
+    "source": "generated"
+  },
+  {
+    "id": 1354,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "A runner covers 250 m, then 175 m. How far in all?",
+    "options": [
+      "425 m",
+      "325 m",
+      "435 m",
+      "415 m"
+    ],
+    "correct_index": 0,
+    "hint": "Add both distances in the same unit.",
+    "source": "generated"
+  },
+  {
+    "id": 1355,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Find the missing addend: 135 + __ = 200.",
+    "options": [
+      "55",
+      "75",
+      "85",
+      "65"
+    ],
+    "correct_index": 3,
+    "hint": "Find the gap from the known part to the total.",
+    "source": "generated"
+  },
+  {
+    "id": 1356,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Which sum is equal to 184 + 27?",
+    "options": [
+      "184 + 20 + 7",
+      "184 + 2 + 7",
+      "184 + 70 + 2"
+    ],
+    "correct_index": 0,
+    "hint": "Split the second addend by place value.",
+    "source": "generated"
+  },
+  {
+    "id": 1357,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Which mental method correctly finds 299 + 45?",
+    "options": [
+      "add 300 and 45, then add 1",
+      "add 300 and 45, then subtract 1",
+      "subtract 45 from 300"
+    ],
+    "correct_index": 1,
+    "hint": "The rounded first number is one too high.",
+    "source": "generated"
+  },
+  {
+    "id": 1358,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "What is 125 + 125 + 50?",
+    "options": [
+      "350",
+      "300",
+      "275",
+      "250"
+    ],
+    "correct_index": 1,
+    "hint": "Combine the matching addends first.",
+    "source": "generated"
+  },
+  {
+    "id": 1359,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Find 486 − 253.",
+    "options": [
+      "233",
+      "243",
+      "223",
+      "333"
+    ],
+    "correct_index": 0,
+    "hint": "Subtract each place-value column.",
+    "source": "generated"
+  },
+  {
+    "id": 1360,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "What is 402 − 178?",
+    "options": [
+      "214",
+      "224",
+      "324",
+      "234"
+    ],
+    "correct_index": 1,
+    "hint": "Regroup across the zero tens place.",
+    "source": "generated"
+  },
+  {
+    "id": 1361,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Subtract 700 − 265.",
+    "options": [
+      "535",
+      "435",
+      "425",
+      "445"
+    ],
+    "correct_index": 1,
+    "hint": "Exchange hundreds into tens and ones as needed.",
+    "source": "generated"
+  },
+  {
+    "id": 1362,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "What is 593 − 86?",
+    "options": [
+      "507",
+      "607",
+      "497",
+      "517"
+    ],
+    "correct_index": 0,
+    "hint": "Align the two-digit number under tens and ones.",
+    "source": "generated"
+  },
+  {
+    "id": 1363,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Find 810 − 90.",
+    "options": [
+      "730",
+      "800",
+      "710",
+      "720"
+    ],
+    "correct_index": 3,
+    "hint": "Think in tens.",
+    "source": "generated"
+  },
+  {
+    "id": 1364,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "What is 305 − 305?",
+    "options": [
+      "1",
+      "305",
+      "0",
+      "300"
+    ],
+    "correct_index": 2,
+    "hint": "Removing a whole quantity leaves none.",
+    "source": "generated"
+  },
+  {
+    "id": 1365,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Subtract 642 − 0.",
+    "options": [
+      "642",
+      "641",
+      "643",
+      "0"
+    ],
+    "correct_index": 0,
+    "hint": "Nothing is removed.",
+    "source": "generated"
+  },
+  {
+    "id": 1366,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "A shop has 320 notebooks and sells 145. How many remain?",
+    "options": [
+      "175",
+      "195",
+      "165",
+      "185"
+    ],
+    "correct_index": 0,
+    "hint": "Subtract sales from the starting stock.",
+    "source": "generated"
+  },
+  {
+    "id": 1367,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "A trip is 500 km long. A bus has travelled 285 km. How much farther must it go?",
+    "options": [
+      "215 km",
+      "225 km",
+      "205 km",
+      "315 km"
+    ],
+    "correct_index": 0,
+    "hint": "Find the untravelled part of the whole route.",
+    "source": "generated"
+  },
+  {
+    "id": 1368,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "A school has 248 boys and 263 girls. How many more girls than boys?",
+    "options": [
+      "15",
+      "25",
+      "5",
+      "35"
+    ],
+    "correct_index": 0,
+    "hint": "Find the difference, not the combined count.",
+    "source": "generated"
+  },
+  {
+    "id": 1369,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Complete __ − 125 = 275.",
+    "options": [
+      "150",
+      "350",
+      "450",
+      "400"
+    ],
+    "correct_index": 3,
+    "hint": "Add the removed amount back to the remainder.",
+    "source": "generated"
+  },
+  {
+    "id": 1370,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Complete 450 − __ = 280.",
+    "options": [
+      "180",
+      "160",
+      "170",
+      "730"
+    ],
+    "correct_index": 2,
+    "hint": "Find how much was taken away.",
+    "source": "generated"
+  },
+  {
+    "id": 1371,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Which addition checks 512 − 198 = 314?",
+    "options": [
+      "314 + 512 = 198",
+      "314 + 198 = 512",
+      "512 + 198 = 314"
+    ],
+    "correct_index": 1,
+    "hint": "Remainder plus amount removed should rebuild the start.",
+    "source": "generated"
+  },
+  {
+    "id": 1372,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "How much smaller is 99 than 150?",
+    "options": [
+      "51",
+      "61",
+      "49",
+      "50"
+    ],
+    "correct_index": 0,
+    "hint": "Subtract the smaller quantity from the larger.",
+    "source": "generated"
+  },
+  {
+    "id": 1373,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "A tank holds 600 litres. It contains 475 litres. How much more can it hold?",
+    "options": [
+      "115 litres",
+      "125 litres",
+      "135 litres",
+      "175 litres"
+    ],
+    "correct_index": 1,
+    "hint": "Find the empty part of its capacity.",
+    "source": "generated"
+  },
+  {
+    "id": 1374,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "What is 7 × 8?",
+    "options": [
+      "64",
+      "56",
+      "54",
+      "48"
+    ],
+    "correct_index": 1,
+    "hint": "Use seven equal groups of eight.",
+    "source": "generated"
+  },
+  {
+    "id": 1375,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Find 9 × 6.",
+    "options": [
+      "45",
+      "54",
+      "48",
+      "63"
+    ],
+    "correct_index": 1,
+    "hint": "Think of ten sixes, then remove one six.",
+    "source": "generated"
+  },
+  {
+    "id": 1376,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "What is 8 × 8?",
+    "options": [
+      "56",
+      "64",
+      "63",
+      "72"
+    ],
+    "correct_index": 1,
+    "hint": "Use eight groups, each with eight objects.",
+    "source": "generated"
+  },
+  {
+    "id": 1377,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Find 7 × 7.",
+    "options": [
+      "56",
+      "42",
+      "49",
+      "48"
+    ],
+    "correct_index": 2,
+    "hint": "Count seven equal groups of seven.",
+    "source": "generated"
+  },
+  {
+    "id": 1378,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "What is 12 × 4?",
+    "options": [
+      "48",
+      "44",
+      "36",
+      "52"
+    ],
+    "correct_index": 0,
+    "hint": "Split twelve into ten and two.",
+    "source": "generated"
+  },
+  {
+    "id": 1379,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Find 15 × 3.",
+    "options": [
+      "45",
+      "35",
+      "50",
+      "40"
+    ],
+    "correct_index": 0,
+    "hint": "Multiply ten and five separately, then combine.",
+    "source": "generated"
+  },
+  {
+    "id": 1380,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "What is 23 × 2?",
+    "options": [
+      "48",
+      "43",
+      "46",
+      "25"
+    ],
+    "correct_index": 2,
+    "hint": "Double the tens and the ones.",
+    "source": "generated"
+  },
+  {
+    "id": 1381,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Find 32 × 3.",
+    "options": [
+      "93",
+      "86",
+      "96",
+      "99"
+    ],
+    "correct_index": 2,
+    "hint": "Use three lots of thirty and three lots of two.",
+    "source": "generated"
+  },
+  {
+    "id": 1382,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "What is 14 × 5?",
+    "options": [
+      "60",
+      "70",
+      "65",
+      "75"
+    ],
+    "correct_index": 1,
+    "hint": "Split fourteen into ten and four.",
+    "source": "generated"
+  },
+  {
+    "id": 1383,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Find 25 × 4.",
+    "options": [
+      "125",
+      "100",
+      "90",
+      "75"
+    ],
+    "correct_index": 1,
+    "hint": "Four equal quarters of a hundred can help.",
+    "source": "generated"
+  },
+  {
+    "id": 1384,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "What is 36 × 10?",
+    "options": [
+      "3600",
+      "360",
+      "46",
+      "306"
+    ],
+    "correct_index": 1,
+    "hint": "Each digit moves one place in value.",
+    "source": "generated"
+  },
+  {
+    "id": 1385,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Find 100 × 6.",
+    "options": [
+      "106",
+      "60",
+      "600",
+      "1006"
+    ],
+    "correct_index": 2,
+    "hint": "Count six hundreds.",
+    "source": "generated"
+  },
+  {
+    "id": 1386,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "What is 48 × 1?",
+    "options": [
+      "1",
+      "96",
+      "48",
+      "49"
+    ],
+    "correct_index": 2,
+    "hint": "One group contains the original quantity.",
+    "source": "generated"
+  },
+  {
+    "id": 1387,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "What is 27 × 0?",
+    "options": [
+      "27",
+      "0",
+      "270",
+      "1"
+    ],
+    "correct_index": 1,
+    "hint": "There are no groups to count.",
+    "source": "generated"
+  },
+  {
+    "id": 1388,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Six boxes hold 8 pencils each. How many pencils?",
+    "options": [
+      "14",
+      "54",
+      "42",
+      "48"
+    ],
+    "correct_index": 3,
+    "hint": "Multiply the number of boxes by the pencils in each.",
+    "source": "generated"
+  },
+  {
+    "id": 1389,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "A hall has 9 rows of 7 seats. How many seats?",
+    "options": [
+      "72",
+      "56",
+      "16",
+      "63"
+    ],
+    "correct_index": 3,
+    "hint": "Count equal rows rather than adding the two numbers.",
+    "source": "generated"
+  },
+  {
+    "id": 1390,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Four weeks have how many days?",
+    "options": [
+      "28",
+      "21",
+      "11",
+      "35"
+    ],
+    "correct_index": 0,
+    "hint": "Each week contributes seven days.",
+    "source": "generated"
+  },
+  {
+    "id": 1391,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Which expression equals 6 × 9 by splitting nine into five and four?",
+    "options": [
+      "6 + 5 × 4",
+      "6 × 5 + 6 × 4",
+      "6 × 5 + 4"
+    ],
+    "correct_index": 1,
+    "hint": "Multiply both parts by the same number.",
+    "source": "generated"
+  },
+  {
+    "id": 1392,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Which statement about switching the two factors is always true?",
+    "options": [
+      "the product stays the same",
+      "the product always doubles",
+      "the product always becomes zero"
+    ],
+    "correct_index": 0,
+    "hint": "Compare a rectangular array counted by rows or by columns.",
+    "source": "generated"
+  },
+  {
+    "id": 1393,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "How many corners are on 5 separate triangles?",
+    "options": [
+      "20",
+      "8",
+      "15",
+      "10"
+    ],
+    "correct_index": 2,
+    "hint": "Each triangle contributes three corners.",
+    "source": "generated"
+  },
+  {
+    "id": 1394,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Find 36 ÷ 4.",
+    "options": [
+      "6",
+      "12",
+      "9",
+      "8"
+    ],
+    "correct_index": 2,
+    "hint": "Which number multiplied by four makes thirty-six?",
+    "source": "generated"
+  },
+  {
+    "id": 1395,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "What is 56 ÷ 7?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correct_index": 2,
+    "hint": "Use the related multiplication fact.",
+    "source": "generated"
+  },
+  {
+    "id": 1396,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Find 72 ÷ 8.",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "9"
+    ],
+    "correct_index": 3,
+    "hint": "Count how many groups of eight fit.",
+    "source": "generated"
+  },
+  {
+    "id": 1397,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "What is 45 ÷ 5?",
+    "options": [
+      "5",
+      "10",
+      "9",
+      "8"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the five-times table.",
+    "source": "generated"
+  },
+  {
+    "id": 1398,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Find 63 ÷ 9.",
+    "options": [
+      "7",
+      "6",
+      "9",
+      "8"
+    ],
+    "correct_index": 0,
+    "hint": "Use equal groups of nine.",
+    "source": "generated"
+  },
+  {
+    "id": 1399,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "What is 48 ÷ 6?",
+    "options": [
+      "7",
+      "6",
+      "9",
+      "8"
+    ],
+    "correct_index": 3,
+    "hint": "Share forty-eight into six equal groups.",
+    "source": "generated"
+  },
+  {
+    "id": 1400,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Find 81 ÷ 9.",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "7"
+    ],
+    "correct_index": 0,
+    "hint": "Use a matching multiplication.",
+    "source": "generated"
+  }
+]

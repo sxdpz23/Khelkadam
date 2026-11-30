@@ -1,0 +1,764 @@
+[
+  {
+    "id": 1301,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Sentence types",
+    "question": "Which sentence is a statement?",
+    "options": [
+      "The Moon looks bright tonight.",
+      "Please look at the Moon.",
+      "Is the Moon bright?"
+    ],
+    "correct_index": 0,
+    "hint": "A statement tells something.",
+    "source": "generated"
+  },
+  {
+    "id": 1302,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Sentence types",
+    "question": "Which sentence is a request rather than an order?",
+    "options": [
+      "Could you close the window, please?",
+      "Close the window now!",
+      "The window is closed."
+    ],
+    "correct_index": 0,
+    "hint": "Look for polite words asking someone to act.",
+    "source": "generated"
+  },
+  {
+    "id": 1303,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Sentence structure",
+    "question": "In “The little dog chased a ball,” who did the chasing?",
+    "options": [
+      "the little dog",
+      "a ball",
+      "the reader"
+    ],
+    "correct_index": 0,
+    "hint": "Find the subject of the action.",
+    "source": "generated"
+  },
+  {
+    "id": 1304,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Sentence structure",
+    "question": "In “Mira watered the plants,” what received the action?",
+    "options": [
+      "the plants",
+      "Mira",
+      "yesterday"
+    ],
+    "correct_index": 0,
+    "hint": "Ask what Mira watered.",
+    "source": "generated"
+  },
+  {
+    "id": 1305,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Ravi packed two sandwiches, but gave one to a friend. Which describes Ravi's action?",
+    "options": [
+      "sharing",
+      "hiding"
+    ],
+    "correct_index": 0,
+    "hint": "Think about giving part of what you have to someone else.",
+    "source": "generated"
+  },
+  {
+    "id": 1306,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A notice says “Library closes at 5 p.m.” When should you arrive to borrow a book?",
+    "options": [
+      "before 5 p.m.",
+      "at 7 p.m.",
+      "at 6 p.m."
+    ],
+    "correct_index": 0,
+    "hint": "You need time while the library is still open.",
+    "source": "generated"
+  },
+  {
+    "id": 1307,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Aditi watered a plant each morning. When she went away, her brother did it. What job did he take over?",
+    "options": [
+      "painting its pot",
+      "watering the plant",
+      "selling its leaves"
+    ],
+    "correct_index": 1,
+    "hint": "Find the action Aditi had been doing.",
+    "source": "generated"
+  },
+  {
+    "id": 1308,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“Although the path was steep, the hikers continued.” What did the hikers do?",
+    "options": [
+      "turned back at once",
+      "stopped forever",
+      "kept walking"
+    ],
+    "correct_index": 2,
+    "hint": "Although shows a difficulty that did not stop them.",
+    "source": "generated"
+  },
+  {
+    "id": 1309,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Sana found a wallet and handed it to the school office. Which quality did she show?",
+    "options": [
+      "honesty",
+      "greed",
+      "carelessness"
+    ],
+    "correct_index": 0,
+    "hint": "She tried to help return something that was not hers.",
+    "source": "generated"
+  },
+  {
+    "id": 1310,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A passage says a weaver bird builds a hanging nest. Which detail is stated?",
+    "options": [
+      "the bird lives in snow",
+      "the nest is underwater",
+      "the nest hangs"
+    ],
+    "correct_index": 2,
+    "hint": "Choose only information actually given.",
+    "source": "generated"
+  },
+  {
+    "id": 1311,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“First mix the flour and water. Then knead the dough.” What happens before kneading?",
+    "options": [
+      "baking bread",
+      "mixing flour and water",
+      "slicing bread"
+    ],
+    "correct_index": 1,
+    "hint": "Follow the order signalled by first and then.",
+    "source": "generated"
+  },
+  {
+    "id": 1312,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A story describes dark clouds, thunder and people taking shelter. Which title fits best?",
+    "options": [
+      "A Day in the Desert",
+      "A Quiet Picnic in Sunshine",
+      "A Storm Arrives"
+    ],
+    "correct_index": 2,
+    "hint": "Match the title to the main events.",
+    "source": "generated"
+  },
+  {
+    "id": 1313,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Mehul rehearsed his poem many times before the show. Why is rehearsal useful?",
+    "options": [
+      "it changes the poem into a painting",
+      "it helps him remember and speak clearly",
+      "it removes every word"
+    ],
+    "correct_index": 1,
+    "hint": "Think about the effect of practice.",
+    "source": "generated"
+  },
+  {
+    "id": 1314,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“The well was dry, so the villagers collected rainwater.” Why did they collect rainwater?",
+    "options": [
+      "the well had no water",
+      "the well was overflowing",
+      "they wanted to waste water"
+    ],
+    "correct_index": 0,
+    "hint": "The word so connects the problem with their response.",
+    "source": "generated"
+  },
+  {
+    "id": 1315,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A diary entry begins “Today I planted a neem sapling.” Who is telling the event?",
+    "options": [
+      "an unnamed tree",
+      "the person who planted it",
+      "only a person who watched"
+    ],
+    "correct_index": 1,
+    "hint": "The word I shows the writer's viewpoint.",
+    "source": "generated"
+  },
+  {
+    "id": 1316,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A poem says “The wind whispered through the trees.” What real sound is suggested?",
+    "options": [
+      "a soft rustling sound",
+      "human speech from the wind",
+      "a drumbeat from every leaf"
+    ],
+    "correct_index": 0,
+    "hint": "Poetry can compare a natural sound to a person's action.",
+    "source": "generated"
+  },
+  {
+    "id": 1317,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Functional reading",
+    "question": "Which note clearly tells a friend where to meet?",
+    "options": [
+      "Meet me somewhere.",
+      "Meet me at the school gate.",
+      "We should meet one day."
+    ],
+    "correct_index": 1,
+    "hint": "Look for a named place.",
+    "source": "generated"
+  },
+  {
+    "id": 1318,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Functional reading",
+    "question": "On an invitation, which detail tells you when to come?",
+    "options": [
+      "the size of the envelope",
+      "the colour of the ink",
+      "date and time"
+    ],
+    "correct_index": 2,
+    "hint": "Guests need to know the day and hour.",
+    "source": "generated"
+  },
+  {
+    "id": 1319,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Functional reading",
+    "question": "What does the sign “No entry” mean?",
+    "options": [
+      "come inside",
+      "do not go in",
+      "wait for a story"
+    ],
+    "correct_index": 1,
+    "hint": "Think about the rule for that doorway.",
+    "source": "generated"
+  },
+  {
+    "id": 1320,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Editing",
+    "question": "Which sentence has correct word order?",
+    "options": [
+      "Outside are the playing children the.",
+      "The children are playing outside.",
+      "The playing are children outside."
+    ],
+    "correct_index": 1,
+    "hint": "Put the subject before its helping verb and action.",
+    "source": "generated"
+  },
+  {
+    "id": 1321,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "What do people need from the air to breathe?",
+    "options": [
+      "oxygen",
+      "plastic",
+      "sand",
+      "soil"
+    ],
+    "correct_index": 0,
+    "hint": "It is a gas that supports life.",
+    "source": "generated"
+  },
+  {
+    "id": 1322,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "A tap keeps dripping after it is turned off. What should a child do?",
+    "options": [
+      "tell an adult so the leak can be repaired",
+      "ignore it for weeks",
+      "leave other taps running",
+      "break the tap"
+    ],
+    "correct_index": 0,
+    "hint": "Fixing the source prevents continued water loss.",
+    "source": "generated"
+  },
+  {
+    "id": 1323,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Soil",
+    "question": "Why can a plant wilt when its roots are badly damaged?",
+    "options": [
+      "it may not take up enough water",
+      "its leaves turn into roots immediately",
+      "it no longer needs sunlight"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the job roots do underground.",
+    "source": "generated"
+  },
+  {
+    "id": 1324,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sun, Earth and Moon",
+    "question": "What gives Earth most of its daylight?",
+    "options": [
+      "the Sun",
+      "the Moon",
+      "a streetlight",
+      "a candle"
+    ],
+    "correct_index": 0,
+    "hint": "It is the star at the centre of our solar system.",
+    "source": "generated"
+  },
+  {
+    "id": 1325,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What do green leaves use sunlight for?",
+    "options": [
+      "making clouds",
+      "making food",
+      "making stones",
+      "making plastic"
+    ],
+    "correct_index": 1,
+    "hint": "Plants use light, water and air in this process.",
+    "source": "generated"
+  },
+  {
+    "id": 1326,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Why do fish have gills?",
+    "options": [
+      "to walk on land",
+      "to hear music",
+      "to take oxygen from water",
+      "to chew leaves"
+    ],
+    "correct_index": 2,
+    "hint": "Think about how a fish breathes.",
+    "source": "generated"
+  },
+  {
+    "id": 1327,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "Which item can often be composted?",
+    "options": [
+      "fruit peel",
+      "glass bottle",
+      "metal spoon",
+      "plastic wrapper"
+    ],
+    "correct_index": 0,
+    "hint": "It comes from food and can break down naturally.",
+    "source": "generated"
+  },
+  {
+    "id": 1328,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health",
+    "question": "Why do we need a varied diet?",
+    "options": [
+      "one food has every nutrient we need",
+      "food is only for taste",
+      "water replaces every food",
+      "different foods provide different nutrients"
+    ],
+    "correct_index": 3,
+    "hint": "Think about the different jobs nutrients do.",
+    "source": "generated"
+  },
+  {
+    "id": 1329,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "What does a postal worker help deliver?",
+    "options": [
+      "sunlight",
+      "electricity",
+      "letters",
+      "rain"
+    ],
+    "correct_index": 2,
+    "hint": "Think of envelopes and parcels.",
+    "source": "generated"
+  },
+  {
+    "id": 1330,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "What should you do if you find a damaged electric wire?",
+    "options": [
+      "pour water on it",
+      "touch the wire",
+      "tell an adult and stay away",
+      "pull it"
+    ],
+    "correct_index": 2,
+    "hint": "Electricity can be dangerous.",
+    "source": "generated"
+  },
+  {
+    "id": 1331,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "Why does an inflated ball feel firmer than an empty one?",
+    "options": [
+      "air becomes stone",
+      "air removes the walls",
+      "air inside pushes on its walls"
+    ],
+    "correct_index": 2,
+    "hint": "Air takes up space and can exert pressure.",
+    "source": "generated"
+  },
+  {
+    "id": 1332,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "Which activity helps reduce smoke near a school?",
+    "options": [
+      "avoiding burning rubbish",
+      "keeping fires beside classrooms",
+      "burning more plastic"
+    ],
+    "correct_index": 0,
+    "hint": "Think about preventing the source of smoke.",
+    "source": "generated"
+  },
+  {
+    "id": 1333,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "What is moving air called?",
+    "options": [
+      "soil",
+      "fog",
+      "wind",
+      "dew"
+    ],
+    "correct_index": 2,
+    "hint": "Think of what turns a windmill.",
+    "source": "generated"
+  },
+  {
+    "id": 1334,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "Why do open windows sometimes help a stuffy room?",
+    "options": [
+      "they allow fresh air to circulate",
+      "they remove every germ instantly",
+      "they create oxygen from glass"
+    ],
+    "correct_index": 0,
+    "hint": "Think about air moving in and out.",
+    "source": "generated"
+  },
+  {
+    "id": 1335,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water cycle",
+    "question": "What is water changing from liquid into vapour called?",
+    "options": [
+      "freezing",
+      "melting",
+      "settling",
+      "evaporation"
+    ],
+    "correct_index": 3,
+    "hint": "Think about a puddle gradually disappearing.",
+    "source": "generated"
+  },
+  {
+    "id": 1336,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water cycle",
+    "question": "Water vapour cools and forms tiny liquid drops. What is this called?",
+    "options": [
+      "freezing",
+      "evaporation",
+      "burning",
+      "condensation"
+    ],
+    "correct_index": 3,
+    "hint": "Think of drops forming on a cold surface.",
+    "source": "generated"
+  },
+  {
+    "id": 1337,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water cycle",
+    "question": "What process turns liquid water into ice?",
+    "options": [
+      "boiling",
+      "melting",
+      "evaporation",
+      "freezing"
+    ],
+    "correct_index": 3,
+    "hint": "Think of putting water in a freezer.",
+    "source": "generated"
+  },
+  {
+    "id": 1338,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water cycle",
+    "question": "What happens when ice melts?",
+    "options": [
+      "it changes into liquid water",
+      "it turns into metal",
+      "it becomes soil"
+    ],
+    "correct_index": 0,
+    "hint": "The material stays water but its state changes.",
+    "source": "generated"
+  },
+  {
+    "id": 1339,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "Why can clear-looking water still be unsafe to drink?",
+    "options": [
+      "clear water contains no substances",
+      "all clear water is always safe",
+      "harmful things may be too small to see"
+    ],
+    "correct_index": 2,
+    "hint": "Appearance alone does not show everything in water.",
+    "source": "generated"
+  },
+  {
+    "id": 1340,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "Which practice collects rainwater for later use?",
+    "options": [
+      "cutting down pipes",
+      "burning leaves",
+      "rainwater harvesting"
+    ],
+    "correct_index": 2,
+    "hint": "Think of catching rain from roofs into suitable storage.",
+    "source": "generated"
+  },
+  {
+    "id": 1341,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "Why are ponds useful to local wildlife?",
+    "options": [
+      "they stop all seasons",
+      "they provide water and habitats",
+      "they replace every forest"
+    ],
+    "correct_index": 1,
+    "hint": "Think of where frogs and water insects live.",
+    "source": "generated"
+  },
+  {
+    "id": 1342,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "Why should chemicals not be poured into a stream?",
+    "options": [
+      "they may pollute water and harm life",
+      "chemicals cannot mix with water",
+      "streams turn all chemicals into food"
+    ],
+    "correct_index": 0,
+    "hint": "Water can carry harmful substances downstream.",
+    "source": "generated"
+  },
+  {
+    "id": 1343,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Soil",
+    "question": "What is humus in soil made from?",
+    "options": [
+      "pure plastic",
+      "decayed plant and animal matter",
+      "melted glass"
+    ],
+    "correct_index": 1,
+    "hint": "Think of dead leaves breaking down over time.",
+    "source": "generated"
+  },
+  {
+    "id": 1344,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Soil",
+    "question": "Which action helps prevent soil being washed away on a slope?",
+    "options": [
+      "keeping plant cover",
+      "removing every plant",
+      "leaving the soil bare"
+    ],
+    "correct_index": 0,
+    "hint": "Roots help hold soil in place.",
+    "source": "generated"
+  },
+  {
+    "id": 1345,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Soil",
+    "question": "Why do earthworms often help soil?",
+    "options": [
+      "they make channels and mix organic matter",
+      "they stop all roots growing",
+      "they turn soil into plastic"
+    ],
+    "correct_index": 0,
+    "hint": "Think of their movement through the ground.",
+    "source": "generated"
+  },
+  {
+    "id": 1346,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Soil",
+    "question": "Which soil component has relatively large, gritty grains?",
+    "options": [
+      "humus",
+      "sand",
+      "clay"
+    ],
+    "correct_index": 1,
+    "hint": "You can often feel the separate grains.",
+    "source": "generated"
+  },
+  {
+    "id": 1347,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Soil",
+    "question": "Why should fertile topsoil be protected?",
+    "options": [
+      "it only holds toys",
+      "it is useless to living things",
+      "it supports many plants and crops"
+    ],
+    "correct_index": 2,
+    "hint": "Much of a plant's useful growing layer is near the surface.",
+    "source": "generated"
+  },
+  {
+    "id": 1348,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What is one main job of roots besides anchoring a plant?",
+    "options": [
+      "catching sunlight with feathers",
+      "taking up water and minerals",
+      "making bird calls"
+    ],
+    "correct_index": 1,
+    "hint": "Think about what roots contact underground.",
+    "source": "generated"
+  },
+  {
+    "id": 1349,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What is pollination?",
+    "options": [
+      "moving stones between pots",
+      "painting leaves green",
+      "transfer of pollen to the receiving part of a flower"
+    ],
+    "correct_index": 2,
+    "hint": "It is part of how many flowering plants reproduce.",
+    "source": "generated"
+  },
+  {
+    "id": 1350,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "How can bees help flowering plants?",
+    "options": [
+      "by carrying pollen between flowers",
+      "by turning leaves into soil instantly",
+      "by removing all sunlight"
+    ],
+    "correct_index": 0,
+    "hint": "Think about what clings to a bee visiting flowers.",
+    "source": "generated"
+  }
+]

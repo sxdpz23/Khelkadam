@@ -1,0 +1,788 @@
+[
+  {
+    "id": 1401,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "What is 100 ÷ 10?",
+    "options": [
+      "10",
+      "20",
+      "1",
+      "100"
+    ],
+    "correct_index": 0,
+    "hint": "Count the tens in one hundred.",
+    "source": "generated"
+  },
+  {
+    "id": 1402,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Find 84 ÷ 2.",
+    "options": [
+      "41",
+      "43",
+      "42",
+      "44"
+    ],
+    "correct_index": 2,
+    "hint": "Halve the tens and the ones.",
+    "source": "generated"
+  },
+  {
+    "id": 1403,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "What is 96 ÷ 3?",
+    "options": [
+      "31",
+      "32",
+      "33",
+      "36"
+    ],
+    "correct_index": 1,
+    "hint": "Share ninety and six separately into three groups.",
+    "source": "generated"
+  },
+  {
+    "id": 1404,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Find 75 ÷ 5.",
+    "options": [
+      "12",
+      "16",
+      "14",
+      "15"
+    ],
+    "correct_index": 3,
+    "hint": "Think how many fives make seventy-five.",
+    "source": "generated"
+  },
+  {
+    "id": 1405,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "What is 66 ÷ 6?",
+    "options": [
+      "12",
+      "16",
+      "10",
+      "11"
+    ],
+    "correct_index": 3,
+    "hint": "Split sixty-six into sixty and six.",
+    "source": "generated"
+  },
+  {
+    "id": 1406,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Find 49 ÷ 1.",
+    "options": [
+      "48",
+      "49",
+      "1",
+      "0"
+    ],
+    "correct_index": 1,
+    "hint": "One group receives the whole amount.",
+    "source": "generated"
+  },
+  {
+    "id": 1407,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "What is 0 ÷ 7?",
+    "options": [
+      "7",
+      "1",
+      "70",
+      "0"
+    ],
+    "correct_index": 3,
+    "hint": "Share no objects among seven groups.",
+    "source": "generated"
+  },
+  {
+    "id": 1408,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Share 27 oranges equally among 3 baskets. How many in each?",
+    "options": [
+      "10",
+      "12",
+      "8",
+      "9"
+    ],
+    "correct_index": 3,
+    "hint": "Make three equal shares.",
+    "source": "generated"
+  },
+  {
+    "id": 1409,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Forty-two children form teams of 6. How many teams?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "correct_index": 1,
+    "hint": "Count the complete groups of six.",
+    "source": "generated"
+  },
+  {
+    "id": 1410,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "A 60 cm ribbon is cut into 5 equal pieces. How long is each?",
+    "options": [
+      "12 cm",
+      "11 cm",
+      "15 cm",
+      "10 cm"
+    ],
+    "correct_index": 0,
+    "hint": "Divide the whole length by the number of pieces.",
+    "source": "generated"
+  },
+  {
+    "id": 1411,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Remainders",
+    "question": "Thirteen beads are put into groups of 4. How many beads are left after making full groups?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correct_index": 0,
+    "hint": "Make as many complete groups as possible.",
+    "source": "generated"
+  },
+  {
+    "id": 1412,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Remainders",
+    "question": "Twenty-three children travel in cars holding 5 children each. What is the fewest cars needed?",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct_index": 2,
+    "hint": "A partly filled final car is still needed.",
+    "source": "generated"
+  },
+  {
+    "id": 1413,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Inverse operations",
+    "question": "Which division checks 8 × 5 = 40?",
+    "options": [
+      "8 ÷ 5 = 40",
+      "40 ÷ 8 = 5 + 1",
+      "40 ÷ 5 = 8"
+    ],
+    "correct_index": 2,
+    "hint": "Divide the product by one factor to recover the other.",
+    "source": "generated"
+  },
+  {
+    "id": 1414,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "A shape is split into 3 equal parts. One part is shaded. What fraction is shaded?",
+    "options": [
+      "2/3",
+      "1/3",
+      "3/3",
+      "1/2"
+    ],
+    "correct_index": 1,
+    "hint": "Use shaded parts over total equal parts.",
+    "source": "generated"
+  },
+  {
+    "id": 1415,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Three of 4 equal parts are shaded. What fraction is shaded?",
+    "options": [
+      "1/4",
+      "3/4",
+      "1/3",
+      "4/3"
+    ],
+    "correct_index": 1,
+    "hint": "Count the selected parts above the total parts.",
+    "source": "generated"
+  },
+  {
+    "id": 1416,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "In 2/5, what does the 5 tell you?",
+    "options": [
+      "only the selected parts",
+      "the number of equal parts in the whole",
+      "the number of whole objects"
+    ],
+    "correct_index": 1,
+    "hint": "The lower number names how the whole is divided.",
+    "source": "generated"
+  },
+  {
+    "id": 1417,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "In 3/8, what does the 3 tell you?",
+    "options": [
+      "the number of selected parts",
+      "the total equal parts",
+      "the number of separate wholes"
+    ],
+    "correct_index": 0,
+    "hint": "The upper number counts the parts being considered.",
+    "source": "generated"
+  },
+  {
+    "id": 1418,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Which fraction equals one whole?",
+    "options": [
+      "2/4",
+      "3/4",
+      "1/4",
+      "4/4"
+    ],
+    "correct_index": 3,
+    "hint": "All equal parts must be included.",
+    "source": "generated"
+  },
+  {
+    "id": 1419,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Which is equivalent to 1/2?",
+    "options": [
+      "1/4",
+      "3/4",
+      "2/4",
+      "2/3"
+    ],
+    "correct_index": 2,
+    "hint": "Divide each half into two equal pieces.",
+    "source": "generated"
+  },
+  {
+    "id": 1420,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Which is greater: 1/3 or 1/6 of the same whole?",
+    "options": [
+      "1/6",
+      "1/3"
+    ],
+    "correct_index": 1,
+    "hint": "More equal cuts make smaller individual pieces.",
+    "source": "generated"
+  },
+  {
+    "id": 1421,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Which is greater: 3/8 or 5/8?",
+    "options": [
+      "5/8",
+      "3/8"
+    ],
+    "correct_index": 0,
+    "hint": "The parts are the same size, so compare how many.",
+    "source": "generated"
+  },
+  {
+    "id": 1422,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Which is smaller: 2/7 or 6/7?",
+    "options": [
+      "2/7",
+      "6/7"
+    ],
+    "correct_index": 0,
+    "hint": "Both wholes are split the same way.",
+    "source": "generated"
+  },
+  {
+    "id": 1423,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "What is half of 18?",
+    "options": [
+      "10",
+      "6",
+      "9",
+      "8"
+    ],
+    "correct_index": 2,
+    "hint": "Share eighteen equally between two groups.",
+    "source": "generated"
+  },
+  {
+    "id": 1424,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "What is one quarter of 20?",
+    "options": [
+      "4",
+      "10",
+      "15",
+      "5"
+    ],
+    "correct_index": 3,
+    "hint": "Divide the total into four equal groups.",
+    "source": "generated"
+  },
+  {
+    "id": 1425,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "What is one third of 12?",
+    "options": [
+      "6",
+      "3",
+      "9",
+      "4"
+    ],
+    "correct_index": 3,
+    "hint": "Make three equal shares.",
+    "source": "generated"
+  },
+  {
+    "id": 1426,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "What is three quarters of 16?",
+    "options": [
+      "8",
+      "14",
+      "12",
+      "4"
+    ],
+    "correct_index": 2,
+    "hint": "Find one quarter, then take three of those shares.",
+    "source": "generated"
+  },
+  {
+    "id": 1427,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "What is two thirds of 15?",
+    "options": [
+      "10",
+      "12",
+      "5",
+      "13"
+    ],
+    "correct_index": 0,
+    "hint": "Find one third first and double it.",
+    "source": "generated"
+  },
+  {
+    "id": 1428,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "What is 1/5 + 2/5?",
+    "options": [
+      "3/5",
+      "2/5",
+      "1/5",
+      "3/10"
+    ],
+    "correct_index": 0,
+    "hint": "Add counts of same-size fifths.",
+    "source": "generated"
+  },
+  {
+    "id": 1429,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "What is 4/6 − 1/6?",
+    "options": [
+      "3/6",
+      "4/5",
+      "5/6",
+      "3/0"
+    ],
+    "correct_index": 0,
+    "hint": "Remove one sixth from four sixths.",
+    "source": "generated"
+  },
+  {
+    "id": 1430,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "A cake is cut into 8 equal pieces. Five are eaten. What fraction remains?",
+    "options": [
+      "8/3",
+      "3/8",
+      "5/8",
+      "3/5"
+    ],
+    "correct_index": 1,
+    "hint": "Count the uneaten pieces out of the original total.",
+    "source": "generated"
+  },
+  {
+    "id": 1431,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Can two unequal pieces both be called halves of the same whole?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 0,
+    "hint": "Halves must be equal shares.",
+    "source": "generated"
+  },
+  {
+    "id": 1432,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Which pair adds to one whole?",
+    "options": [
+      "1/4 and 3/4",
+      "1/4 and 2/4",
+      "1/4 and 1/4"
+    ],
+    "correct_index": 0,
+    "hint": "Four quarters make the whole.",
+    "source": "generated"
+  },
+  {
+    "id": 1433,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "A rectangle is divided into 6 equal boxes; 2 are coloured. Which fraction describes the coloured boxes?",
+    "options": [
+      "2/6",
+      "6/2",
+      "2/4",
+      "4/6"
+    ],
+    "correct_index": 0,
+    "hint": "Use the number coloured and the total number.",
+    "source": "generated"
+  },
+  {
+    "id": 1434,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "A book costs ₹65 and a pen ₹18. What is the total?",
+    "options": [
+      "₹73",
+      "₹82",
+      "₹93",
+      "₹83"
+    ],
+    "correct_index": 3,
+    "hint": "Add the two prices.",
+    "source": "generated"
+  },
+  {
+    "id": 1435,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You pay ₹100 for a ₹76 item. What change is due?",
+    "options": [
+      "₹14",
+      "₹24",
+      "₹34",
+      "₹23"
+    ],
+    "correct_index": 1,
+    "hint": "Subtract the price from the payment.",
+    "source": "generated"
+  },
+  {
+    "id": 1436,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Four notebooks cost ₹12 each. How much do they cost altogether?",
+    "options": [
+      "₹48",
+      "₹52",
+      "₹16",
+      "₹36"
+    ],
+    "correct_index": 0,
+    "hint": "Multiply equal prices by the number bought.",
+    "source": "generated"
+  },
+  {
+    "id": 1437,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Three pencils cost ₹21 in total. If their prices are equal, what does one cost?",
+    "options": [
+      "₹7",
+      "₹6",
+      "₹8",
+      "₹9"
+    ],
+    "correct_index": 0,
+    "hint": "Share the total cost among three pencils.",
+    "source": "generated"
+  },
+  {
+    "id": 1438,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You have ₹50. You buy items costing ₹18 and ₹17. How much remains?",
+    "options": [
+      "₹25",
+      "₹15",
+      "₹16",
+      "₹14"
+    ],
+    "correct_index": 1,
+    "hint": "Add the spending before subtracting it.",
+    "source": "generated"
+  },
+  {
+    "id": 1439,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Which is worth more: two ₹20 notes or seven ₹5 coins?",
+    "options": [
+      "seven ₹5 coins",
+      "two ₹20 notes"
+    ],
+    "correct_index": 1,
+    "hint": "Find each set's total value before comparing.",
+    "source": "generated"
+  },
+  {
+    "id": 1440,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "How many ₹10 coins make ₹80?",
+    "options": [
+      "10",
+      "8",
+      "9",
+      "7"
+    ],
+    "correct_index": 1,
+    "hint": "Divide the total by each coin's value.",
+    "source": "generated"
+  },
+  {
+    "id": 1441,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You save ₹15 each week for 4 weeks. What is your total saving?",
+    "options": [
+      "₹55",
+      "₹60",
+      "₹45",
+      "₹75"
+    ],
+    "correct_index": 1,
+    "hint": "Count four equal weekly amounts.",
+    "source": "generated"
+  },
+  {
+    "id": 1442,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "A toy costs ₹95. You have ₹68. How much more is needed?",
+    "options": [
+      "₹17",
+      "₹27",
+      "₹26",
+      "₹37"
+    ],
+    "correct_index": 1,
+    "hint": "Find the gap between the price and your money.",
+    "source": "generated"
+  },
+  {
+    "id": 1443,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "A ticket costs ₹25. What is the cost of tickets for 2 adults and 2 children if everyone pays the same?",
+    "options": [
+      "₹125",
+      "₹50",
+      "₹75",
+      "₹100"
+    ],
+    "correct_index": 3,
+    "hint": "Count all four people before multiplying.",
+    "source": "generated"
+  },
+  {
+    "id": 1444,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "How many centimetres are in 2 metres?",
+    "options": [
+      "2000",
+      "100",
+      "20",
+      "200"
+    ],
+    "correct_index": 3,
+    "hint": "One metre contains one hundred centimetres.",
+    "source": "generated"
+  },
+  {
+    "id": 1445,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Convert 150 cm into metres and centimetres.",
+    "options": [
+      "1 m 50 cm",
+      "1 m 5 cm",
+      "15 m",
+      "50 m 1 cm"
+    ],
+    "correct_index": 0,
+    "hint": "Group a hundred centimetres into one metre.",
+    "source": "generated"
+  },
+  {
+    "id": 1446,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "How many grams are in 1 kilogram?",
+    "options": [
+      "10",
+      "100",
+      "1000",
+      "500"
+    ],
+    "correct_index": 2,
+    "hint": "Kilo- means a thousand.",
+    "source": "generated"
+  },
+  {
+    "id": 1447,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "How many millilitres are in 1 litre?",
+    "options": [
+      "10",
+      "500",
+      "100",
+      "1000"
+    ],
+    "correct_index": 3,
+    "hint": "A litre is made of a thousand of these smaller units.",
+    "source": "generated"
+  },
+  {
+    "id": 1448,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A jug holds 2 litres. How many 500 ml bottles fill it exactly?",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "correct_index": 2,
+    "hint": "Convert to the same unit before dividing.",
+    "source": "generated"
+  },
+  {
+    "id": 1449,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A bag has 750 g of rice. Add 250 g. What is the new mass in grams?",
+    "options": [
+      "950 g",
+      "1000 g",
+      "1100 g",
+      "900 g"
+    ],
+    "correct_index": 1,
+    "hint": "Combine the two masses.",
+    "source": "generated"
+  },
+  {
+    "id": 1450,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A ribbon is 3 m long. You cut off 75 cm. How many centimetres remain?",
+    "options": [
+      "225 cm",
+      "175 cm",
+      "275 cm",
+      "250 cm"
+    ],
+    "correct_index": 0,
+    "hint": "Change metres to centimetres before subtracting.",
+    "source": "generated"
+  }
+]

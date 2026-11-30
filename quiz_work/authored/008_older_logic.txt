@@ -1,0 +1,60 @@
+8-9 | Logic
+Alternating rules | Start at 4. Add 3, then double, and repeat: 4, 7, 14, 17, __. | 34 | 20 ~ 31 ~ 37 | The next step uses the second operation again.
+Growing differences | The jumps increase by 1: 2, 3, 5, 8, __. What comes next? | 12 | 10 ~ 11 ~ 13 | Write down the differences between neighbouring terms.
+Shrinking differences | The jumps are minus 5, minus 4, minus 3, minus 2: 20, 15, 11, 8, __. | 6 | 5 ~ 7 ~ 10 | Use the final stated jump.
+Number rules | A machine triples a number, then adds 1. What output comes from 5? | 16 | 15 ~ 18 ~ 6 | Follow the two steps in the given order.
+Number rules | A machine subtracts 2, then doubles. What output comes from 9? | 14 | 16 ~ 18 ~ 7 | Do the subtraction before making two equal groups.
+Inverse rules | A machine adds 4. Its output is 13. What was the input? | 9 | 17 ~ 8 ~ 7 | Undo the machine's action.
+Inverse rules | A machine doubles its input. Its output is 18. What went in? | 9 | 16 ~ 20 ~ 36 | Use the inverse of doubling.
+Repeating positions | A pattern repeats triangle, circle, square. What is the eighth shape? | circle | triangle ~ square | Group the positions in threes, then count the remainder.
+Repeating positions | A bead string repeats red, blue, blue, yellow. What is the tenth bead? | blue | red ~ yellow | Complete two groups of four, then count onward.
+Letter rules | Move three letters forward each time: B, E, H, __. | K | I ~ J ~ L | Count the same number of alphabet steps.
+Letter rules | Move backward two letters each time: Z, X, V, __. | T | U ~ S ~ W | Use alphabet order in reverse.
+Letter rules | The pairs are AB, CD, EF, __. | GH | FG ~ HI ~ GI | Continue with the next two unused letters.
+Codes | In a code, A=1, B=2 and C=3. What is CAB? | 3-1-2 | 1-2-3 ~ 2-1-3 ~ 3-2-1 | Translate each letter without changing its order.
+Codes | Use A=1, B=2, C=3, D=4, E=5. Which word is 2-5-4? | BED | BAD ~ DAB | Match each number to its letter.
+Codes | A code replaces each letter with the next letter: CAT becomes DBU. What is DOG? | EPH | EOG ~ CNE ~ FQI | Move every letter forward exactly once.
+Codes | In a game, ★ means add 2 and ● means subtract 1. Starting at 5, what does ★ then ● give? | 6 | 7 ~ 8 ~ 4 | Follow the symbols from left to right.
+Codes | If △ means turn left and □ means move forward, which code means forward, left, forward? | □ △ □ | △ □ △ ~ □ □ △ | Translate each action in the same order.
+Logical order | Tara is older than Uma. Uma is older than Vina. Who is youngest? | Vina | Tara ~ Uma | Put the ages in a single ordered chain.
+Logical order | A red book is thicker than a blue book. A green book is thicker than the red one. Which is thickest? | green book | blue book ~ red book | Compare the green and red books first.
+Logical order | Arun finishes before Bela but after Charu. Who finishes second? | Arun | Bela ~ Charu | Place the three children from first to last.
+Logical order | Box P is lighter than Q. Q and R have equal mass. Which is lighter than R? | P | Q ~ neither | Replace Q with its equal partner.
+Position | Five children stand in a row. Nina is third from the left. What is her position from the right? | third | second ~ fourth ~ fifth | The middle position stays in the middle.
+Position | Six flags are in a row. A green flag is second from the right. What is its position from the left? | fifth | second ~ fourth ~ sixth | Count all six positions, then locate the flag.
+Position | A is immediately before B, and B immediately before C. Which letter is between the others? | B | A ~ C | Use both neighbouring relationships.
+Seating | Asha, Ben and Chet sit in a row. Ben is at the left end. Asha is not next to Ben. Who sits in the middle? | Chet | Asha ~ Ben | Fill the two ends using the clues first.
+Seating | Four seats are numbered 1 to 4 from left to right. Ria sits in 2 and Om immediately to her right. Where is Om? | seat 3 | seat 1 ~ seat 4 | Move one position in the stated direction.
+Directions | You face north and make a quarter-turn clockwise. Which direction do you face? | east | west ~ south | Use the order north, east, south, west.
+Directions | You face east and make a half-turn. Which direction do you face? | west | north ~ south | A half-turn faces the opposite direction.
+Directions | You walk two steps north, then two steps south. Where are you relative to the start? | at the starting point | two steps north ~ four steps south | Opposite equal movements cancel.
+Directions | A school is east of a park. In which direction is the park from the school? | west | east ~ north | Reverse the relationship.
+Routes | The only route is home → shop → bridge → school. What lies between the shop and school? | bridge | home ~ nothing | Follow the connected places in order.
+Routes | Route A takes 7 minutes then 6 minutes. Route B takes 10 minutes in all. Which is quicker? | route B | route A ~ they take equal time | Add the two parts of A before comparing.
+Set reasoning | All roses here are plants. All plants here need water. What follows about these roses? | they need water | they are all red ~ they grow without water | Pass the second rule through the first group.
+Set reasoning | All books on shelf A are storybooks. Some storybooks are on shelf B. Must every storybook be on shelf A? | no | yes | A rule about one shelf does not cover every storybook.
+Set reasoning | No red counters are in the bag. Could a counter drawn from it be red? | no | yes | Use the exclusion in the first sentence.
+Set reasoning | Some children in a class wear glasses. Does this prove that every child wears glasses? | no | yes | Some does not mean all.
+Conditional rules | If it rains, the game moves indoors. It is raining. Where should the game be? | indoors | outdoors ~ nowhere is allowed | The stated condition has been met.
+Conditional rules | You may enter only if you have both a badge and a ticket. Kiran has a badge but no ticket. May Kiran enter? | no | yes | Check every required condition.
+Conditional rules | A prize goes to anyone with a red card OR a blue card. Anu has a blue card. Does she qualify? | yes | no | Either listed colour is enough under this rule.
+Elimination | Three boxes hold a ball, a doll and a kite, one each. Box A has the ball. Box B does not have the doll. What is in B? | kite | ball ~ doll | Remove the known item and the forbidden item.
+Elimination | Dev, Ira and Jai own a cat, dog and fish, one each. Dev has the dog. Ira does not have the cat. Who has the cat? | Jai | Dev ~ Ira | Assign the remaining pets without repeating one.
+Elimination | A number is 6, 7 or 8. It is even and greater than 6. What is it? | 8 | 6 ~ 7 | Use both clues together.
+Elimination | A shape has four sides and all four are equal. It also has four right angles. Which fits? | square | non-square rectangle ~ triangle | Every stated feature must hold.
+Truth testing | Someone says “All birds can fly.” Which example disproves the claim? | an ostrich | a flying pigeon ~ a flying crow | One non-flying bird is enough to disprove all.
+Truth testing | Someone says “Every number ending in 0 is odd.” Which fact shows the error? | 10 divides into two equal whole-number groups | 11 is odd ~ 13 comes after 12 | Test the claim with a number ending in 0.
+Evidence | A playground is wet. Does that alone prove it rained? | no, a hose could also have wet it | yes, rain is the only possibility | Consider another cause for the same observation.
+Evidence | A closed box weighs more after an object is put in. What can you infer? | something with mass was added | the object must be red ~ the object must be a ball | The weighing tells you about mass, not colour or shape.
+Fair tests | To compare two paper towels' absorbency, what should stay the same? | the amount of water used | the colour of the table only ~ the brand must be identical | Change the towel type, not the test conditions.
+Fair tests | Two plants get equal soil and water. One is in light and one in darkness. What factor is being compared? | light | pot shape ~ type of water | Find the condition that differs.
+Planning | You must wash fruit before cutting it and cut it before serving. Which order follows both rules? | wash, cut, serve | cut, wash, serve ~ serve, cut, wash | Link the before relationships.
+Planning | A craft needs glue to dry before painting. What should happen immediately before painting? | allow the glue to dry | pack the finished craft ~ wash the paintbrush after use | Check the step that makes painting possible.
+Planning | A team has one paintbrush. How can three children each paint without buying another? | agree on turns | all pull it at once ~ hide it | Share the limited tool in an organized way.
+Possibility | A bag has only yellow and green marbles. Which colour is impossible to draw? | purple | yellow ~ green | Check which colours are absent.
+Certainty | A bag contains only blue beads. Without looking, what can you be certain about one drawn bead? | it is blue | it is the largest ~ it weighs exactly one gram | Only one property is given for every bead.
+Counting possibilities | You can choose a red or blue shirt and black or white shorts. How many different outfits are possible? | 4 | 2 ~ 3 ~ 6 | Pair each shirt with each pair of shorts.
+Counting possibilities | A snack choice is one fruit: apple, banana or pear. A drink is milk or water. How many fruit-and-drink pairs are possible? | 6 | 3 ~ 5 ~ 8 | Each fruit can go with either drink.
+Missing information | You know a bus has 20 passengers. Can you tell how many are children without more information? | no | yes | The total does not tell you the types of passengers.
+Constraint checking | A game needs exactly three players. Which group can play without adding or removing anyone? | Asha, Ravi and Neel | Asha and Ravi ~ Asha, Ravi, Neel and Tara | Count each member and check the rule.
+Calendar reasoning | A club meets every other day starting Monday. What is its third meeting day that week? | Friday | Wednesday ~ Thursday ~ Saturday | List the first three meetings with one day between them.

@@ -1,0 +1,764 @@
+[
+  {
+    "id": 901,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who makes wooden tables and chairs?",
+    "options": [
+      "sailor",
+      "dentist",
+      "carpenter"
+    ],
+    "correct_index": 2,
+    "hint": "Think of working with wood.",
+    "source": "generated"
+  },
+  {
+    "id": 902,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who makes clay pots?",
+    "options": [
+      "electrician",
+      "potter",
+      "tailor"
+    ],
+    "correct_index": 1,
+    "hint": "This person shapes wet clay.",
+    "source": "generated"
+  },
+  {
+    "id": 903,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Where can people buy vegetables?",
+    "options": [
+      "market",
+      "railway track",
+      "swimming pool"
+    ],
+    "correct_index": 0,
+    "hint": "Think of stalls displaying produce.",
+    "source": "generated"
+  },
+  {
+    "id": 904,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Why do people form a queue?",
+    "options": [
+      "to wait fairly for their turns",
+      "to push others away",
+      "to block every exit"
+    ],
+    "correct_index": 0,
+    "hint": "A line helps everyone know whose turn comes next.",
+    "source": "generated"
+  },
+  {
+    "id": 905,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which carries many passengers along a road?",
+    "options": [
+      "canoe",
+      "helicopter",
+      "bus"
+    ],
+    "correct_index": 2,
+    "hint": "It stops at places where people board and leave.",
+    "source": "generated"
+  },
+  {
+    "id": 906,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which vehicle can take sick or injured people for urgent medical help?",
+    "options": [
+      "cargo ship",
+      "tractor",
+      "ambulance"
+    ],
+    "correct_index": 2,
+    "hint": "It is equipped for emergency care during travel.",
+    "source": "generated"
+  },
+  {
+    "id": 907,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which vehicle is often used to pull farm equipment?",
+    "options": [
+      "scooter",
+      "glider",
+      "tractor"
+    ],
+    "correct_index": 2,
+    "hint": "Think of work in a field.",
+    "source": "generated"
+  },
+  {
+    "id": 908,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which place is used for aeroplanes to take off and land?",
+    "options": [
+      "airport",
+      "railway station",
+      "bus stop"
+    ],
+    "correct_index": 0,
+    "hint": "Aeroplanes need runways.",
+    "source": "generated"
+  },
+  {
+    "id": 909,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which place is used to board a train?",
+    "options": [
+      "railway station",
+      "harbour",
+      "airport"
+    ],
+    "correct_index": 0,
+    "hint": "Look for platforms beside tracks.",
+    "source": "generated"
+  },
+  {
+    "id": 910,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Road safety",
+    "question": "What does a red traffic light tell road vehicles to do?",
+    "options": [
+      "stop",
+      "turn any way",
+      "go faster"
+    ],
+    "correct_index": 0,
+    "hint": "Drivers must wait for the appropriate signal.",
+    "source": "generated"
+  },
+  {
+    "id": 911,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Road safety",
+    "question": "Where should pedestrians walk when one is available?",
+    "options": [
+      "footpath",
+      "between moving cars",
+      "middle of the road"
+    ],
+    "correct_index": 0,
+    "hint": "Choose the part set aside for people on foot.",
+    "source": "generated"
+  },
+  {
+    "id": 912,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Road safety",
+    "question": "Why should children cross a busy road with a trusted adult?",
+    "options": [
+      "roads have no risks",
+      "cars always stop for children",
+      "an adult can help judge traffic safely"
+    ],
+    "correct_index": 2,
+    "hint": "Traffic can be hard to judge alone.",
+    "source": "generated"
+  },
+  {
+    "id": 913,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Road safety",
+    "question": "What should you do when a school bus is moving?",
+    "options": [
+      "lean far out",
+      "stand by the open door",
+      "remain seated safely"
+    ],
+    "correct_index": 2,
+    "hint": "Think about sudden turns or stops.",
+    "source": "generated"
+  },
+  {
+    "id": 914,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Why should rubbish not be thrown into rivers?",
+    "options": [
+      "rivers need plastic",
+      "it can harm water and living things",
+      "litter makes all water safe"
+    ],
+    "correct_index": 1,
+    "hint": "Think about plants, animals and people using the water.",
+    "source": "generated"
+  },
+  {
+    "id": 915,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Which can usually be used many times?",
+    "options": [
+      "a sturdy steel lunchbox",
+      "a broken disposable plate",
+      "a torn paper wrapper"
+    ],
+    "correct_index": 0,
+    "hint": "Look for something durable and washable.",
+    "source": "generated"
+  },
+  {
+    "id": 916,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "What can you do with paper that is blank on one side?",
+    "options": [
+      "use the blank side",
+      "throw it away immediately",
+      "soak every sheet in oil"
+    ],
+    "correct_index": 0,
+    "hint": "Think of another useful job for it.",
+    "source": "generated"
+  },
+  {
+    "id": 917,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Why should we switch off an unused light?",
+    "options": [
+      "to save electricity",
+      "to grow a tree instantly",
+      "to make more daylight"
+    ],
+    "correct_index": 0,
+    "hint": "The light needs energy while it is on.",
+    "source": "generated"
+  },
+  {
+    "id": 918,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which material is used in many transparent windows?",
+    "options": [
+      "glass",
+      "cardboard",
+      "wool"
+    ],
+    "correct_index": 0,
+    "hint": "You can see through it.",
+    "source": "generated"
+  },
+  {
+    "id": 919,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which object is usually made mainly of rubber?",
+    "options": [
+      "a steel spoon",
+      "an eraser",
+      "a clay pot"
+    ],
+    "correct_index": 1,
+    "hint": "Think of the flexible object used to remove pencil marks.",
+    "source": "generated"
+  },
+  {
+    "id": 920,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which material soaks up spilled water well?",
+    "options": [
+      "metal sheet",
+      "cotton cloth",
+      "plastic ruler"
+    ],
+    "correct_index": 1,
+    "hint": "Choose a material that absorbs water.",
+    "source": "generated"
+  },
+  {
+    "id": 921,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which item is likely to break if dropped on a hard floor?",
+    "options": [
+      "glass tumbler",
+      "cloth bag",
+      "soft ball"
+    ],
+    "correct_index": 0,
+    "hint": "Think about a hard but brittle material.",
+    "source": "generated"
+  },
+  {
+    "id": 922,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "Which greeting can show respect when meeting someone?",
+    "options": [
+      "Namaste",
+      "Be quiet",
+      "Go away"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a welcoming word.",
+    "source": "generated"
+  },
+  {
+    "id": 923,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "Why should we respect festivals celebrated by other families?",
+    "options": [
+      "everyone must celebrate the same way",
+      "only one family matters",
+      "people have different traditions"
+    ],
+    "correct_index": 2,
+    "hint": "Think about kindness toward differences.",
+    "source": "generated"
+  },
+  {
+    "id": 924,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "What is a traditional rangoli made to decorate?",
+    "options": [
+      "a moving bus wheel",
+      "the floor or entrance",
+      "the inside of a drinking bottle"
+    ],
+    "correct_index": 1,
+    "hint": "Think of patterns placed near a doorway.",
+    "source": "generated"
+  },
+  {
+    "id": 925,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Cooperation",
+    "question": "Two children want the same swing. What is a fair solution?",
+    "options": [
+      "push each other",
+      "agree to take turns",
+      "let one keep it forever"
+    ],
+    "correct_index": 1,
+    "hint": "Both children should get a chance.",
+    "source": "generated"
+  },
+  {
+    "id": 926,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Cooperation",
+    "question": "A new child does not know the classroom. How can you help?",
+    "options": [
+      "show them useful places",
+      "hide their bag",
+      "refuse to speak"
+    ],
+    "correct_index": 0,
+    "hint": "Think of what would make someone feel welcome.",
+    "source": "generated"
+  },
+  {
+    "id": 927,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "Someone asks you to keep an uncomfortable secret from your family. What should you do?",
+    "options": [
+      "keep it even if you feel unsafe",
+      "tell a trusted adult",
+      "go away alone with them"
+    ],
+    "correct_index": 1,
+    "hint": "You can always ask for help when something feels wrong.",
+    "source": "generated"
+  },
+  {
+    "id": 928,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "What should you do during a school safety drill?",
+    "options": [
+      "push to get ahead",
+      "follow the teacher's instructions calmly",
+      "hide and stay silent"
+    ],
+    "correct_index": 1,
+    "hint": "Practising calmly helps everyone stay organized.",
+    "source": "generated"
+  },
+  {
+    "id": 929,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "You smell smoke indoors. What is a sensible first response for a child?",
+    "options": [
+      "alert an adult and follow safety instructions",
+      "search alone for the fire",
+      "hide under a bed"
+    ],
+    "correct_index": 0,
+    "hint": "Get responsible help promptly.",
+    "source": "generated"
+  },
+  {
+    "id": 930,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Technology",
+    "question": "Which computer part shows pictures and words?",
+    "options": [
+      "monitor",
+      "keyboard",
+      "mouse"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the screen you look at.",
+    "source": "generated"
+  },
+  {
+    "id": 931,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Number patterns",
+    "question": "What number comes next: 3, 6, 9, ...?",
+    "options": [
+      "13",
+      "10",
+      "12",
+      "11"
+    ],
+    "correct_index": 2,
+    "hint": "Add 3 each time.",
+    "source": "html_existing"
+  },
+  {
+    "id": 932,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What comes next: circle, square, square, circle, square, square, __?",
+    "options": [
+      "square",
+      "star",
+      "triangle",
+      "circle"
+    ],
+    "correct_index": 3,
+    "hint": "Look at the repeating group of three.",
+    "source": "generated"
+  },
+  {
+    "id": 933,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sorting",
+    "question": "Which one does not belong?",
+    "options": [
+      "train",
+      "bicycle",
+      "banana",
+      "bus"
+    ],
+    "correct_index": 2,
+    "hint": "Three are ways to travel.",
+    "source": "generated"
+  },
+  {
+    "id": 934,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sequences",
+    "question": "A seed grows into a plant. What happens before a flower appears?",
+    "options": [
+      "the plant makes a seed again",
+      "the fruit is eaten",
+      "the seed sprouts",
+      "a ripe fruit falls"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the first small shoot.",
+    "source": "generated"
+  },
+  {
+    "id": 935,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Relationships",
+    "question": "A puppy grows into a dog. A kitten grows into a __.",
+    "options": [
+      "cat",
+      "goat",
+      "cow",
+      "duck"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the kitten’s parent.",
+    "source": "generated"
+  },
+  {
+    "id": 936,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Directions",
+    "question": "Mina faces the door. She makes a half-turn. Which way does she face?",
+    "options": [
+      "toward the door",
+      "toward the ceiling",
+      "toward the floor",
+      "away from the door"
+    ],
+    "correct_index": 3,
+    "hint": "A half-turn points her in the opposite direction.",
+    "source": "generated"
+  },
+  {
+    "id": 937,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Reasoning",
+    "question": "All toys in a box are wooden. One toy is a car. What must be true of the car?",
+    "options": [
+      "it is wooden",
+      "it has six wheels",
+      "it is blue"
+    ],
+    "correct_index": 0,
+    "hint": "Only the material is stated for every toy.",
+    "source": "generated"
+  },
+  {
+    "id": 938,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Ordering",
+    "question": "Put these in a useful order: wash hands, eat food, dry hands. What comes immediately before eating?",
+    "options": [
+      "sleep",
+      "dry hands",
+      "play",
+      "wash hands"
+    ],
+    "correct_index": 1,
+    "hint": "After washing, hands are wet.",
+    "source": "generated"
+  },
+  {
+    "id": 939,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What comes next: 10, 8, 6, 4, __?",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "2"
+    ],
+    "correct_index": 3,
+    "hint": "Take away 2 each time.",
+    "source": "generated"
+  },
+  {
+    "id": 940,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Comparisons",
+    "question": "Asha is taller than Ben. Ben is taller than Chet. Who is shortest?",
+    "options": [
+      "Ben",
+      "Asha",
+      "Chet"
+    ],
+    "correct_index": 2,
+    "hint": "Put all three children in order from tallest to shortest.",
+    "source": "generated"
+  },
+  {
+    "id": 941,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Everyday reasoning",
+    "question": "A book is too high to reach. What is a safe choice?",
+    "options": [
+      "ask an adult for help",
+      "throw a toy at it",
+      "climb an unsteady chair",
+      "pull the shelf"
+    ],
+    "correct_index": 0,
+    "hint": "Choose help instead of climbing on something unsteady.",
+    "source": "generated"
+  },
+  {
+    "id": 942,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "A pattern should alternate red and blue. Find the error: red, blue, red, red, red, blue.",
+    "options": [
+      "the fourth colour should be blue",
+      "the second colour should be red",
+      "the first colour should be blue"
+    ],
+    "correct_index": 0,
+    "hint": "Check each position against the repeating pair.",
+    "source": "generated"
+  },
+  {
+    "id": 943,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Odd one out",
+    "question": "Which does not belong with the others?",
+    "options": [
+      "eraser",
+      "banana",
+      "ruler",
+      "pencil"
+    ],
+    "correct_index": 1,
+    "hint": "Three are used for schoolwork.",
+    "source": "generated"
+  },
+  {
+    "id": 944,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sequences",
+    "question": "Why is an orange peel usually put in a suitable food-waste bin rather than left on a path?",
+    "options": [
+      "someone could slip on it",
+      "paths need peels to stay clean",
+      "it will turn into a road sign"
+    ],
+    "correct_index": 0,
+    "hint": "Think about a person stepping on the peel.",
+    "source": "generated"
+  },
+  {
+    "id": 945,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which object goes with writing on a blackboard?",
+    "options": [
+      "soap",
+      "fork",
+      "chalk",
+      "pillow"
+    ],
+    "correct_index": 2,
+    "hint": "Teachers can make marks with it.",
+    "source": "generated"
+  },
+  {
+    "id": 946,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What is missing: 11, 13, 15, __, 19?",
+    "options": [
+      "18",
+      "16",
+      "20",
+      "17"
+    ],
+    "correct_index": 3,
+    "hint": "Count forward by twos.",
+    "source": "generated"
+  },
+  {
+    "id": 947,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Classification",
+    "question": "Which group contains only fruits?",
+    "options": [
+      "apple, chair, mango",
+      "apple, mango, banana",
+      "banana, shoe, apple",
+      "spoon, mango, cup"
+    ],
+    "correct_index": 1,
+    "hint": "All the items should be foods that grow on plants.",
+    "source": "generated"
+  },
+  {
+    "id": 948,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Direction",
+    "question": "A ball rolls into a box. Where is it now?",
+    "options": [
+      "under the floor",
+      "above the box",
+      "inside the box",
+      "behind the Sun"
+    ],
+    "correct_index": 2,
+    "hint": "Think about the word “into”.",
+    "source": "generated"
+  },
+  {
+    "id": 949,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Reasoning",
+    "question": "All three cups are empty. Is there water in any of the cups?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 1,
+    "hint": "What does empty mean?",
+    "source": "generated"
+  },
+  {
+    "id": 950,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Comparisons",
+    "question": "A ribbon is longer than a string. Which is shorter?",
+    "options": [
+      "string",
+      "ribbon"
+    ],
+    "correct_index": 0,
+    "hint": "Compare the two lengths.",
+    "source": "generated"
+  }
+]

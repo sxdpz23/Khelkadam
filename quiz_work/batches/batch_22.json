@@ -1,0 +1,728 @@
+[
+  {
+    "id": 1051,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Height",
+    "question": "One tower is 6 equal blocks tall, another 4. Which is taller?",
+    "options": [
+      "the 4-block tower",
+      "the 6-block tower"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the number of stacked blocks.",
+    "source": "generated"
+  },
+  {
+    "id": 1052,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Height",
+    "question": "Two towers have 3 equal blocks each. Are their heights equal?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 0,
+    "hint": "The blocks and counts are the same.",
+    "source": "generated"
+  },
+  {
+    "id": 1053,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Height",
+    "question": "A plant reaches your knee. Another reaches your waist. Which is taller?",
+    "options": [
+      "the knee-high plant",
+      "the waist-high plant"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the two points on your body.",
+    "source": "generated"
+  },
+  {
+    "id": 1054,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Width",
+    "question": "Which opening is wider: one that fits a big box or one that fits only a small box?",
+    "options": [
+      "the one that fits only the small box",
+      "the one that fits the big box"
+    ],
+    "correct_index": 1,
+    "hint": "Think about space from side to side.",
+    "source": "generated"
+  },
+  {
+    "id": 1055,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Length",
+    "question": "A rope is folded in half. Does folding make the whole rope shorter if you straighten it again?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 0,
+    "hint": "Folding does not cut off any rope.",
+    "source": "generated"
+  },
+  {
+    "id": 1056,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Mass",
+    "question": "A balance has a stone on one side and a feather on the other. The stone side goes down. Which is heavier?",
+    "options": [
+      "stone",
+      "feather"
+    ],
+    "correct_index": 0,
+    "hint": "The lower side holds more weight.",
+    "source": "generated"
+  },
+  {
+    "id": 1057,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Mass",
+    "question": "An empty bag is filled with books. Does it become heavier?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 1,
+    "hint": "The books add weight.",
+    "source": "generated"
+  },
+  {
+    "id": 1058,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Mass",
+    "question": "You take toys out of a full box. Does the box become lighter?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 0,
+    "hint": "Less is left inside to carry.",
+    "source": "generated"
+  },
+  {
+    "id": 1059,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Mass",
+    "question": "Two balance pans stay level. What does that tell us?",
+    "options": [
+      "the weights are equal",
+      "one side must be heavier",
+      "both things must be the same colour"
+    ],
+    "correct_index": 0,
+    "hint": "Compare the pans' positions.",
+    "source": "generated"
+  },
+  {
+    "id": 1060,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Size",
+    "question": "Which ball fits through a hole smaller than a big ball but larger than a small ball?",
+    "options": [
+      "big ball",
+      "small ball"
+    ],
+    "correct_index": 1,
+    "hint": "Compare each ball with the opening.",
+    "source": "generated"
+  },
+  {
+    "id": 1061,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Size",
+    "question": "Which is tallest: a 2-block tower, a 5-block tower or a 3-block tower?",
+    "options": [
+      "the 5-block tower",
+      "the 3-block tower",
+      "the 2-block tower"
+    ],
+    "correct_index": 0,
+    "hint": "All the blocks are equal in height.",
+    "source": "generated"
+  },
+  {
+    "id": 1062,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "What should you use to compare two ribbons fairly?",
+    "options": [
+      "crumple one into a ball",
+      "line up one end of each",
+      "hide one ribbon"
+    ],
+    "correct_index": 1,
+    "hint": "Begin both measurements at the same point.",
+    "source": "generated"
+  },
+  {
+    "id": 1063,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "Which holds more water: a large bucket or a small cup?",
+    "options": [
+      "small cup",
+      "large bucket"
+    ],
+    "correct_index": 1,
+    "hint": "Picture filling each one to the top.",
+    "source": "generated"
+  },
+  {
+    "id": 1064,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "A cup has water up to its rim. Is it full or empty?",
+    "options": [
+      "full",
+      "empty"
+    ],
+    "correct_index": 0,
+    "hint": "Look at how much space is left for water.",
+    "source": "generated"
+  },
+  {
+    "id": 1065,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "A jug has no water in it. Is it full or empty?",
+    "options": [
+      "empty",
+      "full"
+    ],
+    "correct_index": 0,
+    "hint": "No water means nothing is inside to pour.",
+    "source": "generated"
+  },
+  {
+    "id": 1066,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "Water fills half of a glass. Is the glass completely full?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 1,
+    "hint": "There is still space above the water.",
+    "source": "generated"
+  },
+  {
+    "id": 1067,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "You pour a full cup into an empty bowl that is much larger. Must the bowl become full?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 1,
+    "hint": "The bowl has room for more than one cup.",
+    "source": "generated"
+  },
+  {
+    "id": 1068,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "Which tool helps pour water into a bottle with a narrow opening?",
+    "options": [
+      "ruler",
+      "flat plate",
+      "funnel"
+    ],
+    "correct_index": 2,
+    "hint": "Look for a wide top and narrow lower opening.",
+    "source": "generated"
+  },
+  {
+    "id": 1069,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "Two identical cups are full. One is poured out halfway. Which now holds more water?",
+    "options": [
+      "the cup still full",
+      "the half-full cup"
+    ],
+    "correct_index": 0,
+    "hint": "The cups have equal size, so compare their fill levels.",
+    "source": "generated"
+  },
+  {
+    "id": 1070,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "If water spills out when you add more to a full cup, what does that show?",
+    "options": [
+      "the cup is empty",
+      "the cup has no room for more",
+      "water has no volume"
+    ],
+    "correct_index": 1,
+    "hint": "A full container has reached its capacity.",
+    "source": "generated"
+  },
+  {
+    "id": 1071,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "You pour water from one cup into an identical empty cup without spilling. Is the amount the same?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 0,
+    "hint": "Nothing was added or lost.",
+    "source": "generated"
+  },
+  {
+    "id": 1072,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Capacity",
+    "question": "A small jug fills exactly 2 cups. How many full cups does one jug provide?",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_index": 1,
+    "hint": "Use the stated filling amount.",
+    "source": "generated"
+  },
+  {
+    "id": 1073,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "Which takes less time: one clap or a night's sleep?",
+    "options": [
+      "a night's sleep",
+      "one clap"
+    ],
+    "correct_index": 1,
+    "hint": "Think of how quickly each finishes.",
+    "source": "generated"
+  },
+  {
+    "id": 1074,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "Which usually comes first in a day: breakfast or dinner?",
+    "options": [
+      "breakfast",
+      "dinner"
+    ],
+    "correct_index": 0,
+    "hint": "Think of morning before evening.",
+    "source": "generated"
+  },
+  {
+    "id": 1075,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "Which is later: morning or afternoon?",
+    "options": [
+      "morning",
+      "afternoon"
+    ],
+    "correct_index": 1,
+    "hint": "Follow a day from waking onward.",
+    "source": "generated"
+  },
+  {
+    "id": 1076,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "What do we call the day before today?",
+    "options": [
+      "next week",
+      "yesterday",
+      "tomorrow"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a day that has already passed.",
+    "source": "generated"
+  },
+  {
+    "id": 1077,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "What do we call the day after today?",
+    "options": [
+      "yesterday",
+      "tomorrow",
+      "last week"
+    ],
+    "correct_index": 1,
+    "hint": "Think of the next day to come.",
+    "source": "generated"
+  },
+  {
+    "id": 1078,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "You brush your teeth, then go to bed. Which happens later?",
+    "options": [
+      "brushing your teeth",
+      "going to bed"
+    ],
+    "correct_index": 1,
+    "hint": "The action after then comes later.",
+    "source": "generated"
+  },
+  {
+    "id": 1079,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "A sand timer is finished when all sand reaches the bottom. All its sand is now at the bottom. Is the time up?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 1,
+    "hint": "Check the timer against its stated finishing rule.",
+    "source": "generated"
+  },
+  {
+    "id": 1080,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "Which lasts longer: saying hello or eating a meal?",
+    "options": [
+      "eating a meal",
+      "saying hello"
+    ],
+    "correct_index": 0,
+    "hint": "Think about the time needed for each activity.",
+    "source": "generated"
+  },
+  {
+    "id": 1081,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "One race starts after another ends. Do they happen at the same time?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 0,
+    "hint": "The second waits until the first is finished.",
+    "source": "generated"
+  },
+  {
+    "id": 1082,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Time and order",
+    "question": "You are waiting for your birthday next week. Is it in the past or the future?",
+    "options": [
+      "the future",
+      "the past"
+    ],
+    "correct_index": 0,
+    "hint": "The day has not arrived yet.",
+    "source": "generated"
+  },
+  {
+    "id": 1083,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "You have 1 block and get 1 more. How many blocks now?",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_index": 1,
+    "hint": "Put the two small groups together.",
+    "source": "generated"
+  },
+  {
+    "id": 1084,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Two birds sit on a branch. One joins them. How many birds are there?",
+    "options": [
+      "3",
+      "2",
+      "4"
+    ],
+    "correct_index": 0,
+    "hint": "Count the birds already there and the new one.",
+    "source": "generated"
+  },
+  {
+    "id": 1085,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Join 2 red beads and 2 blue beads. How many beads?",
+    "options": [
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 1,
+    "hint": "Count both colours together.",
+    "source": "generated"
+  },
+  {
+    "id": 1086,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "There are 3 cups. Add 2 cups. How many cups in all?",
+    "options": [
+      "6",
+      "4",
+      "5"
+    ],
+    "correct_index": 2,
+    "hint": "Count on from the first group.",
+    "source": "generated"
+  },
+  {
+    "id": 1087,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "A plate has 4 grapes. Add 1 grape. How many now?",
+    "options": [
+      "6",
+      "5",
+      "3"
+    ],
+    "correct_index": 1,
+    "hint": "Move one number forward.",
+    "source": "generated"
+  },
+  {
+    "id": 1088,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Put 3 shells with 3 shells. How many shells altogether?",
+    "options": [
+      "7",
+      "5",
+      "6"
+    ],
+    "correct_index": 2,
+    "hint": "Make one group from the two equal groups.",
+    "source": "generated"
+  },
+  {
+    "id": 1089,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Six ducks are joined by 4 ducks. How many ducks now?",
+    "options": [
+      "8",
+      "10",
+      "9"
+    ],
+    "correct_index": 1,
+    "hint": "Keep counting after six for the new ducks.",
+    "source": "generated"
+  },
+  {
+    "id": 1090,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "You have 5 crayons and find 2 more. How many crayons?",
+    "options": [
+      "6",
+      "8",
+      "7"
+    ],
+    "correct_index": 2,
+    "hint": "Keep counting from five.",
+    "source": "generated"
+  },
+  {
+    "id": 1091,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Join a group of 4 buttons and a group of 3 buttons. How many?",
+    "options": [
+      "8",
+      "7",
+      "5"
+    ],
+    "correct_index": 1,
+    "hint": "Count all the buttons once.",
+    "source": "generated"
+  },
+  {
+    "id": 1092,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Six children are playing. One more arrives. How many children now?",
+    "options": [
+      "7",
+      "6",
+      "8"
+    ],
+    "correct_index": 0,
+    "hint": "Add one child to the count.",
+    "source": "generated"
+  },
+  {
+    "id": 1093,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Two baskets hold 4 oranges each. How many oranges in both?",
+    "options": [
+      "8",
+      "7",
+      "6"
+    ],
+    "correct_index": 0,
+    "hint": "Count each orange in the two baskets.",
+    "source": "generated"
+  },
+  {
+    "id": 1094,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "You make 5 marks, then 3 more. How many marks?",
+    "options": [
+      "8",
+      "7",
+      "9"
+    ],
+    "correct_index": 0,
+    "hint": "Continue counting after the first five.",
+    "source": "generated"
+  },
+  {
+    "id": 1095,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Six dots and 2 dots make how many dots?",
+    "options": [
+      "10",
+      "8",
+      "7"
+    ],
+    "correct_index": 1,
+    "hint": "Join the groups without skipping any.",
+    "source": "generated"
+  },
+  {
+    "id": 1096,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "There are 7 balloons. Add 1 balloon. How many in all?",
+    "options": [
+      "6",
+      "8",
+      "9"
+    ],
+    "correct_index": 1,
+    "hint": "Count one step beyond seven.",
+    "source": "generated"
+  },
+  {
+    "id": 1097,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Five red flowers and 4 yellow flowers make how many flowers?",
+    "options": [
+      "8",
+      "10",
+      "9"
+    ],
+    "correct_index": 2,
+    "hint": "Count both colours.",
+    "source": "generated"
+  },
+  {
+    "id": 1098,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "There are 6 stones in one hand and 3 in the other. How many stones?",
+    "options": [
+      "8",
+      "9",
+      "7"
+    ],
+    "correct_index": 1,
+    "hint": "Combine the two groups.",
+    "source": "generated"
+  },
+  {
+    "id": 1099,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Seven toy cars and 2 toy buses make how many toys?",
+    "options": [
+      "8",
+      "9",
+      "10"
+    ],
+    "correct_index": 1,
+    "hint": "Every car and bus counts as one toy.",
+    "source": "generated"
+  },
+  {
+    "id": 1100,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "Two children sit down. Eight more sit with them. How many now?",
+    "options": [
+      "8",
+      "9",
+      "10"
+    ],
+    "correct_index": 2,
+    "hint": "Count the new children after the first two.",
+    "source": "generated"
+  }
+]

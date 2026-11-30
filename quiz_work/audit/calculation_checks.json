@@ -1,0 +1,2761 @@
+{
+  "computed_checks": 370,
+  "checks": [
+    {
+      "id": 960,
+      "expression": "1",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 961,
+      "expression": "2",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 962,
+      "expression": "4",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 963,
+      "expression": "3+3",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 964,
+      "expression": "7",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 965,
+      "expression": "4+4",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 966,
+      "expression": "3*3",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 967,
+      "expression": "5+5",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 968,
+      "expression": "0",
+      "expected": 0,
+      "answer": "0",
+      "status": "pass"
+    },
+    {
+      "id": 969,
+      "expression": "5",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 970,
+      "expression": "1",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 971,
+      "expression": "2",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 972,
+      "expression": "3",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 973,
+      "expression": "4",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 976,
+      "expression": "7",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 978,
+      "expression": "9",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 979,
+      "expression": "10",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 980,
+      "expression": "8+1",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 981,
+      "expression": "3-1",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 982,
+      "expression": "3",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 983,
+      "expression": "6",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 984,
+      "expression": "9+1",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 985,
+      "expression": "10-1",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 988,
+      "expression": "4+2",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 989,
+      "expression": "6-2",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 990,
+      "expression": "min(2,6,9)",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 991,
+      "expression": "max(3,5,8)",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 993,
+      "expression": "3",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 994,
+      "expression": "4-1",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 995,
+      "expression": "min(7,4)",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 996,
+      "expression": "8",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 997,
+      "expression": "0+1",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1001,
+      "expression": "5-3",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1003,
+      "expression": "max(8,6)",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1004,
+      "expression": "min(7,9)",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1013,
+      "expression": "6",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 1015,
+      "expression": "1",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1033,
+      "expression": "0",
+      "expected": 0,
+      "answer": "0",
+      "status": "pass"
+    },
+    {
+      "id": 1072,
+      "expression": "2",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1083,
+      "expression": "1+1",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1084,
+      "expression": "2+1",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1085,
+      "expression": "2+2",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1086,
+      "expression": "3+2",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1087,
+      "expression": "4+1",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1088,
+      "expression": "3+3",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 1089,
+      "expression": "6+4",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 1090,
+      "expression": "5+2",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1091,
+      "expression": "4+3",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1092,
+      "expression": "6+1",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1093,
+      "expression": "4+4",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1094,
+      "expression": "5+3",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1095,
+      "expression": "6+2",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1096,
+      "expression": "7+1",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1097,
+      "expression": "5+4",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1098,
+      "expression": "6+3",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1099,
+      "expression": "7+2",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1100,
+      "expression": "2+8",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 1101,
+      "expression": "5+5",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 1102,
+      "expression": "4+0",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1103,
+      "expression": "2-1",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1104,
+      "expression": "4-3",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1105,
+      "expression": "3-2",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1106,
+      "expression": "7-3",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1107,
+      "expression": "4-2",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1108,
+      "expression": "5-1",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1109,
+      "expression": "5-2",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1110,
+      "expression": "5-3",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1111,
+      "expression": "6-1",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1112,
+      "expression": "8-3",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1113,
+      "expression": "6-3",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1114,
+      "expression": "7-1",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 1115,
+      "expression": "7-2",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1116,
+      "expression": "8-1",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1117,
+      "expression": "8-2",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 1118,
+      "expression": "9-1",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1119,
+      "expression": "10-3",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1120,
+      "expression": "3-3",
+      "expected": 0,
+      "answer": "0",
+      "status": "pass"
+    },
+    {
+      "id": 1121,
+      "expression": "4-0",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1122,
+      "expression": "6-4",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1123,
+      "expression": "2//2",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1124,
+      "expression": "4//2",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1125,
+      "expression": "6//2",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1126,
+      "expression": "6//3",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1127,
+      "expression": "2*2",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1129,
+      "expression": "4//2",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1130,
+      "expression": "2",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1134,
+      "expression": "1",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1138,
+      "expression": "3+1",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1139,
+      "expression": "4",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1140,
+      "expression": "1",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1141,
+      "expression": "5-2",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1142,
+      "expression": "3",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1144,
+      "expression": "5",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1145,
+      "expression": "1+2",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1146,
+      "expression": "4",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1148,
+      "expression": "58%10",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1149,
+      "expression": "7*10",
+      "expected": 70,
+      "answer": "70",
+      "status": "pass"
+    },
+    {
+      "id": 1150,
+      "expression": "6*10+4",
+      "expected": 64,
+      "answer": "64",
+      "status": "pass"
+    },
+    {
+      "id": 1152,
+      "expression": "90//10",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1153,
+      "expression": "26//10",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1154,
+      "expression": "40+7",
+      "expected": 47,
+      "answer": "47",
+      "status": "pass"
+    },
+    {
+      "id": 1155,
+      "expression": "9*10+9",
+      "expected": 99,
+      "answer": "99",
+      "status": "pass"
+    },
+    {
+      "id": 1156,
+      "expression": "80",
+      "expected": 80,
+      "answer": "80",
+      "status": "pass"
+    },
+    {
+      "id": 1158,
+      "expression": "53",
+      "expected": 53,
+      "answer": "53",
+      "status": "pass"
+    },
+    {
+      "id": 1159,
+      "expression": "10",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 1160,
+      "expression": "24",
+      "expected": 24,
+      "answer": "24",
+      "status": "pass"
+    },
+    {
+      "id": 1161,
+      "expression": "10",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 1162,
+      "expression": "42",
+      "expected": 42,
+      "answer": "42",
+      "status": "pass"
+    },
+    {
+      "id": 1164,
+      "expression": "70",
+      "expected": 70,
+      "answer": "70",
+      "status": "pass"
+    },
+    {
+      "id": 1165,
+      "expression": "59+1",
+      "expected": 60,
+      "answer": "60",
+      "status": "pass"
+    },
+    {
+      "id": 1166,
+      "expression": "80-1",
+      "expected": 79,
+      "answer": "79",
+      "status": "pass"
+    },
+    {
+      "id": 1167,
+      "expression": "48",
+      "expected": 48,
+      "answer": "48",
+      "status": "pass"
+    },
+    {
+      "id": 1168,
+      "expression": "max(68,86)",
+      "expected": 86,
+      "answer": "86",
+      "status": "pass"
+    },
+    {
+      "id": 1169,
+      "expression": "min(52,57)",
+      "expected": 52,
+      "answer": "52",
+      "status": "pass"
+    },
+    {
+      "id": 1172,
+      "expression": "39",
+      "expected": 39,
+      "answer": "39",
+      "status": "pass"
+    },
+    {
+      "id": 1175,
+      "expression": "30-1",
+      "expected": 29,
+      "answer": "29",
+      "status": "pass"
+    },
+    {
+      "id": 1176,
+      "expression": "74-10",
+      "expected": 64,
+      "answer": "64",
+      "status": "pass"
+    },
+    {
+      "id": 1177,
+      "expression": "49",
+      "expected": 49,
+      "answer": "49",
+      "status": "pass"
+    },
+    {
+      "id": 1178,
+      "expression": "12+6",
+      "expected": 18,
+      "answer": "18",
+      "status": "pass"
+    },
+    {
+      "id": 1179,
+      "expression": "9+8",
+      "expected": 17,
+      "answer": "17",
+      "status": "pass"
+    },
+    {
+      "id": 1180,
+      "expression": "14+5",
+      "expected": 19,
+      "answer": "19",
+      "status": "pass"
+    },
+    {
+      "id": 1181,
+      "expression": "23+14",
+      "expected": 37,
+      "answer": "37",
+      "status": "pass"
+    },
+    {
+      "id": 1182,
+      "expression": "32+25",
+      "expected": 57,
+      "answer": "57",
+      "status": "pass"
+    },
+    {
+      "id": 1183,
+      "expression": "41+8",
+      "expected": 49,
+      "answer": "49",
+      "status": "pass"
+    },
+    {
+      "id": 1184,
+      "expression": "27+6",
+      "expected": 33,
+      "answer": "33",
+      "status": "pass"
+    },
+    {
+      "id": 1185,
+      "expression": "38+7",
+      "expected": 45,
+      "answer": "45",
+      "status": "pass"
+    },
+    {
+      "id": 1186,
+      "expression": "46+18",
+      "expected": 64,
+      "answer": "64",
+      "status": "pass"
+    },
+    {
+      "id": 1187,
+      "expression": "29+34",
+      "expected": 63,
+      "answer": "63",
+      "status": "pass"
+    },
+    {
+      "id": 1188,
+      "expression": "55+20",
+      "expected": 75,
+      "answer": "75",
+      "status": "pass"
+    },
+    {
+      "id": 1189,
+      "expression": "61+9",
+      "expected": 70,
+      "answer": "70",
+      "status": "pass"
+    },
+    {
+      "id": 1190,
+      "expression": "48+12",
+      "expected": 60,
+      "answer": "60",
+      "status": "pass"
+    },
+    {
+      "id": 1191,
+      "expression": "19+0",
+      "expected": 19,
+      "answer": "19",
+      "status": "pass"
+    },
+    {
+      "id": 1192,
+      "expression": "24+12",
+      "expected": 36,
+      "answer": "36",
+      "status": "pass"
+    },
+    {
+      "id": 1193,
+      "expression": "15+11",
+      "expected": 26,
+      "answer": "26",
+      "status": "pass"
+    },
+    {
+      "id": 1194,
+      "expression": "17+16",
+      "expected": 33,
+      "answer": "33",
+      "status": "pass"
+    },
+    {
+      "id": 1195,
+      "expression": "28+15",
+      "expected": 43,
+      "answer": "43",
+      "status": "pass"
+    },
+    {
+      "id": 1196,
+      "expression": "5+6+4",
+      "expected": 15,
+      "answer": "15",
+      "status": "pass"
+    },
+    {
+      "id": 1197,
+      "expression": "20+10+7",
+      "expected": 37,
+      "answer": "37",
+      "status": "pass"
+    },
+    {
+      "id": 1198,
+      "expression": "15-7",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1199,
+      "expression": "17-9",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1200,
+      "expression": "12-4",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1201,
+      "expression": "29-6",
+      "expected": 23,
+      "answer": "23",
+      "status": "pass"
+    },
+    {
+      "id": 1202,
+      "expression": "47-15",
+      "expected": 32,
+      "answer": "32",
+      "status": "pass"
+    },
+    {
+      "id": 1203,
+      "expression": "63-21",
+      "expected": 42,
+      "answer": "42",
+      "status": "pass"
+    },
+    {
+      "id": 1204,
+      "expression": "54-8",
+      "expected": 46,
+      "answer": "46",
+      "status": "pass"
+    },
+    {
+      "id": 1205,
+      "expression": "72-9",
+      "expected": 63,
+      "answer": "63",
+      "status": "pass"
+    },
+    {
+      "id": 1206,
+      "expression": "50-16",
+      "expected": 34,
+      "answer": "34",
+      "status": "pass"
+    },
+    {
+      "id": 1207,
+      "expression": "81-27",
+      "expected": 54,
+      "answer": "54",
+      "status": "pass"
+    },
+    {
+      "id": 1208,
+      "expression": "90-40",
+      "expected": 50,
+      "answer": "50",
+      "status": "pass"
+    },
+    {
+      "id": 1209,
+      "expression": "68-30",
+      "expected": 38,
+      "answer": "38",
+      "status": "pass"
+    },
+    {
+      "id": 1210,
+      "expression": "46-46",
+      "expected": 0,
+      "answer": "0",
+      "status": "pass"
+    },
+    {
+      "id": 1211,
+      "expression": "75-0",
+      "expected": 75,
+      "answer": "75",
+      "status": "pass"
+    },
+    {
+      "id": 1212,
+      "expression": "35-11",
+      "expected": 24,
+      "answer": "24",
+      "status": "pass"
+    },
+    {
+      "id": 1213,
+      "expression": "26-9",
+      "expected": 17,
+      "answer": "17",
+      "status": "pass"
+    },
+    {
+      "id": 1214,
+      "expression": "32-14",
+      "expected": 18,
+      "answer": "18",
+      "status": "pass"
+    },
+    {
+      "id": 1215,
+      "expression": "40-12",
+      "expected": 28,
+      "answer": "28 cm",
+      "status": "pass"
+    },
+    {
+      "id": 1216,
+      "expression": "23-20",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1217,
+      "expression": "45-39",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 1218,
+      "expression": "16-9",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1219,
+      "expression": "30-24",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 1220,
+      "expression": "12+5",
+      "expected": 17,
+      "answer": "17",
+      "status": "pass"
+    },
+    {
+      "id": 1221,
+      "expression": "18-10",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1223,
+      "expression": "21-8",
+      "expected": 13,
+      "answer": "13",
+      "status": "pass"
+    },
+    {
+      "id": 1225,
+      "expression": "18",
+      "expected": 18,
+      "answer": "18",
+      "status": "pass"
+    },
+    {
+      "id": 1226,
+      "expression": "23",
+      "expected": 23,
+      "answer": "23",
+      "status": "pass"
+    },
+    {
+      "id": 1228,
+      "expression": "4*3",
+      "expected": 12,
+      "answer": "12",
+      "status": "pass"
+    },
+    {
+      "id": 1229,
+      "expression": "5*2",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 1230,
+      "expression": "2*7",
+      "expected": 14,
+      "answer": "14",
+      "status": "pass"
+    },
+    {
+      "id": 1231,
+      "expression": "3*5",
+      "expected": 15,
+      "answer": "15",
+      "status": "pass"
+    },
+    {
+      "id": 1232,
+      "expression": "4*10",
+      "expected": 40,
+      "answer": "40",
+      "status": "pass"
+    },
+    {
+      "id": 1234,
+      "expression": "5*5",
+      "expected": 25,
+      "answer": "25",
+      "status": "pass"
+    },
+    {
+      "id": 1235,
+      "expression": "2*9",
+      "expected": 18,
+      "answer": "18",
+      "status": "pass"
+    },
+    {
+      "id": 1236,
+      "expression": "6*2",
+      "expected": 12,
+      "answer": "12",
+      "status": "pass"
+    },
+    {
+      "id": 1237,
+      "expression": "7*5",
+      "expected": 35,
+      "answer": "35",
+      "status": "pass"
+    },
+    {
+      "id": 1238,
+      "expression": "8*10",
+      "expected": 80,
+      "answer": "80",
+      "status": "pass"
+    },
+    {
+      "id": 1239,
+      "expression": "1*14",
+      "expected": 14,
+      "answer": "14",
+      "status": "pass"
+    },
+    {
+      "id": 1240,
+      "expression": "3*0",
+      "expected": 0,
+      "answer": "0",
+      "status": "pass"
+    },
+    {
+      "id": 1242,
+      "expression": "4*2",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1243,
+      "expression": "10//2",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1244,
+      "expression": "15//3",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1245,
+      "expression": "20//5",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1246,
+      "expression": "12//4",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1247,
+      "expression": "18//2",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1248,
+      "expression": "30//10",
+      "expected": 3,
+      "answer": "3",
+      "status": "pass"
+    },
+    {
+      "id": 1249,
+      "expression": "8//4",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1251,
+      "expression": "10//2",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1252,
+      "expression": "11-2*5",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1258,
+      "expression": "0",
+      "expected": 0,
+      "answer": "0",
+      "status": "pass"
+    },
+    {
+      "id": 1267,
+      "expression": "18+12",
+      "expected": 30,
+      "answer": "30 cm",
+      "status": "pass"
+    },
+    {
+      "id": 1268,
+      "expression": "16-9",
+      "expected": 7,
+      "answer": "7 cm",
+      "status": "pass"
+    },
+    {
+      "id": 1271,
+      "expression": "1+1",
+      "expected": 2,
+      "answer": "2 litres",
+      "status": "pass"
+    },
+    {
+      "id": 1272,
+      "expression": "3+2",
+      "expected": 5,
+      "answer": "5 kg",
+      "status": "pass"
+    },
+    {
+      "id": 1273,
+      "expression": "2",
+      "expected": 2,
+      "answer": "2 kg",
+      "status": "pass"
+    },
+    {
+      "id": 1275,
+      "expression": "7",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1276,
+      "expression": "12",
+      "expected": 12,
+      "answer": "12",
+      "status": "pass"
+    },
+    {
+      "id": 1284,
+      "expression": "24",
+      "expected": 24,
+      "answer": "24",
+      "status": "pass"
+    },
+    {
+      "id": 1286,
+      "expression": "10+5",
+      "expected": 15,
+      "answer": "₹15",
+      "status": "pass"
+    },
+    {
+      "id": 1287,
+      "expression": "20-12",
+      "expected": 8,
+      "answer": "₹8",
+      "status": "pass"
+    },
+    {
+      "id": 1289,
+      "expression": "9-7",
+      "expected": 2,
+      "answer": "₹2",
+      "status": "pass"
+    },
+    {
+      "id": 1290,
+      "expression": "18+4",
+      "expected": 22,
+      "answer": "₹22",
+      "status": "pass"
+    },
+    {
+      "id": 1292,
+      "expression": "4+5",
+      "expected": 9,
+      "answer": "₹9",
+      "status": "pass"
+    },
+    {
+      "id": 1293,
+      "expression": "15-15",
+      "expected": 0,
+      "answer": "₹0",
+      "status": "pass"
+    },
+    {
+      "id": 1294,
+      "expression": "3*3",
+      "expected": 9,
+      "answer": "₹9",
+      "status": "pass"
+    },
+    {
+      "id": 1295,
+      "expression": "5+10-6",
+      "expected": 9,
+      "answer": "₹9",
+      "status": "pass"
+    },
+    {
+      "id": 1296,
+      "expression": "6+4",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 1299,
+      "expression": "12-8",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1300,
+      "expression": "2*3",
+      "expected": 6,
+      "answer": "6 books",
+      "status": "pass"
+    },
+    {
+      "id": 1301,
+      "expression": "5+2",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1302,
+      "expression": "4+3",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1304,
+      "expression": "13+2",
+      "expected": 15,
+      "answer": "15",
+      "status": "pass"
+    },
+    {
+      "id": 1305,
+      "expression": "11+6",
+      "expected": 17,
+      "answer": "17",
+      "status": "pass"
+    },
+    {
+      "id": 1306,
+      "expression": "8*10+15",
+      "expected": 95,
+      "answer": "95",
+      "status": "pass"
+    },
+    {
+      "id": 1307,
+      "expression": "47",
+      "expected": 47,
+      "answer": "47",
+      "status": "pass"
+    },
+    {
+      "id": 1308,
+      "expression": "25+5",
+      "expected": 30,
+      "answer": "30",
+      "status": "pass"
+    },
+    {
+      "id": 1309,
+      "expression": "60-10",
+      "expected": 50,
+      "answer": "50",
+      "status": "pass"
+    },
+    {
+      "id": 1310,
+      "expression": "17+3-2",
+      "expected": 18,
+      "answer": "18",
+      "status": "pass"
+    },
+    {
+      "id": 1311,
+      "expression": "28+11",
+      "expected": 39,
+      "answer": "39",
+      "status": "pass"
+    },
+    {
+      "id": 1312,
+      "expression": "31-12",
+      "expected": 19,
+      "answer": "19",
+      "status": "pass"
+    },
+    {
+      "id": 1319,
+      "expression": "5*100",
+      "expected": 500,
+      "answer": "500",
+      "status": "pass"
+    },
+    {
+      "id": 1320,
+      "expression": "430//10",
+      "expected": 43,
+      "answer": "43",
+      "status": "pass"
+    },
+    {
+      "id": 1321,
+      "expression": "7*100+0*10+6",
+      "expected": 706,
+      "answer": "706",
+      "status": "pass"
+    },
+    {
+      "id": 1323,
+      "expression": "600+80+2",
+      "expected": 682,
+      "answer": "682",
+      "status": "pass"
+    },
+    {
+      "id": 1324,
+      "expression": "900-9",
+      "expected": 891,
+      "answer": "891",
+      "status": "pass"
+    },
+    {
+      "id": 1325,
+      "expression": "100",
+      "expected": 100,
+      "answer": "100",
+      "status": "pass"
+    },
+    {
+      "id": 1326,
+      "expression": "999",
+      "expected": 999,
+      "answer": "999",
+      "status": "pass"
+    },
+    {
+      "id": 1327,
+      "expression": "852",
+      "expected": 852,
+      "answer": "852",
+      "status": "pass"
+    },
+    {
+      "id": 1328,
+      "expression": "307",
+      "expected": 307,
+      "answer": "307",
+      "status": "pass"
+    },
+    {
+      "id": 1329,
+      "expression": "468+100",
+      "expected": 568,
+      "answer": "568",
+      "status": "pass"
+    },
+    {
+      "id": 1330,
+      "expression": "705-100",
+      "expected": 605,
+      "answer": "605",
+      "status": "pass"
+    },
+    {
+      "id": 1331,
+      "expression": "8",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1332,
+      "expression": "454",
+      "expected": 454,
+      "answer": "454",
+      "status": "pass"
+    },
+    {
+      "id": 1333,
+      "expression": "12*10+5",
+      "expected": 125,
+      "answer": "125",
+      "status": "pass"
+    },
+    {
+      "id": 1334,
+      "expression": "max(609,690,600,619)",
+      "expected": 690,
+      "answer": "690",
+      "status": "pass"
+    },
+    {
+      "id": 1335,
+      "expression": "min(408,480,804,840)",
+      "expected": 408,
+      "answer": "408",
+      "status": "pass"
+    },
+    {
+      "id": 1337,
+      "expression": "600-1",
+      "expected": 599,
+      "answer": "599",
+      "status": "pass"
+    },
+    {
+      "id": 1338,
+      "expression": "799+1",
+      "expected": 800,
+      "answer": "800",
+      "status": "pass"
+    },
+    {
+      "id": 1340,
+      "expression": "50",
+      "expected": 50,
+      "answer": "50",
+      "status": "pass"
+    },
+    {
+      "id": 1341,
+      "expression": "130",
+      "expected": 130,
+      "answer": "130",
+      "status": "pass"
+    },
+    {
+      "id": 1342,
+      "expression": "200+100",
+      "expected": 300,
+      "answer": "300",
+      "status": "pass"
+    },
+    {
+      "id": 1343,
+      "expression": "249",
+      "expected": 249,
+      "answer": "249",
+      "status": "pass"
+    },
+    {
+      "id": 1344,
+      "expression": "124+253",
+      "expected": 377,
+      "answer": "377",
+      "status": "pass"
+    },
+    {
+      "id": 1345,
+      "expression": "268+147",
+      "expected": 415,
+      "answer": "415",
+      "status": "pass"
+    },
+    {
+      "id": 1346,
+      "expression": "356+89",
+      "expected": 445,
+      "answer": "445",
+      "status": "pass"
+    },
+    {
+      "id": 1347,
+      "expression": "407+186",
+      "expected": 593,
+      "answer": "593",
+      "status": "pass"
+    },
+    {
+      "id": 1348,
+      "expression": "599+1",
+      "expected": 600,
+      "answer": "600",
+      "status": "pass"
+    },
+    {
+      "id": 1349,
+      "expression": "325+275",
+      "expected": 600,
+      "answer": "600",
+      "status": "pass"
+    },
+    {
+      "id": 1350,
+      "expression": "48+37+25",
+      "expected": 110,
+      "answer": "110",
+      "status": "pass"
+    },
+    {
+      "id": 1351,
+      "expression": "206+0",
+      "expected": 206,
+      "answer": "206",
+      "status": "pass"
+    },
+    {
+      "id": 1352,
+      "expression": "235+168",
+      "expected": 403,
+      "answer": "403",
+      "status": "pass"
+    },
+    {
+      "id": 1353,
+      "expression": "176+149",
+      "expected": 325,
+      "answer": "325",
+      "status": "pass"
+    },
+    {
+      "id": 1354,
+      "expression": "250+175",
+      "expected": 425,
+      "answer": "425 m",
+      "status": "pass"
+    },
+    {
+      "id": 1355,
+      "expression": "200-135",
+      "expected": 65,
+      "answer": "65",
+      "status": "pass"
+    },
+    {
+      "id": 1358,
+      "expression": "125+125+50",
+      "expected": 300,
+      "answer": "300",
+      "status": "pass"
+    },
+    {
+      "id": 1359,
+      "expression": "486-253",
+      "expected": 233,
+      "answer": "233",
+      "status": "pass"
+    },
+    {
+      "id": 1360,
+      "expression": "402-178",
+      "expected": 224,
+      "answer": "224",
+      "status": "pass"
+    },
+    {
+      "id": 1361,
+      "expression": "700-265",
+      "expected": 435,
+      "answer": "435",
+      "status": "pass"
+    },
+    {
+      "id": 1362,
+      "expression": "593-86",
+      "expected": 507,
+      "answer": "507",
+      "status": "pass"
+    },
+    {
+      "id": 1363,
+      "expression": "810-90",
+      "expected": 720,
+      "answer": "720",
+      "status": "pass"
+    },
+    {
+      "id": 1364,
+      "expression": "305-305",
+      "expected": 0,
+      "answer": "0",
+      "status": "pass"
+    },
+    {
+      "id": 1365,
+      "expression": "642-0",
+      "expected": 642,
+      "answer": "642",
+      "status": "pass"
+    },
+    {
+      "id": 1366,
+      "expression": "320-145",
+      "expected": 175,
+      "answer": "175",
+      "status": "pass"
+    },
+    {
+      "id": 1367,
+      "expression": "500-285",
+      "expected": 215,
+      "answer": "215 km",
+      "status": "pass"
+    },
+    {
+      "id": 1368,
+      "expression": "263-248",
+      "expected": 15,
+      "answer": "15",
+      "status": "pass"
+    },
+    {
+      "id": 1369,
+      "expression": "275+125",
+      "expected": 400,
+      "answer": "400",
+      "status": "pass"
+    },
+    {
+      "id": 1370,
+      "expression": "450-280",
+      "expected": 170,
+      "answer": "170",
+      "status": "pass"
+    },
+    {
+      "id": 1372,
+      "expression": "150-99",
+      "expected": 51,
+      "answer": "51",
+      "status": "pass"
+    },
+    {
+      "id": 1373,
+      "expression": "600-475",
+      "expected": 125,
+      "answer": "125 litres",
+      "status": "pass"
+    },
+    {
+      "id": 1374,
+      "expression": "7*8",
+      "expected": 56,
+      "answer": "56",
+      "status": "pass"
+    },
+    {
+      "id": 1375,
+      "expression": "9*6",
+      "expected": 54,
+      "answer": "54",
+      "status": "pass"
+    },
+    {
+      "id": 1376,
+      "expression": "8*8",
+      "expected": 64,
+      "answer": "64",
+      "status": "pass"
+    },
+    {
+      "id": 1377,
+      "expression": "7*7",
+      "expected": 49,
+      "answer": "49",
+      "status": "pass"
+    },
+    {
+      "id": 1378,
+      "expression": "12*4",
+      "expected": 48,
+      "answer": "48",
+      "status": "pass"
+    },
+    {
+      "id": 1379,
+      "expression": "15*3",
+      "expected": 45,
+      "answer": "45",
+      "status": "pass"
+    },
+    {
+      "id": 1380,
+      "expression": "23*2",
+      "expected": 46,
+      "answer": "46",
+      "status": "pass"
+    },
+    {
+      "id": 1381,
+      "expression": "32*3",
+      "expected": 96,
+      "answer": "96",
+      "status": "pass"
+    },
+    {
+      "id": 1382,
+      "expression": "14*5",
+      "expected": 70,
+      "answer": "70",
+      "status": "pass"
+    },
+    {
+      "id": 1383,
+      "expression": "25*4",
+      "expected": 100,
+      "answer": "100",
+      "status": "pass"
+    },
+    {
+      "id": 1384,
+      "expression": "36*10",
+      "expected": 360,
+      "answer": "360",
+      "status": "pass"
+    },
+    {
+      "id": 1385,
+      "expression": "100*6",
+      "expected": 600,
+      "answer": "600",
+      "status": "pass"
+    },
+    {
+      "id": 1386,
+      "expression": "48*1",
+      "expected": 48,
+      "answer": "48",
+      "status": "pass"
+    },
+    {
+      "id": 1387,
+      "expression": "27*0",
+      "expected": 0,
+      "answer": "0",
+      "status": "pass"
+    },
+    {
+      "id": 1388,
+      "expression": "6*8",
+      "expected": 48,
+      "answer": "48",
+      "status": "pass"
+    },
+    {
+      "id": 1389,
+      "expression": "9*7",
+      "expected": 63,
+      "answer": "63",
+      "status": "pass"
+    },
+    {
+      "id": 1390,
+      "expression": "4*7",
+      "expected": 28,
+      "answer": "28",
+      "status": "pass"
+    },
+    {
+      "id": 1393,
+      "expression": "5*3",
+      "expected": 15,
+      "answer": "15",
+      "status": "pass"
+    },
+    {
+      "id": 1394,
+      "expression": "36//4",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1395,
+      "expression": "56//7",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1396,
+      "expression": "72//8",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1397,
+      "expression": "45//5",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1398,
+      "expression": "63//9",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1399,
+      "expression": "48//6",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1400,
+      "expression": "81//9",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1401,
+      "expression": "100//10",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 1402,
+      "expression": "84//2",
+      "expected": 42,
+      "answer": "42",
+      "status": "pass"
+    },
+    {
+      "id": 1403,
+      "expression": "96//3",
+      "expected": 32,
+      "answer": "32",
+      "status": "pass"
+    },
+    {
+      "id": 1404,
+      "expression": "75//5",
+      "expected": 15,
+      "answer": "15",
+      "status": "pass"
+    },
+    {
+      "id": 1405,
+      "expression": "66//6",
+      "expected": 11,
+      "answer": "11",
+      "status": "pass"
+    },
+    {
+      "id": 1406,
+      "expression": "49//1",
+      "expected": 49,
+      "answer": "49",
+      "status": "pass"
+    },
+    {
+      "id": 1407,
+      "expression": "0//7",
+      "expected": 0,
+      "answer": "0",
+      "status": "pass"
+    },
+    {
+      "id": 1408,
+      "expression": "27//3",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1409,
+      "expression": "42//6",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1410,
+      "expression": "60//5",
+      "expected": 12,
+      "answer": "12 cm",
+      "status": "pass"
+    },
+    {
+      "id": 1411,
+      "expression": "13%4",
+      "expected": 1,
+      "answer": "1",
+      "status": "pass"
+    },
+    {
+      "id": 1412,
+      "expression": "(23+4)//5",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1414,
+      "expression": "'1/3'",
+      "expected": "1/3",
+      "answer": "1/3",
+      "status": "pass"
+    },
+    {
+      "id": 1415,
+      "expression": "'3/4'",
+      "expected": "3/4",
+      "answer": "3/4",
+      "status": "pass"
+    },
+    {
+      "id": 1418,
+      "expression": "'4/4'",
+      "expected": "4/4",
+      "answer": "4/4",
+      "status": "pass"
+    },
+    {
+      "id": 1419,
+      "expression": "'2/4'",
+      "expected": "2/4",
+      "answer": "2/4",
+      "status": "pass"
+    },
+    {
+      "id": 1420,
+      "expression": "'1/3'",
+      "expected": "1/3",
+      "answer": "1/3",
+      "status": "pass"
+    },
+    {
+      "id": 1421,
+      "expression": "'5/8'",
+      "expected": "5/8",
+      "answer": "5/8",
+      "status": "pass"
+    },
+    {
+      "id": 1422,
+      "expression": "'2/7'",
+      "expected": "2/7",
+      "answer": "2/7",
+      "status": "pass"
+    },
+    {
+      "id": 1423,
+      "expression": "18//2",
+      "expected": 9,
+      "answer": "9",
+      "status": "pass"
+    },
+    {
+      "id": 1424,
+      "expression": "20//4",
+      "expected": 5,
+      "answer": "5",
+      "status": "pass"
+    },
+    {
+      "id": 1425,
+      "expression": "12//3",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1426,
+      "expression": "16//4*3",
+      "expected": 12,
+      "answer": "12",
+      "status": "pass"
+    },
+    {
+      "id": 1427,
+      "expression": "15//3*2",
+      "expected": 10,
+      "answer": "10",
+      "status": "pass"
+    },
+    {
+      "id": 1428,
+      "expression": "'3/5'",
+      "expected": "3/5",
+      "answer": "3/5",
+      "status": "pass"
+    },
+    {
+      "id": 1429,
+      "expression": "'3/6'",
+      "expected": "3/6",
+      "answer": "3/6",
+      "status": "pass"
+    },
+    {
+      "id": 1430,
+      "expression": "'3/8'",
+      "expected": "3/8",
+      "answer": "3/8",
+      "status": "pass"
+    },
+    {
+      "id": 1433,
+      "expression": "'2/6'",
+      "expected": "2/6",
+      "answer": "2/6",
+      "status": "pass"
+    },
+    {
+      "id": 1434,
+      "expression": "65+18",
+      "expected": 83,
+      "answer": "₹83",
+      "status": "pass"
+    },
+    {
+      "id": 1435,
+      "expression": "100-76",
+      "expected": 24,
+      "answer": "₹24",
+      "status": "pass"
+    },
+    {
+      "id": 1436,
+      "expression": "4*12",
+      "expected": 48,
+      "answer": "₹48",
+      "status": "pass"
+    },
+    {
+      "id": 1437,
+      "expression": "21//3",
+      "expected": 7,
+      "answer": "₹7",
+      "status": "pass"
+    },
+    {
+      "id": 1438,
+      "expression": "50-18-17",
+      "expected": 15,
+      "answer": "₹15",
+      "status": "pass"
+    },
+    {
+      "id": 1440,
+      "expression": "80//10",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1441,
+      "expression": "15*4",
+      "expected": 60,
+      "answer": "₹60",
+      "status": "pass"
+    },
+    {
+      "id": 1442,
+      "expression": "95-68",
+      "expected": 27,
+      "answer": "₹27",
+      "status": "pass"
+    },
+    {
+      "id": 1443,
+      "expression": "25*(2+2)",
+      "expected": 100,
+      "answer": "₹100",
+      "status": "pass"
+    },
+    {
+      "id": 1444,
+      "expression": "2*100",
+      "expected": 200,
+      "answer": "200",
+      "status": "pass"
+    },
+    {
+      "id": 1446,
+      "expression": "1000",
+      "expected": 1000,
+      "answer": "1000",
+      "status": "pass"
+    },
+    {
+      "id": 1447,
+      "expression": "1000",
+      "expected": 1000,
+      "answer": "1000",
+      "status": "pass"
+    },
+    {
+      "id": 1448,
+      "expression": "2000//500",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1449,
+      "expression": "750+250",
+      "expected": 1000,
+      "answer": "1000 g",
+      "status": "pass"
+    },
+    {
+      "id": 1450,
+      "expression": "3*100-75",
+      "expected": 225,
+      "answer": "225 cm",
+      "status": "pass"
+    },
+    {
+      "id": 1454,
+      "expression": "2*60",
+      "expected": 120,
+      "answer": "120",
+      "status": "pass"
+    },
+    {
+      "id": 1456,
+      "expression": "60-20",
+      "expected": 40,
+      "answer": "40 minutes",
+      "status": "pass"
+    },
+    {
+      "id": 1459,
+      "expression": "3*7",
+      "expected": 21,
+      "answer": "21",
+      "status": "pass"
+    },
+    {
+      "id": 1461,
+      "expression": "29",
+      "expected": 29,
+      "answer": "29",
+      "status": "pass"
+    },
+    {
+      "id": 1463,
+      "expression": "25+20",
+      "expected": 45,
+      "answer": "45 minutes",
+      "status": "pass"
+    },
+    {
+      "id": 1464,
+      "expression": "2*(6+4)",
+      "expected": 20,
+      "answer": "20 cm",
+      "status": "pass"
+    },
+    {
+      "id": 1465,
+      "expression": "28//4",
+      "expected": 7,
+      "answer": "7 cm",
+      "status": "pass"
+    },
+    {
+      "id": 1466,
+      "expression": "4+5+6",
+      "expected": 15,
+      "answer": "15 cm",
+      "status": "pass"
+    },
+    {
+      "id": 1467,
+      "expression": "8",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1469,
+      "expression": "4+4+4",
+      "expected": 12,
+      "answer": "12",
+      "status": "pass"
+    },
+    {
+      "id": 1470,
+      "expression": "4+4",
+      "expected": 8,
+      "answer": "8",
+      "status": "pass"
+    },
+    {
+      "id": 1471,
+      "expression": "2",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1475,
+      "expression": "2",
+      "expected": 2,
+      "answer": "2",
+      "status": "pass"
+    },
+    {
+      "id": 1476,
+      "expression": "4",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1477,
+      "expression": "3*4",
+      "expected": 12,
+      "answer": "12",
+      "status": "pass"
+    },
+    {
+      "id": 1478,
+      "expression": "5*2",
+      "expected": 10,
+      "answer": "10 square units",
+      "status": "pass"
+    },
+    {
+      "id": 1479,
+      "expression": "5*4",
+      "expected": 20,
+      "answer": "20 books",
+      "status": "pass"
+    },
+    {
+      "id": 1480,
+      "expression": "18-12",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 1481,
+      "expression": "14+9+7",
+      "expected": 30,
+      "answer": "30",
+      "status": "pass"
+    },
+    {
+      "id": 1483,
+      "expression": "3*5+4",
+      "expected": 19,
+      "answer": "19",
+      "status": "pass"
+    },
+    {
+      "id": 1484,
+      "expression": "14//2",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1486,
+      "expression": "40-25",
+      "expected": 15,
+      "answer": "15",
+      "status": "pass"
+    },
+    {
+      "id": 1487,
+      "expression": "3+5+2+6",
+      "expected": 16,
+      "answer": "16",
+      "status": "pass"
+    },
+    {
+      "id": 1488,
+      "expression": "31-24",
+      "expected": 7,
+      "answer": "7",
+      "status": "pass"
+    },
+    {
+      "id": 1489,
+      "expression": "4*12-8",
+      "expected": 40,
+      "answer": "40",
+      "status": "pass"
+    },
+    {
+      "id": 1490,
+      "expression": "100-3*20",
+      "expected": 40,
+      "answer": "₹40",
+      "status": "pass"
+    },
+    {
+      "id": 1491,
+      "expression": "(18+12)//5",
+      "expected": 6,
+      "answer": "6",
+      "status": "pass"
+    },
+    {
+      "id": 1492,
+      "expression": "32-9+14",
+      "expected": 37,
+      "answer": "37",
+      "status": "pass"
+    },
+    {
+      "id": 1493,
+      "expression": "(100//2)//5",
+      "expected": 10,
+      "answer": "10 cm",
+      "status": "pass"
+    },
+    {
+      "id": 1495,
+      "expression": "8*5+6",
+      "expected": 46,
+      "answer": "46",
+      "status": "pass"
+    },
+    {
+      "id": 1496,
+      "expression": "(24-24//2)//3",
+      "expected": 4,
+      "answer": "4",
+      "status": "pass"
+    },
+    {
+      "id": 1497,
+      "expression": "3*7+4",
+      "expected": 25,
+      "answer": "25",
+      "status": "pass"
+    },
+    {
+      "id": 1498,
+      "expression": "80-35+20",
+      "expected": 65,
+      "answer": "65",
+      "status": "pass"
+    },
+    {
+      "id": 1499,
+      "expression": "4*5-2",
+      "expected": 18,
+      "answer": "18 m",
+      "status": "pass"
+    },
+    {
+      "id": 1500,
+      "expression": "90-90//3+15",
+      "expected": 75,
+      "answer": "₹75",
+      "status": "pass"
+    }
+  ],
+  "repeated_expressions_for_editorial_review": [
+    [
+      {
+        "id": 963,
+        "prompt": "How many dots are in two rows: ● ● ● / ● ● ●?"
+      },
+      {
+        "id": 1088,
+        "prompt": "Put 3 shells with 3 shells. How many shells altogether?"
+      }
+    ],
+    [
+      {
+        "id": 965,
+        "prompt": "How many squares are in these rows: ■ ■ ■ ■ / ■ ■ ■ ■?"
+      },
+      {
+        "id": 1093,
+        "prompt": "Two baskets hold 4 oranges each. How many oranges in both?"
+      },
+      {
+        "id": 1470,
+        "prompt": "How many vertices does a cube have?"
+      }
+    ],
+    [
+      {
+        "id": 966,
+        "prompt": "Count the dots: ● ● ● / ● ● ● / ● ● ●"
+      },
+      {
+        "id": 1294,
+        "prompt": "Three erasers cost ₹3 each. What is the total cost?"
+      }
+    ],
+    [
+      {
+        "id": 967,
+        "prompt": "How many marks are here: + + + + + / + + + + +?"
+      },
+      {
+        "id": 1101,
+        "prompt": "You place 5 blocks in a box, then another 5. How many blocks?"
+      }
+    ],
+    [
+      {
+        "id": 1001,
+        "prompt": "One plate has 3 pieces, another has 5. How many more pieces are on the second plate?"
+      },
+      {
+        "id": 1110,
+        "prompt": "A box has 5 balls. You take out 3. How many stay inside?"
+      }
+    ],
+    [
+      {
+        "id": 1083,
+        "prompt": "You have 1 block and get 1 more. How many blocks now?"
+      },
+      {
+        "id": 1271,
+        "prompt": "A bottle holds 1 litre. Two full bottles hold how many litres?"
+      }
+    ],
+    [
+      {
+        "id": 1086,
+        "prompt": "There are 3 cups. Add 2 cups. How many cups in all?"
+      },
+      {
+        "id": 1272,
+        "prompt": "A bag weighs 3 kg and another 2 kg. What is their combined mass?"
+      }
+    ],
+    [
+      {
+        "id": 1089,
+        "prompt": "Six ducks are joined by 4 ducks. How many ducks now?"
+      },
+      {
+        "id": 1296,
+        "prompt": "A chart has 6 votes for mango and 4 for apple. How many votes in all?"
+      }
+    ],
+    [
+      {
+        "id": 1090,
+        "prompt": "You have 5 crayons and find 2 more. How many crayons?"
+      },
+      {
+        "id": 1301,
+        "prompt": "A tally group of five plus two extra marks represents what number?"
+      }
+    ],
+    [
+      {
+        "id": 1091,
+        "prompt": "Join a group of 4 buttons and a group of 3 buttons. How many?"
+      },
+      {
+        "id": 1302,
+        "prompt": "A class records 4 sunny days and 3 rainy days. How many days are recorded?"
+      }
+    ],
+    [
+      {
+        "id": 1109,
+        "prompt": "Five pencils are on a desk. Two are put away. How many remain?"
+      },
+      {
+        "id": 1141,
+        "prompt": "A chart shows 5 toy cars. Two are red and the rest blue. How many are blue?"
+      }
+    ],
+    [
+      {
+        "id": 1124,
+        "prompt": "Share 4 blocks equally between 2 children. How many each?"
+      },
+      {
+        "id": 1129,
+        "prompt": "Four gloves make how many pairs of two?"
+      }
+    ],
+    [
+      {
+        "id": 1218,
+        "prompt": "Find the missing number: 9 + __ = 16."
+      },
+      {
+        "id": 1268,
+        "prompt": "A pencil is 16 cm long and a crayon 9 cm. How much longer is the pencil?"
+      }
+    ],
+    [
+      {
+        "id": 1229,
+        "prompt": "Five children each have 2 pencils. How many pencils?"
+      },
+      {
+        "id": 1478,
+        "prompt": "A rectangle is 5 squares long and 2 squares wide on a grid. What is its area?"
+      }
+    ],
+    [
+      {
+        "id": 1243,
+        "prompt": "Share 10 counters equally between 2 children. How many each?"
+      },
+      {
+        "id": 1251,
+        "prompt": "Ten balloons are given in pairs to children. How many children can get a pair?"
+      }
+    ],
+    [
+      {
+        "id": 1247,
+        "prompt": "Eighteen flowers are put into bunches of 2. How many bunches?"
+      },
+      {
+        "id": 1423,
+        "prompt": "What is half of 18?"
+      }
+    ]
+  ]
+}

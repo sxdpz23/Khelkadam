@@ -1,0 +1,792 @@
+[
+  {
+    "id": 101,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number has 4 hundreds, 2 tens and 9 ones?",
+    "options": [
+      "492",
+      "429",
+      "249",
+      "942"
+    ],
+    "correct_index": 1,
+    "hint": "Write the hundreds, tens and ones in order.",
+    "source": "generated"
+  },
+  {
+    "id": 102,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "There are 5 rows of 8 chairs. How many chairs are there?",
+    "options": [
+      "13",
+      "45",
+      "40",
+      "30"
+    ],
+    "correct_index": 2,
+    "hint": "Think of five equal groups of eight.",
+    "source": "generated"
+  },
+  {
+    "id": 103,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "24 pencils are shared equally among 6 children. How many does each child get?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ],
+    "correct_index": 3,
+    "hint": "Which number times 6 gives 24?",
+    "source": "generated"
+  },
+  {
+    "id": 104,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "A roti is cut into 4 equal parts. You eat 1 part. What fraction did you eat?",
+    "options": [
+      "1/2",
+      "3/4",
+      "1/4",
+      "4/4"
+    ],
+    "correct_index": 2,
+    "hint": "One part is taken from four equal parts.",
+    "source": "generated"
+  },
+  {
+    "id": 105,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Which is larger: half of a roti or a quarter of the same roti?",
+    "options": [
+      "half",
+      "quarter"
+    ],
+    "correct_index": 0,
+    "hint": "Imagine cutting the same roti into two or four equal pieces.",
+    "source": "generated"
+  },
+  {
+    "id": 106,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which is a reasonable length for a new school pencil?",
+    "options": [
+      "18 metres",
+      "18 millimetres",
+      "18 centimetres",
+      "18 kilometres"
+    ],
+    "correct_index": 2,
+    "hint": "Picture a pencil beside your hand and compare the sizes.",
+    "source": "generated"
+  },
+  {
+    "id": 107,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "A class starts at 9:00 and lasts one hour. When does it end?",
+    "options": [
+      "11:00",
+      "10:30",
+      "9:30",
+      "10:00"
+    ],
+    "correct_index": 3,
+    "hint": "Move the hour hand forward once.",
+    "source": "generated"
+  },
+  {
+    "id": 108,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "A pencil costs ₹8. You pay with ₹10. How much change should you get?",
+    "options": [
+      "₹1",
+      "₹18",
+      "₹2",
+      "₹8"
+    ],
+    "correct_index": 2,
+    "hint": "Subtract the price from the amount paid.",
+    "source": "generated"
+  },
+  {
+    "id": 109,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Perimeter",
+    "question": "A square has sides of 3 cm. What is the total length around it?",
+    "options": [
+      "9 cm",
+      "6 cm",
+      "12 cm",
+      "15 cm"
+    ],
+    "correct_index": 2,
+    "hint": "Add all four equal sides.",
+    "source": "generated"
+  },
+  {
+    "id": 110,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A shop sold 12 red kites and 8 blue kites. How many more red kites were sold?",
+    "options": [
+      "8",
+      "20",
+      "4",
+      "2"
+    ],
+    "correct_index": 2,
+    "hint": "Find the difference between the two counts.",
+    "source": "generated"
+  },
+  {
+    "id": 111,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Operations",
+    "question": "What is 3 + 4 × 2?",
+    "options": [
+      "16",
+      "15",
+      "14",
+      "11"
+    ],
+    "correct_index": 3,
+    "hint": "Multiply before adding.",
+    "source": "generated"
+  },
+  {
+    "id": 112,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Nouns",
+    "question": "Which word names a place?",
+    "options": [
+      "quickly",
+      "happy",
+      "market",
+      "jump"
+    ],
+    "correct_index": 2,
+    "hint": "Think of a place where people buy things.",
+    "source": "generated"
+  },
+  {
+    "id": 113,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Verbs",
+    "question": "Which word tells what someone does?",
+    "options": [
+      "table",
+      "run",
+      "soft",
+      "green"
+    ],
+    "correct_index": 1,
+    "hint": "It is an action word.",
+    "source": "generated"
+  },
+  {
+    "id": 114,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Adjectives",
+    "question": "Which word describes the mango in “a ripe mango”?",
+    "options": [
+      "ripe",
+      "a",
+      "and",
+      "mango"
+    ],
+    "correct_index": 0,
+    "hint": "Look for the word that tells what the mango is like.",
+    "source": "generated"
+  },
+  {
+    "id": 115,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Articles",
+    "question": "Which indefinite article fits before “elephant”?",
+    "options": [
+      "an",
+      "a"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the first sound in elephant.",
+    "source": "generated"
+  },
+  {
+    "id": 116,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Tenses",
+    "question": "Choose the word that completes the sentence: Yesterday, we __ to the park.",
+    "options": [
+      "go",
+      "going",
+      "goes",
+      "went"
+    ],
+    "correct_index": 3,
+    "hint": "Yesterday tells you the action is in the past.",
+    "source": "generated"
+  },
+  {
+    "id": 117,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "Aarav and I made a kite. __ flew it together.",
+    "options": [
+      "It",
+      "We",
+      "She",
+      "He"
+    ],
+    "correct_index": 1,
+    "hint": "Choose a word that includes the speaker and Aarav.",
+    "source": "generated"
+  },
+  {
+    "id": 118,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which sentence is a question?",
+    "options": [
+      "Here comes the bus!",
+      "The bus is red.",
+      "Where is the bus?",
+      "The bus is here."
+    ],
+    "correct_index": 2,
+    "hint": "Look for the sentence asking for information.",
+    "source": "generated"
+  },
+  {
+    "id": 119,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Vocabulary",
+    "question": "What does “enormous” mean?",
+    "options": [
+      "very slow",
+      "very quiet",
+      "very small",
+      "very big"
+    ],
+    "correct_index": 3,
+    "hint": "Picture a whale beside a tiny fish.",
+    "source": "generated"
+  },
+  {
+    "id": 120,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Tara carried an umbrella because clouds filled the sky. What weather did she expect?",
+    "options": [
+      "a clear dry day",
+      "rain",
+      "dry dusty winds",
+      "no change in the sky"
+    ],
+    "correct_index": 1,
+    "hint": "An umbrella can keep her dry.",
+    "source": "generated"
+  },
+  {
+    "id": 121,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Alphabetical order",
+    "question": "Which word comes first in a dictionary?",
+    "options": [
+      "dog",
+      "apple",
+      "cat",
+      "ball"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the first letters.",
+    "source": "generated"
+  },
+  {
+    "id": 122,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "What do people need from the air to breathe?",
+    "options": [
+      "oxygen",
+      "plastic",
+      "sand",
+      "soil"
+    ],
+    "correct_index": 0,
+    "hint": "It is a gas that supports life.",
+    "source": "generated"
+  },
+  {
+    "id": 123,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "A tap keeps dripping after it is turned off. What should a child do?",
+    "options": [
+      "tell an adult so the leak can be repaired",
+      "ignore it for weeks",
+      "leave other taps running",
+      "break the tap"
+    ],
+    "correct_index": 0,
+    "hint": "Fixing the source prevents continued water loss.",
+    "source": "generated"
+  },
+  {
+    "id": 124,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Soil",
+    "question": "Why can a plant wilt when its roots are badly damaged?",
+    "options": [
+      "it may not take up enough water",
+      "its leaves turn into roots immediately",
+      "it no longer needs sunlight"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the job roots do underground.",
+    "source": "generated"
+  },
+  {
+    "id": 125,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sun, Earth and Moon",
+    "question": "What gives Earth most of its daylight?",
+    "options": [
+      "the Sun",
+      "the Moon",
+      "a streetlight",
+      "a candle"
+    ],
+    "correct_index": 0,
+    "hint": "It is the star at the centre of our solar system.",
+    "source": "generated"
+  },
+  {
+    "id": 126,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What do green leaves use sunlight for?",
+    "options": [
+      "making clouds",
+      "making food",
+      "making stones",
+      "making plastic"
+    ],
+    "correct_index": 1,
+    "hint": "Plants use light, water and air in this process.",
+    "source": "generated"
+  },
+  {
+    "id": 127,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Why do fish have gills?",
+    "options": [
+      "to walk on land",
+      "to hear music",
+      "to take oxygen from water",
+      "to chew leaves"
+    ],
+    "correct_index": 2,
+    "hint": "Think about how a fish breathes.",
+    "source": "generated"
+  },
+  {
+    "id": 128,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "Which item can often be composted?",
+    "options": [
+      "fruit peel",
+      "glass bottle",
+      "metal spoon",
+      "plastic wrapper"
+    ],
+    "correct_index": 0,
+    "hint": "It comes from food and can break down naturally.",
+    "source": "generated"
+  },
+  {
+    "id": 129,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health",
+    "question": "Why do we need a varied diet?",
+    "options": [
+      "one food has every nutrient we need",
+      "food is only for taste",
+      "water replaces every food",
+      "different foods provide different nutrients"
+    ],
+    "correct_index": 3,
+    "hint": "Think about the different jobs nutrients do.",
+    "source": "generated"
+  },
+  {
+    "id": 130,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "What does a postal worker help deliver?",
+    "options": [
+      "sunlight",
+      "electricity",
+      "letters",
+      "rain"
+    ],
+    "correct_index": 2,
+    "hint": "Think of envelopes and parcels.",
+    "source": "generated"
+  },
+  {
+    "id": 131,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "What should you do if you find a damaged electric wire?",
+    "options": [
+      "pour water on it",
+      "touch the wire",
+      "tell an adult and stay away",
+      "pull it"
+    ],
+    "correct_index": 2,
+    "hint": "Electricity can be dangerous.",
+    "source": "generated"
+  },
+  {
+    "id": 132,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What comes next: 2, 4, 8, 16, __?",
+    "options": [
+      "34",
+      "18",
+      "32",
+      "24"
+    ],
+    "correct_index": 2,
+    "hint": "Each term is twice the one before it.",
+    "source": "generated"
+  },
+  {
+    "id": 133,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Classification",
+    "question": "Which item is different?",
+    "options": [
+      "marigold",
+      "rose",
+      "lotus",
+      "mango"
+    ],
+    "correct_index": 3,
+    "hint": "Three are flowers; one is a fruit.",
+    "source": "generated"
+  },
+  {
+    "id": 134,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Relationships",
+    "question": "A caterpillar becomes a butterfly. A tadpole becomes a __.",
+    "options": [
+      "bird",
+      "fish",
+      "snail",
+      "frog"
+    ],
+    "correct_index": 3,
+    "hint": "It grows legs as it develops.",
+    "source": "generated"
+  },
+  {
+    "id": 135,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Order",
+    "question": "Four children stand in a line. Meera is first and Ali is last. How many children stand between them?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "correct_index": 2,
+    "hint": "Remove the first and last from the count.",
+    "source": "generated"
+  },
+  {
+    "id": 136,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Deduction",
+    "question": "Every square is a rectangle. This shape is a square. What must it also be?",
+    "options": [
+      "an oval",
+      "a circle",
+      "a triangle",
+      "a rectangle"
+    ],
+    "correct_index": 3,
+    "hint": "Use the first sentence as a rule.",
+    "source": "generated"
+  },
+  {
+    "id": 137,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Sequences",
+    "question": "You must mix batter before pouring it into a pan, and pour it before baking. Which step is last?",
+    "options": [
+      "pouring batter",
+      "baking",
+      "mixing batter"
+    ],
+    "correct_index": 1,
+    "hint": "Link the two before rules.",
+    "source": "generated"
+  },
+  {
+    "id": 138,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Calendar",
+    "question": "If today is Friday, what day will it be two days later?",
+    "options": [
+      "Monday",
+      "Sunday",
+      "Thursday",
+      "Saturday"
+    ],
+    "correct_index": 1,
+    "hint": "Count forward one day at a time.",
+    "source": "generated"
+  },
+  {
+    "id": 139,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Comparisons",
+    "question": "A box is heavier than a book. The book is heavier than a leaf. Which is lightest?",
+    "options": [
+      "leaf",
+      "box",
+      "book"
+    ],
+    "correct_index": 0,
+    "hint": "Arrange all three objects from heaviest to lightest.",
+    "source": "generated"
+  },
+  {
+    "id": 140,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "Which number is missing: 5, 10, 15, __, 25?",
+    "options": [
+      "21",
+      "30",
+      "20",
+      "18"
+    ],
+    "correct_index": 2,
+    "hint": "Count in steps of five.",
+    "source": "generated"
+  },
+  {
+    "id": 141,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Problem solving",
+    "question": "A game uses numbered cards. The winning card is even, greater than 10 and less than 14. Which card wins?",
+    "options": [
+      "14",
+      "12",
+      "13",
+      "10"
+    ],
+    "correct_index": 1,
+    "hint": "Check all three conditions, not just one.",
+    "source": "generated"
+  },
+  {
+    "id": 142,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "A box has 8 red crayons and 7 blue crayons. How many crayons are in the box?",
+    "options": [
+      "17",
+      "16",
+      "15",
+      "14"
+    ],
+    "correct_index": 2,
+    "hint": "Count on 7 from 8.",
+    "source": "generated"
+  },
+  {
+    "id": 143,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "There were 18 biscuits. Six were eaten. How many are left?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correct_index": 1,
+    "hint": "Count back 6 from 18.",
+    "source": "generated"
+  },
+  {
+    "id": 144,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number has 5 tens and no ones?",
+    "options": [
+      "55",
+      "15",
+      "5",
+      "50"
+    ],
+    "correct_index": 3,
+    "hint": "Put zero in the ones place.",
+    "source": "generated"
+  },
+  {
+    "id": 145,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Ordering",
+    "question": "Which is the smallest number: 34, 43 or 30?",
+    "options": [
+      "30",
+      "34",
+      "43"
+    ],
+    "correct_index": 0,
+    "hint": "Compare the tens first, then the ones.",
+    "source": "generated"
+  },
+  {
+    "id": 146,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Counting",
+    "question": "What is 10 more than 26?",
+    "options": [
+      "36",
+      "16",
+      "27",
+      "46"
+    ],
+    "correct_index": 0,
+    "hint": "Add one more ten.",
+    "source": "generated"
+  },
+  {
+    "id": 147,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which is usually heavier?",
+    "options": [
+      "a feather",
+      "a watermelon"
+    ],
+    "correct_index": 1,
+    "hint": "Think about which is harder to lift.",
+    "source": "generated"
+  },
+  {
+    "id": 148,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What comes after evening?",
+    "options": [
+      "morning",
+      "night",
+      "afternoon",
+      "noon"
+    ],
+    "correct_index": 1,
+    "hint": "Think about when people usually go to bed.",
+    "source": "generated"
+  },
+  {
+    "id": 149,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "How much are two ₹5 coins worth together?",
+    "options": [
+      "₹2",
+      "₹5",
+      "₹10",
+      "₹15"
+    ],
+    "correct_index": 2,
+    "hint": "Add the two coin values.",
+    "source": "generated"
+  },
+  {
+    "id": 150,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Shapes",
+    "question": "Which object is shaped most like a sphere?",
+    "options": [
+      "ball",
+      "sheet of paper",
+      "book",
+      "door"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a solid object that rolls in many directions.",
+    "source": "generated"
+  }
+]

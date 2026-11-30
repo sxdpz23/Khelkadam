@@ -1,0 +1,769 @@
+[
+  {
+    "id": 501,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Add: 7 + 5 = ?",
+    "options": [
+      "11",
+      "14",
+      "13",
+      "12"
+    ],
+    "correct_index": 3,
+    "hint": "Count up 5 from 7.",
+    "source": "html_existing"
+  },
+  {
+    "id": 502,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Subtract: 13 − 6 = ?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "correct_index": 1,
+    "hint": "Count back 6 from 13.",
+    "source": "html_existing"
+  },
+  {
+    "id": 503,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Even and odd",
+    "question": "Pick the even number.",
+    "options": [
+      "11",
+      "19",
+      "7",
+      "14"
+    ],
+    "correct_index": 3,
+    "hint": "Even numbers can be split into pairs.",
+    "source": "html_existing"
+  },
+  {
+    "id": 504,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Comparing numbers",
+    "question": "Which number is greater: 12 or 17?",
+    "options": [
+      "17",
+      "12"
+    ],
+    "correct_index": 0,
+    "hint": "Find the bigger number of the two.",
+    "source": "html_existing"
+  },
+  {
+    "id": 505,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "In 47, how many tens are there?",
+    "options": [
+      "7",
+      "40",
+      "4",
+      "47"
+    ],
+    "correct_index": 2,
+    "hint": "Look at the digit in the tens place.",
+    "source": "generated"
+  },
+  {
+    "id": 506,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What number has 3 tens and 6 ones?",
+    "options": [
+      "30",
+      "36",
+      "9",
+      "63"
+    ],
+    "correct_index": 1,
+    "hint": "Put the tens digit before the ones digit.",
+    "source": "generated"
+  },
+  {
+    "id": 507,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "Which number comes between 29 and 31?",
+    "options": [
+      "32",
+      "28",
+      "33",
+      "30"
+    ],
+    "correct_index": 3,
+    "hint": "Count forward from 29.",
+    "source": "generated"
+  },
+  {
+    "id": 508,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Ordering",
+    "question": "Which list goes from smallest to largest?",
+    "options": [
+      "21, 18, 14",
+      "14, 21, 18",
+      "14, 18, 21",
+      "18, 14, 21"
+    ],
+    "correct_index": 2,
+    "hint": "The numbers should get bigger each time.",
+    "source": "generated"
+  },
+  {
+    "id": 509,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "There are 9 birds in a tree. 4 more join them. How many birds are there now?",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "correct_index": 1,
+    "hint": "Count on 4 from 9.",
+    "source": "generated"
+  },
+  {
+    "id": 510,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "A basket has 16 mangoes. 3 are eaten. How many are left?",
+    "options": [
+      "19",
+      "12",
+      "14",
+      "13"
+    ],
+    "correct_index": 3,
+    "hint": "Count back 3 from 16.",
+    "source": "generated"
+  },
+  {
+    "id": 511,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Shapes",
+    "question": "A rectangle has two long sides and two short sides. Which sides have equal lengths?",
+    "options": [
+      "only one pair of neighbouring sides",
+      "every neighbouring pair",
+      "opposite sides"
+    ],
+    "correct_index": 2,
+    "hint": "Look across the rectangle, not around a corner.",
+    "source": "generated"
+  },
+  {
+    "id": 512,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Shapes",
+    "question": "How many corners does a rectangle have?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "correct_index": 1,
+    "hint": "Trace around its edges and count the turns.",
+    "source": "generated"
+  },
+  {
+    "id": 513,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which is usually longer?",
+    "options": [
+      "a school bus",
+      "a pencil"
+    ],
+    "correct_index": 0,
+    "hint": "Imagine them side by side.",
+    "source": "generated"
+  },
+  {
+    "id": 514,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Which day comes after Monday?",
+    "options": [
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "Tuesday"
+    ],
+    "correct_index": 3,
+    "hint": "Say the days of the week in order.",
+    "source": "generated"
+  },
+  {
+    "id": 515,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You have one ₹5 coin and one ₹2 coin. How much money is that?",
+    "options": [
+      "₹5",
+      "₹3",
+      "₹10",
+      "₹7"
+    ],
+    "correct_index": 3,
+    "hint": "Add the values on the coins.",
+    "source": "generated"
+  },
+  {
+    "id": 516,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A child has 2 red blocks and 5 blue blocks. Which colour has more blocks?",
+    "options": [
+      "red",
+      "blue"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the two counts.",
+    "source": "generated"
+  },
+  {
+    "id": 517,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number names",
+    "question": "Which number is written as twenty?",
+    "options": [
+      "12",
+      "22",
+      "30",
+      "20"
+    ],
+    "correct_index": 3,
+    "hint": "It has two tens and no ones.",
+    "source": "generated"
+  },
+  {
+    "id": 518,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Skip counting",
+    "question": "Count by twos: 2, 4, 6, __.",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "8"
+    ],
+    "correct_index": 3,
+    "hint": "Add 2 to the last number.",
+    "source": "generated"
+  },
+  {
+    "id": 519,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Addition and subtraction",
+    "question": "Which number makes 8 + __ = 11?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correct_index": 0,
+    "hint": "Count from 8 up to 11.",
+    "source": "generated"
+  },
+  {
+    "id": 520,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "A box has 8 red crayons and 7 blue crayons. How many crayons are in the box?",
+    "options": [
+      "17",
+      "16",
+      "15",
+      "14"
+    ],
+    "correct_index": 2,
+    "hint": "Count on 7 from 8.",
+    "source": "generated"
+  },
+  {
+    "id": 521,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "There were 18 biscuits. Six were eaten. How many are left?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correct_index": 1,
+    "hint": "Count back 6 from 18.",
+    "source": "generated"
+  },
+  {
+    "id": 522,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number has 5 tens and no ones?",
+    "options": [
+      "55",
+      "15",
+      "5",
+      "50"
+    ],
+    "correct_index": 3,
+    "hint": "Put zero in the ones place.",
+    "source": "generated"
+  },
+  {
+    "id": 523,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Ordering",
+    "question": "Which is the smallest number: 34, 43 or 30?",
+    "options": [
+      "30",
+      "34",
+      "43"
+    ],
+    "correct_index": 0,
+    "hint": "Compare the tens first, then the ones.",
+    "source": "generated"
+  },
+  {
+    "id": 524,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Counting",
+    "question": "What is 10 more than 26?",
+    "options": [
+      "36",
+      "16",
+      "27",
+      "46"
+    ],
+    "correct_index": 0,
+    "hint": "Add one more ten.",
+    "source": "generated"
+  },
+  {
+    "id": 525,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which is usually heavier?",
+    "options": [
+      "a feather",
+      "a watermelon"
+    ],
+    "correct_index": 1,
+    "hint": "Think about which is harder to lift.",
+    "source": "generated"
+  },
+  {
+    "id": 526,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What comes after evening?",
+    "options": [
+      "morning",
+      "night",
+      "afternoon",
+      "noon"
+    ],
+    "correct_index": 1,
+    "hint": "Think about when people usually go to bed.",
+    "source": "generated"
+  },
+  {
+    "id": 527,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "How much are two ₹5 coins worth together?",
+    "options": [
+      "₹2",
+      "₹5",
+      "₹10",
+      "₹15"
+    ],
+    "correct_index": 2,
+    "hint": "Add the two coin values.",
+    "source": "generated"
+  },
+  {
+    "id": 528,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Shapes",
+    "question": "Which object is shaped most like a sphere?",
+    "options": [
+      "ball",
+      "sheet of paper",
+      "book",
+      "door"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a solid object that rolls in many directions.",
+    "source": "generated"
+  },
+  {
+    "id": 529,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "There are 3 plates with 2 laddus on each plate. How many laddus are there?",
+    "options": [
+      "9",
+      "8",
+      "5",
+      "6"
+    ],
+    "correct_index": 3,
+    "hint": "Count two for each plate.",
+    "source": "generated"
+  },
+  {
+    "id": 530,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "How many ones are in 58 after making five full tens?",
+    "options": [
+      "8",
+      "5",
+      "3"
+    ],
+    "correct_index": 0,
+    "hint": "Look at the right-hand digit.",
+    "source": "generated"
+  },
+  {
+    "id": 531,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "In 72, what is the value of the digit 7?",
+    "options": [
+      "7",
+      "2",
+      "70"
+    ],
+    "correct_index": 2,
+    "hint": "Its place tells you how many tens.",
+    "source": "generated"
+  },
+  {
+    "id": 532,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number is 6 tens and 4 ones?",
+    "options": [
+      "46",
+      "10",
+      "64"
+    ],
+    "correct_index": 2,
+    "hint": "Write the tens before the ones.",
+    "source": "generated"
+  },
+  {
+    "id": 533,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Break 83 into tens and ones.",
+    "options": [
+      "8 + 3",
+      "30 + 8",
+      "80 + 3"
+    ],
+    "correct_index": 2,
+    "hint": "Keep the value of each digit.",
+    "source": "generated"
+  },
+  {
+    "id": 534,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "How many bundles of 10 can you make from 90 sticks?",
+    "options": [
+      "9",
+      "8",
+      "10"
+    ],
+    "correct_index": 0,
+    "hint": "Count in tens up to ninety.",
+    "source": "generated"
+  },
+  {
+    "id": 535,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which digit is in the tens place in 26?",
+    "options": [
+      "2",
+      "6",
+      "8"
+    ],
+    "correct_index": 0,
+    "hint": "The tens digit is on the left in a two-digit number.",
+    "source": "generated"
+  },
+  {
+    "id": 536,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What is 40 + 7?",
+    "options": [
+      "11",
+      "74",
+      "47"
+    ],
+    "correct_index": 2,
+    "hint": "Combine four tens and seven ones.",
+    "source": "generated"
+  },
+  {
+    "id": 537,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What number is made by 9 tens and 9 ones?",
+    "options": [
+      "19",
+      "99",
+      "90"
+    ],
+    "correct_index": 1,
+    "hint": "Both place-value columns are filled.",
+    "source": "generated"
+  },
+  {
+    "id": 538,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number has zero ones?",
+    "options": [
+      "80",
+      "18",
+      "81"
+    ],
+    "correct_index": 0,
+    "hint": "Look at the right-hand digit.",
+    "source": "generated"
+  },
+  {
+    "id": 539,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "In 66, are the two digits worth the same?",
+    "options": [
+      "yes; both mean 6",
+      "no; one means 60 and one means 6"
+    ],
+    "correct_index": 1,
+    "hint": "A digit's position changes its value.",
+    "source": "generated"
+  },
+  {
+    "id": 540,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Swap the digits of 35. What number do you get?",
+    "options": [
+      "53",
+      "38",
+      "35"
+    ],
+    "correct_index": 0,
+    "hint": "Put the ones digit in the tens place.",
+    "source": "generated"
+  },
+  {
+    "id": 541,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What is the smallest two-digit counting number?",
+    "options": [
+      "9",
+      "11",
+      "10"
+    ],
+    "correct_index": 2,
+    "hint": "Find where a second digit is first needed.",
+    "source": "generated"
+  },
+  {
+    "id": 542,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number has 4 ones and is between 20 and 30?",
+    "options": [
+      "24",
+      "42",
+      "14"
+    ],
+    "correct_index": 0,
+    "hint": "Use the range to find the tens digit.",
+    "source": "generated"
+  },
+  {
+    "id": 543,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "One bundle of 10 is untied. How many single sticks does it give?",
+    "options": [
+      "100",
+      "1",
+      "10"
+    ],
+    "correct_index": 2,
+    "hint": "The bundle represents one full ten.",
+    "source": "generated"
+  },
+  {
+    "id": 544,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number names",
+    "question": "Which numeral is forty-two?",
+    "options": [
+      "42",
+      "40",
+      "24"
+    ],
+    "correct_index": 0,
+    "hint": "Listen for the tens part first.",
+    "source": "generated"
+  },
+  {
+    "id": 545,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number names",
+    "question": "Which word names 15?",
+    "options": [
+      "five",
+      "fifteen",
+      "fifty"
+    ],
+    "correct_index": 1,
+    "hint": "Distinguish the teen number from five tens.",
+    "source": "generated"
+  },
+  {
+    "id": 546,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number names",
+    "question": "Which numeral is seventy?",
+    "options": [
+      "70",
+      "7",
+      "17"
+    ],
+    "correct_index": 0,
+    "hint": "It is seven groups of ten.",
+    "source": "generated"
+  },
+  {
+    "id": 547,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "What comes immediately after 59?",
+    "options": [
+      "61",
+      "60",
+      "58"
+    ],
+    "correct_index": 1,
+    "hint": "Move forward one counting step.",
+    "source": "generated"
+  },
+  {
+    "id": 548,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "What comes immediately before 80?",
+    "options": [
+      "81",
+      "78",
+      "79"
+    ],
+    "correct_index": 2,
+    "hint": "Move back through the change of tens.",
+    "source": "generated"
+  },
+  {
+    "id": 549,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "What is missing: 46, 47, __, 49?",
+    "options": [
+      "45",
+      "50",
+      "48"
+    ],
+    "correct_index": 2,
+    "hint": "Count by ones.",
+    "source": "generated"
+  },
+  {
+    "id": 550,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "Which is greater: 68 or 86?",
+    "options": [
+      "68",
+      "86"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the tens digits first.",
+    "source": "generated"
+  }
+]

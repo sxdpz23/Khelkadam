@@ -1,0 +1,798 @@
+[
+  {
+    "id": 1001,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Solve: 36 + 28 = ?",
+    "options": [
+      "66",
+      "62",
+      "64",
+      "54"
+    ],
+    "correct_index": 2,
+    "hint": "Add tens first, then ones.",
+    "source": "html_existing"
+  },
+  {
+    "id": 1002,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Solve: 73 − 26 = ?",
+    "options": [
+      "47",
+      "49",
+      "43",
+      "53"
+    ],
+    "correct_index": 0,
+    "hint": "Take 26 away from 73.",
+    "source": "html_existing"
+  },
+  {
+    "id": 1003,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Multiply: 6 × 4 = ?",
+    "options": [
+      "24",
+      "22",
+      "20",
+      "28"
+    ],
+    "correct_index": 0,
+    "hint": "Think of 6 sets of 4.",
+    "source": "html_existing"
+  },
+  {
+    "id": 1004,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Divide: 35 ÷ 5 = ?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct_index": 0,
+    "hint": "Which number times 5 makes 35?",
+    "source": "html_existing"
+  },
+  {
+    "id": 1005,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction word problems",
+    "question": "Rani had 23 crayons and gave 8 away. How many remain?",
+    "options": [
+      "13",
+      "17",
+      "31",
+      "15"
+    ],
+    "correct_index": 3,
+    "hint": "Subtract 8 from 23.",
+    "source": "html_existing"
+  },
+  {
+    "id": 1006,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Missing numbers",
+    "question": "Find the missing number: ? + 9 = 24",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "13"
+    ],
+    "correct_index": 1,
+    "hint": "Subtract 9 from 24.",
+    "source": "html_existing"
+  },
+  {
+    "id": 1007,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What is the value of 6 in 364?",
+    "options": [
+      "600",
+      "64",
+      "6",
+      "60"
+    ],
+    "correct_index": 3,
+    "hint": "Look at the tens place.",
+    "source": "generated"
+  },
+  {
+    "id": 1008,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number has 4 hundreds, 2 tens and 9 ones?",
+    "options": [
+      "492",
+      "429",
+      "249",
+      "942"
+    ],
+    "correct_index": 1,
+    "hint": "Write the hundreds, tens and ones in order.",
+    "source": "generated"
+  },
+  {
+    "id": 1009,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "There are 5 rows of 8 chairs. How many chairs are there?",
+    "options": [
+      "13",
+      "45",
+      "40",
+      "30"
+    ],
+    "correct_index": 2,
+    "hint": "Think of five equal groups of eight.",
+    "source": "generated"
+  },
+  {
+    "id": 1010,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "24 pencils are shared equally among 6 children. How many does each child get?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ],
+    "correct_index": 3,
+    "hint": "Which number times 6 gives 24?",
+    "source": "generated"
+  },
+  {
+    "id": 1011,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "A roti is cut into 4 equal parts. You eat 1 part. What fraction did you eat?",
+    "options": [
+      "1/2",
+      "3/4",
+      "1/4",
+      "4/4"
+    ],
+    "correct_index": 2,
+    "hint": "One part is taken from four equal parts.",
+    "source": "generated"
+  },
+  {
+    "id": 1012,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Fractions",
+    "question": "Which is larger: half of a roti or a quarter of the same roti?",
+    "options": [
+      "half",
+      "quarter"
+    ],
+    "correct_index": 0,
+    "hint": "Imagine cutting the same roti into two or four equal pieces.",
+    "source": "generated"
+  },
+  {
+    "id": 1013,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which is a reasonable length for a new school pencil?",
+    "options": [
+      "18 metres",
+      "18 millimetres",
+      "18 centimetres",
+      "18 kilometres"
+    ],
+    "correct_index": 2,
+    "hint": "Picture a pencil beside your hand and compare the sizes.",
+    "source": "generated"
+  },
+  {
+    "id": 1014,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "A class starts at 9:00 and lasts one hour. When does it end?",
+    "options": [
+      "11:00",
+      "10:30",
+      "9:30",
+      "10:00"
+    ],
+    "correct_index": 3,
+    "hint": "Move the hour hand forward once.",
+    "source": "generated"
+  },
+  {
+    "id": 1015,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "A pencil costs ₹8. You pay with ₹10. How much change should you get?",
+    "options": [
+      "₹1",
+      "₹18",
+      "₹2",
+      "₹8"
+    ],
+    "correct_index": 2,
+    "hint": "Subtract the price from the amount paid.",
+    "source": "generated"
+  },
+  {
+    "id": 1016,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Perimeter",
+    "question": "A square has sides of 3 cm. What is the total length around it?",
+    "options": [
+      "9 cm",
+      "6 cm",
+      "12 cm",
+      "15 cm"
+    ],
+    "correct_index": 2,
+    "hint": "Add all four equal sides.",
+    "source": "generated"
+  },
+  {
+    "id": 1017,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A shop sold 12 red kites and 8 blue kites. How many more red kites were sold?",
+    "options": [
+      "8",
+      "20",
+      "4",
+      "2"
+    ],
+    "correct_index": 2,
+    "hint": "Find the difference between the two counts.",
+    "source": "generated"
+  },
+  {
+    "id": 1018,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Operations",
+    "question": "What is 3 + 4 × 2?",
+    "options": [
+      "16",
+      "15",
+      "14",
+      "11"
+    ],
+    "correct_index": 3,
+    "hint": "Multiply before adding.",
+    "source": "generated"
+  },
+  {
+    "id": 1019,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What is the value of 5 in 582?",
+    "options": [
+      "5",
+      "50",
+      "52",
+      "500"
+    ],
+    "correct_index": 3,
+    "hint": "Read the digit's place, not just its face value.",
+    "source": "generated"
+  },
+  {
+    "id": 1020,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "How many tens are in 430 when grouped completely into tens?",
+    "options": [
+      "4",
+      "430",
+      "43",
+      "3"
+    ],
+    "correct_index": 2,
+    "hint": "Each hundred can be exchanged for ten tens.",
+    "source": "generated"
+  },
+  {
+    "id": 1021,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What number has 7 hundreds, 0 tens and 6 ones?",
+    "options": [
+      "670",
+      "706",
+      "760",
+      "76"
+    ],
+    "correct_index": 1,
+    "hint": "Keep a zero in the empty tens place.",
+    "source": "generated"
+  },
+  {
+    "id": 1022,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which expanded form represents 349?",
+    "options": [
+      "300 + 90 + 4",
+      "300 + 40 + 9",
+      "300 + 4 + 9",
+      "30 + 40 + 9"
+    ],
+    "correct_index": 1,
+    "hint": "Give each digit its full place value.",
+    "source": "generated"
+  },
+  {
+    "id": 1023,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What number is 600 + 80 + 2?",
+    "options": [
+      "862",
+      "628",
+      "682",
+      "680"
+    ],
+    "correct_index": 2,
+    "hint": "Combine the hundreds, tens and ones.",
+    "source": "generated"
+  },
+  {
+    "id": 1024,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "In 909, how much greater is the first 9's value than the last 9's value?",
+    "options": [
+      "900",
+      "891",
+      "0",
+      "81"
+    ],
+    "correct_index": 1,
+    "hint": "Compare nine hundreds with nine ones.",
+    "source": "generated"
+  },
+  {
+    "id": 1025,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What is the smallest three-digit whole number?",
+    "options": [
+      "101",
+      "99",
+      "111",
+      "100"
+    ],
+    "correct_index": 3,
+    "hint": "Find the first number needing a hundreds place.",
+    "source": "generated"
+  },
+  {
+    "id": 1026,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What is the largest three-digit whole number?",
+    "options": [
+      "999",
+      "900",
+      "990",
+      "1000"
+    ],
+    "correct_index": 0,
+    "hint": "Make every digit as large as possible.",
+    "source": "generated"
+  },
+  {
+    "id": 1027,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Use 2, 5 and 8 once each. What is the greatest number you can form?",
+    "options": [
+      "582",
+      "852",
+      "258",
+      "825"
+    ],
+    "correct_index": 1,
+    "hint": "Put the largest digit in the highest place.",
+    "source": "generated"
+  },
+  {
+    "id": 1028,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Use 3, 0 and 7 once each. What is the smallest three-digit number you can form?",
+    "options": [
+      "307",
+      "730",
+      "703",
+      "370"
+    ],
+    "correct_index": 0,
+    "hint": "Zero cannot be the first digit of a three-digit number.",
+    "source": "generated"
+  },
+  {
+    "id": 1029,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What is 100 more than 468?",
+    "options": [
+      "668",
+      "478",
+      "568",
+      "469"
+    ],
+    "correct_index": 2,
+    "hint": "Increase the hundreds by one.",
+    "source": "generated"
+  },
+  {
+    "id": 1030,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What is 100 less than 705?",
+    "options": [
+      "605",
+      "704",
+      "695",
+      "505"
+    ],
+    "correct_index": 0,
+    "hint": "Remove one hundred and keep the other places.",
+    "source": "generated"
+  },
+  {
+    "id": 1031,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What is the face value of 8 in 381?",
+    "options": [
+      "800",
+      "80",
+      "381",
+      "8"
+    ],
+    "correct_index": 3,
+    "hint": "Face value means the digit itself.",
+    "source": "generated"
+  },
+  {
+    "id": 1032,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number has the same hundreds and ones digits?",
+    "options": [
+      "450",
+      "445",
+      "544",
+      "454"
+    ],
+    "correct_index": 3,
+    "hint": "Compare the first and last positions.",
+    "source": "generated"
+  },
+  {
+    "id": 1033,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "What number is 12 tens and 5 ones?",
+    "options": [
+      "1205",
+      "75",
+      "152",
+      "125"
+    ],
+    "correct_index": 3,
+    "hint": "Exchange ten tens for one hundred.",
+    "source": "generated"
+  },
+  {
+    "id": 1034,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "Which is greatest: 609, 690, 600 or 619?",
+    "options": [
+      "619",
+      "609",
+      "690",
+      "600"
+    ],
+    "correct_index": 2,
+    "hint": "The hundreds match, so compare tens next.",
+    "source": "generated"
+  },
+  {
+    "id": 1035,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "Which is smallest: 408, 480, 804 or 840?",
+    "options": [
+      "840",
+      "408",
+      "480",
+      "804"
+    ],
+    "correct_index": 1,
+    "hint": "Compare hundreds before tens and ones.",
+    "source": "generated"
+  },
+  {
+    "id": 1036,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "Arrange 321, 312 and 231 in ascending order.",
+    "options": [
+      "231, 312, 321",
+      "312, 231, 321",
+      "321, 312, 231"
+    ],
+    "correct_index": 0,
+    "hint": "Begin with the least hundreds digit.",
+    "source": "generated"
+  },
+  {
+    "id": 1037,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "What is the number just before 600?",
+    "options": [
+      "601",
+      "598",
+      "590",
+      "599"
+    ],
+    "correct_index": 3,
+    "hint": "Step back one across the hundreds boundary.",
+    "source": "generated"
+  },
+  {
+    "id": 1038,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "What is the number just after 799?",
+    "options": [
+      "801",
+      "800",
+      "790",
+      "899"
+    ],
+    "correct_index": 1,
+    "hint": "Add one and regroup the full tens and hundreds.",
+    "source": "generated"
+  },
+  {
+    "id": 1039,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "Which sign makes 506 __ 560 true?",
+    "options": [
+      "<",
+      ">",
+      "="
+    ],
+    "correct_index": 0,
+    "hint": "Compare the tens after matching the hundreds.",
+    "source": "generated"
+  },
+  {
+    "id": 1040,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Rounding",
+    "question": "Round 47 to the nearest ten.",
+    "options": [
+      "60",
+      "40",
+      "45",
+      "50"
+    ],
+    "correct_index": 3,
+    "hint": "Compare its distance from forty and fifty.",
+    "source": "generated"
+  },
+  {
+    "id": 1041,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Rounding",
+    "question": "Round 132 to the nearest ten.",
+    "options": [
+      "140",
+      "100",
+      "130",
+      "120"
+    ],
+    "correct_index": 2,
+    "hint": "The ones digit tells you which ten is nearer.",
+    "source": "generated"
+  },
+  {
+    "id": 1042,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Estimation",
+    "question": "About how much is 198 + 103, rounding each to the nearest hundred first?",
+    "options": [
+      "200",
+      "300",
+      "400",
+      "500"
+    ],
+    "correct_index": 1,
+    "hint": "Round both numbers, then add.",
+    "source": "generated"
+  },
+  {
+    "id": 1043,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Number order",
+    "question": "Which whole number is greater than 248 and less than 250?",
+    "options": [
+      "249",
+      "247",
+      "251",
+      "250"
+    ],
+    "correct_index": 0,
+    "hint": "Only one whole number fits both limits.",
+    "source": "generated"
+  },
+  {
+    "id": 1044,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Find 124 + 253.",
+    "options": [
+      "477",
+      "377",
+      "367",
+      "387"
+    ],
+    "correct_index": 1,
+    "hint": "Add each place-value column.",
+    "source": "generated"
+  },
+  {
+    "id": 1045,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "What is 268 + 147?",
+    "options": [
+      "305",
+      "425",
+      "405",
+      "415"
+    ],
+    "correct_index": 3,
+    "hint": "Regroup when a column reaches ten.",
+    "source": "generated"
+  },
+  {
+    "id": 1046,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Add 356 + 89.",
+    "options": [
+      "545",
+      "445",
+      "455",
+      "435"
+    ],
+    "correct_index": 1,
+    "hint": "Line up the ones and tens correctly.",
+    "source": "generated"
+  },
+  {
+    "id": 1047,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "What is 407 + 186?",
+    "options": [
+      "583",
+      "693",
+      "593",
+      "603"
+    ],
+    "correct_index": 2,
+    "hint": "Keep the zero tens place while adding.",
+    "source": "generated"
+  },
+  {
+    "id": 1048,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Find 599 + 1.",
+    "options": [
+      "590",
+      "699",
+      "601",
+      "600"
+    ],
+    "correct_index": 3,
+    "hint": "Adding one completes the next hundred.",
+    "source": "generated"
+  },
+  {
+    "id": 1049,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "What is 325 + 275?",
+    "options": [
+      "590",
+      "500",
+      "600",
+      "610"
+    ],
+    "correct_index": 2,
+    "hint": "The ones and tens will regroup.",
+    "source": "generated"
+  },
+  {
+    "id": 1050,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Add 48 + 37 + 25.",
+    "options": [
+      "105",
+      "100",
+      "120",
+      "110"
+    ],
+    "correct_index": 3,
+    "hint": "Add two numbers first, then the third.",
+    "source": "generated"
+  }
+]

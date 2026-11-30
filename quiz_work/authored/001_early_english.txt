@@ -1,0 +1,111 @@
+3-5 | Language/English
+Letter shapes | Which letter has a round loop and a short tail: O or Q? | Q | O | Look for the extra little stroke.
+Capital letters | Which is the capital letter for m? | M | N ~ W | Match the small letter to its big partner.
+Letter recognition | Find the letter in this group. | R | 4 ~ 8 | Two are numbers, and one belongs in the alphabet.
+Letter matching | Which pair shows the same letter, big and small? | T and t | T and f ~ T and l | Say each letter name aloud.
+Alphabet start | What is the first letter of the alphabet? | A | Z ~ D | Start the alphabet song.
+Alphabet end | Which letter ends the alphabet? | Z | A ~ X | Think of the very last sound in the alphabet song.
+Letter order | What is missing: D, E, __, G? | F | H ~ J | Say these letter names slowly in order.
+Letter order | Which pair is in alphabet order? | L, M | M, L | Sing the part after K.
+Initial sounds | Which word starts with the b sound? | ball | fish ~ goat | Say the words and listen at the start.
+Initial sounds | Which starts like moon? | mat | net ~ top | Listen to the sound made with your lips together.
+Initial sounds | Which starts with the same sound as pig? | pot | hat ~ log | Stretch the first sound of pig.
+Initial sounds | Which word starts with t? | toy | boy ~ joy | Say each word slowly.
+Initial sounds | Which starts like dog? | doll | bell ~ kite | Listen only to the beginning sound.
+Initial sounds | What sound starts the word fan? | f | s ~ m | Blow gently as you say the start of fan.
+Initial sounds | Which starts like nest? | nose | rose ~ toes | Compare the first sound, not the last.
+Initial sounds | Which word begins with h? | hen | pen ~ den | Say the word with a soft breath at the start.
+Initial sounds | Which begins like goat? | gate | date ~ late | Listen to how goat begins.
+Initial sounds | Which starts with the l sound? | leaf | bead ~ seed | Say each word and listen at the start.
+Initial sounds | Which begins like van? | vest | nest ~ best | Notice the buzzing sound at the start of van.
+Initial sounds | Which word starts with w? | web | bed ~ red | Round your lips as you start the sound.
+Initial sounds | Which begins like zebra? | zip | sip ~ dip | Listen for the buzzing beginning sound.
+Initial sounds | Which begins with the r sound? | ring | king ~ wing | Listen to the start of each word.
+Initial sounds | Which begins like kite? | key | bee ~ tree | The first sound is the clue.
+Initial sounds | Which word starts with j? | jam | ham ~ ram | Say the beginning of each word aloud.
+Initial sounds | Which begins like yellow? | yo-yo | balloon ~ doll | Listen to the start of yellow.
+Ending sounds | Which word ends with the m sound? | drum | duck ~ bus | Listen to the sound at the very end.
+Ending sounds | What is the last sound in bed? | d | b ~ e | Say bed slowly from start to finish.
+Ending sounds | Which ends with the same sound as cup? | hop | hot ~ hog | Listen for the final sound, not the vowel.
+Ending sounds | Which word ends with s? | bus | bug ~ bun | Stretch the last sound of each word.
+Ending sounds | Which word ends with n? | pan | pat ~ pad | Listen after the a sound.
+Rhymes | Finish the rhyme: A fox in a __. | box | bag ~ pot | Find a word with the same ending as fox.
+Rhymes | Which word sounds like hen at the end? | pen | pig ~ pot | Listen to the last part of hen.
+Rhymes | Which word rhymes with log? | frog | leaf ~ lamp | Say the two words together.
+Rhymes | Which pair rhymes? | mouse and house | mouse and moon ~ mouse and milk | Rhyming words have matching ending sounds.
+Rhymes | Which does NOT rhyme with sun? | sit | bun ~ fun | Two words end like sun; one does not.
+Rhymes | Finish: A bear on a __. | chair | bed ~ rug | Match the ending sound of bear.
+Rhymes | Which rhymes with boat? | coat | boot ~ bat | Listen to the vowel and the last sound.
+Rhymes | Which word rhymes with blue? | shoe | shop ~ ship | Say blue and each choice slowly.
+Rhymes | Which rhymes with king? | sing | sand ~ sock | Match the last part of the word.
+Rhymes | Which pair has matching ending sounds? | top and mop | top and tap ~ top and tin | Say both words in each pair.
+Word length | Which written word has more letters? | elephant | ant | Point to each letter and count.
+Word awareness | How many words are in “I can hop”? | 3 | 2 ~ 4 | Tap once for each whole word.
+Syllables | Clap the parts in ba-na-na. How many claps? | 3 | 1 ~ 2 | Clap once for each part between the dashes.
+Syllables | Which word has one spoken beat? | dog | rabbit ~ banana | Clap while you say each word.
+Listening | Which word did you hear twice: cup, hat, cup? | cup | hat ~ bag | Listen for the word that comes back.
+Opposites | What is the opposite of big? | small | tall ~ round | Think of a tiny toy beside a giant one.
+Opposites | A bag is full. What is the opposite of full? | empty | heavy ~ blue | Imagine taking everything out.
+Opposites | What is the opposite of wet? | dry | deep ~ soft | Think of clothes after drying in the sun.
+Opposites | Which word means the opposite of fast? | slow | wide ~ loud | Think of a snail moving along.
+Opposites | What is the opposite of day? | night | rain ~ sky | Think of the time when the sky gets dark.
+Opposites | What is the opposite of happy? | sad | hot ~ short | Think of how you may feel when a toy breaks.
+Opposites | Which is the opposite of long? | short | thin ~ tall | Think of two ribbons with different lengths.
+Opposites | What is the opposite of in? | out | on ~ up | Think about leaving a room.
+Opposites | A voice is loud. What is its opposite? | soft | tall ~ round | Think about a whisper.
+Opposites | Which is the opposite of clean? | dirty | bright ~ empty | Think of shoes after walking in mud.
+Action words | Which word means to move on your feet very fast? | run | sit ~ rest | Think of how you move in a race.
+Action words | What do you do with a crayon? | draw | drink ~ wash | It leaves a coloured mark on paper.
+Action words | What do your hands do when you clap? | come together | stay in pockets ~ cover your feet | Try the action slowly.
+Action words | Which word tells what your feet do to a ball? | kick | smell ~ taste | Think of football.
+Action words | Which word means to rest on a chair? | sit | fly ~ swim | Bend your knees and settle down.
+Action words | A bird uses its wings to __. | fly | read ~ cook | Think about moving through the air.
+Action words | Which word means to make music with your voice? | sing | paint ~ dig | You do this with songs.
+Action words | Which word goes with scissors? | cut | sip ~ ring | Think about making paper into pieces.
+Action words | What do you do to a door to let someone in? | open | eat ~ fold | Make a space for the person to enter.
+Action words | Which word tells what you do with your teeth at a meal? | chew | wave ~ skip | Think about breaking food into small pieces.
+Naming words | What do we call the place where we sleep? | bed | sink ~ shelf | It may have a pillow and blanket.
+Naming words | Which word names something you wear on your feet? | shoes | gloves ~ scarf | Think about getting ready to walk outside.
+Naming words | What do we call a baby dog? | puppy | kitten ~ calf | It grows into a dog.
+Naming words | What is a baby duck called? | duckling | chick ~ lamb | Its name starts like its parent's name.
+Naming words | Which word names something used to comb hair? | comb | bowl ~ bell | It has many small teeth in a row.
+Naming words | What do we call a toy that floats on a string? | balloon | block ~ drum | Air can make it bigger.
+Naming words | Which word names a thing we unlock? | lock | sock ~ rock | A key can fit into it.
+Naming words | Which word names the thing you drink from? | cup | cap ~ cot | It can hold a small drink.
+Naming words | What do we call a thing used to tell time? | clock | plate ~ broom | It may have numbers and moving hands.
+Naming words | Which word names something you sit on? | chair | spoon ~ sock | It usually has a seat and a back.
+Describing words | Which word describes a pillow? | soft | sharp ~ crunchy | Think about how it feels against your cheek.
+Describing words | Which word describes ice? | cold | hot ~ furry | Think about touching an ice cube briefly.
+Describing words | Which word tells a colour? | purple | jump ~ spoon | Two choices are not colour names.
+Describing words | Which word describes a lemon's taste? | sour | furry ~ loud | Think about what your tongue notices.
+Describing words | A feather feels __. | light | noisy ~ square | It is easy to lift.
+Describing words | Which word describes a straight road with lots of space across it? | wide | hungry ~ sleepy | Think about the distance from one side to the other.
+Sentence meaning | Finish: I put my hat on my __. | head | knee ~ elbow | Think of where a hat fits.
+Sentence meaning | Finish: We sleep when we feel __. | tired | round ~ purple | Think of how you feel at bedtime.
+Sentence meaning | Finish: The bell goes __. | ding | splash ~ moo | Think of the sound a bell makes.
+Sentence meaning | Finish: A duck says __. | quack | woof ~ hiss | Imagine hearing ducks at a pond.
+Sentence meaning | Finish: I carry my books in a __. | bag | pan ~ sock | It has room for books and may have straps.
+Sentence meaning | Finish: The light is off. The room is __. | dark | loud ~ sweet | Think about what your eyes notice.
+Polite speech | You want a toy. Which words ask kindly? | May I have it, please? | Give it now! ~ Go away! | Choose words that show respect.
+Greetings | What can you say when you meet a friend? | Hello | Good night ~ Sorry | Choose a friendly greeting.
+Greetings | What can you say as you leave? | Goodbye | Please pass it ~ Well done | Think of waving at the door.
+Polite speech | Your friend says “Thank you.” What can you say back? | You are welcome | Move away ~ Be quiet | Choose a friendly reply.
+Listening instructions | “Touch your nose, then clap.” What do you do first? | touch your nose | clap | Listen to the order of the two actions.
+Listening instructions | “Put the red cup on the mat.” Which cup do you move? | red cup | blue cup ~ green cup | Listen for the colour word.
+Listening instructions | “Bring one book.” How many books should you bring? | one | two ~ three | Listen for the number in the instruction.
+Listening instructions | “Point to the door.” What should you point at? | door | window ~ ceiling | Listen for the name of the thing.
+Short comprehension | Ravi has a red ball. What does Ravi have? | a ball | a kite ~ a boat | Listen to the thing named in the sentence.
+Short comprehension | The cat is on the rug. Where is the cat? | on the rug | in a box ~ under a bed | Listen for the place in the sentence.
+Short comprehension | Meena eats an apple. Who eats the apple? | Meena | Ravi ~ the cat | Listen for the person's name.
+Short comprehension | The small dog barks. What sound does the dog make? | a bark | a chirp ~ a meow | The sentence tells you its action.
+Short comprehension | A blue kite flies high. What colour is the kite? | blue | red ~ green | Listen for the word that describes its colour.
+Short comprehension | Dad puts a cup on a tray. What is on the tray? | a cup | a shoe ~ a book | Listen for the thing Dad moves.
+Short comprehension | Anu sees two ducks. What animals does she see? | ducks | cats ~ goats | The animal name is in the sentence.
+Short comprehension | The girl smiles at her friend. Who does she smile at? | her friend | a tree ~ a bus | Listen to the end of the sentence.
+Short comprehension | A rabbit hides behind a tree. What is it behind? | a tree | a chair ~ a wall | Listen for the hiding place.
+Short comprehension | The boy has a green bag. What is green? | the bag | his shoes ~ his hat | Find the thing described by green.
+Print awareness | Which can you read as a word? | sun | 123 ~ + | A word is made from letters.
+Print awareness | Which mark ends this sentence: “I am Sam.”? | a full stop | a comma ~ a question mark | Look at the little dot at the end.
+Print awareness | Where do we begin reading a line of English? | at the left | at the right ~ in the middle | Think of the first word in a storybook line.
+Book awareness | What holds the pages of a book together on the outside? | the cover and spine | a spoon ~ a shoelace | Look at the outside and joined edge of a book.
+Story awareness | A story begins, then has a middle. What comes last? | the end | the title again ~ the beginning | Think of finishing a story.

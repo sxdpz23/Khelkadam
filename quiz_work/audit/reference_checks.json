@@ -1,0 +1,36 @@
+{
+  "reference_documents": [
+    "reference material/age6-7.pdf",
+    "reference material/age 7-8.pdf",
+    "reference material/Khelkadam___Play___Think___Grow.html"
+  ],
+  "coverage_note": "PDFs are contents-page extracts, not complete textbooks. Older PDF is labelled 7-8; its themes are adapted for 8-9. Preschool milestones and some grammar, science and mathematics extend the supplied contents.",
+  "verified_external_sources": [
+    {
+      "url": "https://whc.unesco.org/en/list/242",
+      "supports": "Ajanta rock-cut caves contain paintings and sculptures; importance of conservation."
+    },
+    {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "supports": "Varied diet with fruits, vegetables, pulses, wholegrains and protein sources; dietary fibre."
+    },
+    {
+      "url": "https://science.nasa.gov/moon/moonlight/",
+      "supports": "Moonlight is reflected sunlight, not light produced by the Moon."
+    },
+    {
+      "url": "https://nightsky.jpl.nasa.gov/documents/882/0ShadowsManual.pdf",
+      "supports": "Earth rotation produces day and night."
+    }
+  ],
+  "remaining_work": [],
+  "checkpoint_count": 1500,
+  "editorial_policy": "Repeated broad skills are appropriate across ages, but no reworded copies of the same fact or arithmetic exercise. Distinct phonemes, grammatical targets and reasoning tasks are separate assessments. Template instances are attributed html_existing with adaptations documented; not claimed as fixed original HTML records.",
+  "completion_evidence": [
+    "export_validation.json",
+    "calculation_checks.json",
+    "reasoning_checks.json",
+    "editorial_review.json",
+    "pdf_bounds.json"
+  ]
+}

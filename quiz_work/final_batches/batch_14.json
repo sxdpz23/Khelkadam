@@ -1,0 +1,771 @@
+[
+  {
+    "id": 651,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Why should equal-size blocks be used to compare two lengths?",
+    "options": [
+      "bigger blocks always give bigger counts",
+      "block colour decides length",
+      "the measuring units must be consistent"
+    ],
+    "correct_index": 2,
+    "hint": "Unequal units make the comparison unfair.",
+    "source": "generated"
+  },
+  {
+    "id": 652,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which is longer: 1 metre or 1 centimetre?",
+    "options": [
+      "1 metre",
+      "1 centimetre"
+    ],
+    "correct_index": 0,
+    "hint": "A metre contains many centimetres.",
+    "source": "generated"
+  },
+  {
+    "id": 653,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A bottle holds 1 litre. Two full bottles hold how many litres?",
+    "options": [
+      "2 litres",
+      "1 litre",
+      "3 litres"
+    ],
+    "correct_index": 0,
+    "hint": "Add the capacities of both bottles.",
+    "source": "generated"
+  },
+  {
+    "id": 654,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A bag weighs 3 kg and another 2 kg. What is their combined mass?",
+    "options": [
+      "1 kg",
+      "5 kg",
+      "6 kg",
+      "4 kg"
+    ],
+    "correct_index": 1,
+    "hint": "Put the two masses together.",
+    "source": "generated"
+  },
+  {
+    "id": 655,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A balance stays level with a 2 kg weight on one side and a bag on the other. What is the bag's mass?",
+    "options": [
+      "1 kg",
+      "2 kg",
+      "3 kg"
+    ],
+    "correct_index": 1,
+    "hint": "A level balance shows equal mass.",
+    "source": "generated"
+  },
+  {
+    "id": 656,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "The hour hand points to 3 and the minute hand to 12. What time is it?",
+    "options": [
+      "12 o'clock",
+      "3 o'clock",
+      "6 o'clock"
+    ],
+    "correct_index": 1,
+    "hint": "The long hand at twelve means a whole hour.",
+    "source": "generated"
+  },
+  {
+    "id": 657,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "How many days are in one week?",
+    "options": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "correct_index": 2,
+    "hint": "Count from Monday through Sunday.",
+    "source": "generated"
+  },
+  {
+    "id": 658,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "How many months are in one year?",
+    "options": [
+      "10",
+      "7",
+      "14",
+      "12"
+    ],
+    "correct_index": 3,
+    "hint": "Count the named months from January to December.",
+    "source": "generated"
+  },
+  {
+    "id": 659,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Which month follows March?",
+    "options": [
+      "February",
+      "May",
+      "April"
+    ],
+    "correct_index": 2,
+    "hint": "Move one month forward in calendar order.",
+    "source": "generated"
+  },
+  {
+    "id": 660,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Which month ends a calendar year?",
+    "options": [
+      "January",
+      "November",
+      "December"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the month before a new year begins.",
+    "source": "generated"
+  },
+  {
+    "id": 661,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What is one hour after 4 o'clock?",
+    "options": [
+      "3 o'clock",
+      "6 o'clock",
+      "5 o'clock"
+    ],
+    "correct_index": 2,
+    "hint": "Move the hour hand forward one number.",
+    "source": "generated"
+  },
+  {
+    "id": 662,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What is two hours after 7 o'clock?",
+    "options": [
+      "8 o'clock",
+      "10 o'clock",
+      "9 o'clock"
+    ],
+    "correct_index": 2,
+    "hint": "Count forward two hours.",
+    "source": "generated"
+  },
+  {
+    "id": 663,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Which is earlier in the same morning: 8 o'clock or 10 o'clock?",
+    "options": [
+      "10 o'clock",
+      "8 o'clock"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the hour numbers before noon.",
+    "source": "generated"
+  },
+  {
+    "id": 664,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Lunch begins at 12 noon and ends one hour later. When does it end?",
+    "options": [
+      "1 p.m.",
+      "11 a.m.",
+      "12 noon"
+    ],
+    "correct_index": 0,
+    "hint": "Count forward past twelve on the clock.",
+    "source": "generated"
+  },
+  {
+    "id": 665,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "A game lasts 10 minutes and a song 3 minutes. Which takes longer?",
+    "options": [
+      "the game",
+      "the song"
+    ],
+    "correct_index": 0,
+    "hint": "Compare both durations in the same unit.",
+    "source": "generated"
+  },
+  {
+    "id": 666,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "How many hours are in one full day and night?",
+    "options": [
+      "24",
+      "12",
+      "30",
+      "20"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the complete daily cycle.",
+    "source": "generated"
+  },
+  {
+    "id": 667,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What do we use to look up the date of a birthday?",
+    "options": [
+      "ruler",
+      "weighing scale",
+      "calendar"
+    ],
+    "correct_index": 2,
+    "hint": "Choose the tool that arranges days and months.",
+    "source": "generated"
+  },
+  {
+    "id": 668,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "How much are ₹10 and ₹5 together?",
+    "options": [
+      "₹12",
+      "₹20",
+      "₹15",
+      "₹14"
+    ],
+    "correct_index": 2,
+    "hint": "Add the two amounts.",
+    "source": "generated"
+  },
+  {
+    "id": 669,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "A toy costs ₹12. You pay ₹20. What change do you get?",
+    "options": [
+      "₹7",
+      "₹6",
+      "₹8",
+      "₹9"
+    ],
+    "correct_index": 2,
+    "hint": "Subtract the cost from the payment.",
+    "source": "generated"
+  },
+  {
+    "id": 670,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Which set makes ₹10 exactly?",
+    "options": [
+      "three ₹2 coins",
+      "two ₹2 coins",
+      "five ₹2 coins"
+    ],
+    "correct_index": 2,
+    "hint": "Count the value of each coin in the set.",
+    "source": "generated"
+  },
+  {
+    "id": 671,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You have ₹7. A pencil costs ₹9. How much more do you need?",
+    "options": [
+      "₹3",
+      "₹2",
+      "₹1",
+      "₹4"
+    ],
+    "correct_index": 1,
+    "hint": "Find the gap between what you have and the price.",
+    "source": "generated"
+  },
+  {
+    "id": 672,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "A notebook costs ₹18 and an eraser ₹4. How much altogether?",
+    "options": [
+      "₹24",
+      "₹22",
+      "₹21",
+      "₹20"
+    ],
+    "correct_index": 1,
+    "hint": "Add both prices.",
+    "source": "generated"
+  },
+  {
+    "id": 673,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Which is worth more: one ₹10 coin or three ₹2 coins?",
+    "options": [
+      "three ₹2 coins",
+      "one ₹10 coin"
+    ],
+    "correct_index": 1,
+    "hint": "Work out the total value of the three coins.",
+    "source": "generated"
+  },
+  {
+    "id": 674,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Four ₹1 coins and one ₹5 coin make how much?",
+    "options": [
+      "₹10",
+      "₹11",
+      "₹9",
+      "₹8"
+    ],
+    "correct_index": 2,
+    "hint": "Count the ones, then add five.",
+    "source": "generated"
+  },
+  {
+    "id": 675,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You buy a ₹15 item with exactly ₹15. How much change should you receive?",
+    "options": [
+      "₹1",
+      "₹0",
+      "₹5"
+    ],
+    "correct_index": 1,
+    "hint": "The payment and price are equal.",
+    "source": "generated"
+  },
+  {
+    "id": 676,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Three erasers cost ₹3 each. What is the total cost?",
+    "options": [
+      "₹8",
+      "₹12",
+      "₹6",
+      "₹9"
+    ],
+    "correct_index": 3,
+    "hint": "Add the same price three times.",
+    "source": "generated"
+  },
+  {
+    "id": 677,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You save ₹5 on Monday and ₹10 on Tuesday. Then spend ₹6. How much remains?",
+    "options": [
+      "₹11",
+      "₹8",
+      "₹9",
+      "₹10"
+    ],
+    "correct_index": 2,
+    "hint": "Add the savings before subtracting the spending.",
+    "source": "generated"
+  },
+  {
+    "id": 678,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart has 6 votes for mango and 4 for apple. How many votes in all?",
+    "options": [
+      "10",
+      "9",
+      "12",
+      "8"
+    ],
+    "correct_index": 0,
+    "hint": "Add the two categories.",
+    "source": "generated"
+  },
+  {
+    "id": 679,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart shows cats 7, dogs 9, birds 5. Which has the largest count?",
+    "options": [
+      "birds",
+      "dogs",
+      "cats"
+    ],
+    "correct_index": 1,
+    "hint": "Compare all three values.",
+    "source": "generated"
+  },
+  {
+    "id": 680,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart shows red 8, blue 3, green 6. Which has the smallest count?",
+    "options": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "correct_index": 0,
+    "hint": "Look for the least value.",
+    "source": "generated"
+  },
+  {
+    "id": 681,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart shows 12 walkers and 8 bus riders. How many more walkers?",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "correct_index": 2,
+    "hint": "Subtract the smaller count from the larger.",
+    "source": "generated"
+  },
+  {
+    "id": 682,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "Each star on a chart means 2 books. What do 3 stars mean?",
+    "options": [
+      "8 books",
+      "3 books",
+      "6 books",
+      "5 books"
+    ],
+    "correct_index": 2,
+    "hint": "Use the key for every star.",
+    "source": "generated"
+  },
+  {
+    "id": 683,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A tally group of five plus two extra marks represents what number?",
+    "options": [
+      "8",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct_index": 3,
+    "hint": "Add the extra marks to the full group.",
+    "source": "generated"
+  },
+  {
+    "id": 684,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A class records 4 sunny days and 3 rainy days. How many days are recorded?",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "correct_index": 2,
+    "hint": "Combine both groups.",
+    "source": "generated"
+  },
+  {
+    "id": 685,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A survey has 10 votes for chess and 10 for carrom. Which game has more votes?",
+    "options": [
+      "chess",
+      "neither; they are tied",
+      "carrom"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the totals before choosing.",
+    "source": "generated"
+  },
+  {
+    "id": 686,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A child adds 2 votes to a chart that already has 13. What is the new total?",
+    "options": [
+      "17",
+      "14",
+      "15",
+      "16"
+    ],
+    "correct_index": 2,
+    "hint": "Increase the old count by the new votes.",
+    "source": "generated"
+  },
+  {
+    "id": 687,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A table lists 11 apples and 6 oranges. How many fruits are listed?",
+    "options": [
+      "18",
+      "16",
+      "15",
+      "17"
+    ],
+    "correct_index": 3,
+    "hint": "Count both types, once each.",
+    "source": "generated"
+  },
+  {
+    "id": 688,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Regrouping",
+    "question": "What number is 8 tens and 15 ones?",
+    "options": [
+      "95",
+      "85",
+      "93",
+      "815"
+    ],
+    "correct_index": 0,
+    "hint": "Exchange ten of the ones for another ten.",
+    "source": "generated"
+  },
+  {
+    "id": 689,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number building",
+    "question": "Use digits 4 and 7 once each. What is the smaller two-digit number?",
+    "options": [
+      "74",
+      "47"
+    ],
+    "correct_index": 1,
+    "hint": "Put the smaller digit in the tens place.",
+    "source": "generated"
+  },
+  {
+    "id": 690,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Counting in steps",
+    "question": "Count in fives: 15, 20, 25, __.",
+    "options": [
+      "35",
+      "30",
+      "28",
+      "26"
+    ],
+    "correct_index": 1,
+    "hint": "Add the same step once more.",
+    "source": "generated"
+  },
+  {
+    "id": 691,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Counting in steps",
+    "question": "Count in tens backward: 80, 70, 60, __.",
+    "options": [
+      "40",
+      "55",
+      "59",
+      "50"
+    ],
+    "correct_index": 3,
+    "hint": "Remove one ten each time.",
+    "source": "generated"
+  },
+  {
+    "id": 692,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number lines",
+    "question": "Start at 17 on a number line and jump forward 3, then back 2. Where do you land?",
+    "options": [
+      "20",
+      "16",
+      "19",
+      "18"
+    ],
+    "correct_index": 3,
+    "hint": "Follow both jumps in order.",
+    "source": "generated"
+  },
+  {
+    "id": 693,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Checking addition",
+    "question": "A child says 28 + 11 = 49. What is the correct sum?",
+    "options": [
+      "49",
+      "38",
+      "40",
+      "39"
+    ],
+    "correct_index": 3,
+    "hint": "Add one ten and one one to twenty-eight.",
+    "source": "generated"
+  },
+  {
+    "id": 694,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Checking subtraction",
+    "question": "Which answer makes 31 − 12 correct?",
+    "options": [
+      "18",
+      "19",
+      "21",
+      "20"
+    ],
+    "correct_index": 1,
+    "hint": "Check by adding twelve back to your answer.",
+    "source": "generated"
+  },
+  {
+    "id": 695,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Mental addition",
+    "question": "Which method finds 39 + 9 correctly?",
+    "options": [
+      "add 10, then subtract 1",
+      "add 10, then add 1",
+      "subtract 10, then add 1"
+    ],
+    "correct_index": 0,
+    "hint": "Nine is one less than ten.",
+    "source": "generated"
+  },
+  {
+    "id": 696,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Choosing operations",
+    "question": "To find what remains after 7 of 25 apples are sold, which calculation should you use?",
+    "options": [
+      "25 − 7",
+      "25 × 7",
+      "25 + 7"
+    ],
+    "correct_index": 0,
+    "hint": "Selling removes apples from the original group.",
+    "source": "generated"
+  },
+  {
+    "id": 697,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Choosing operations",
+    "question": "To find the total in 5 equal bags of 4 beads, which operation can you use?",
+    "options": [
+      "subtraction",
+      "comparing lengths",
+      "multiplication"
+    ],
+    "correct_index": 2,
+    "hint": "Equal groups can be counted with one repeated-group operation.",
+    "source": "generated"
+  },
+  {
+    "id": 698,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Clock reading",
+    "question": "The minute hand points to 6 and the hour hand is halfway from 3 to 4. What time is it?",
+    "options": [
+      "half past 3",
+      "half past 4",
+      "3 o'clock"
+    ],
+    "correct_index": 0,
+    "hint": "A minute hand at six marks half an hour.",
+    "source": "generated"
+  },
+  {
+    "id": 699,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Calendar",
+    "question": "Which two days are usually called the weekend?",
+    "options": [
+      "Saturday and Sunday",
+      "Wednesday and Thursday",
+      "Monday and Tuesday"
+    ],
+    "correct_index": 0,
+    "hint": "They come at the end of the usual working week.",
+    "source": "generated"
+  },
+  {
+    "id": 700,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Symmetry",
+    "question": "A paper heart is folded down its centre so both sides match. What do the matching sides show?",
+    "options": [
+      "unequal lengths",
+      "line symmetry",
+      "three different halves"
+    ],
+    "correct_index": 1,
+    "hint": "One side fits exactly over the other.",
+    "source": "generated"
+  }
+]

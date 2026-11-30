@@ -1,0 +1,742 @@
+[
+  {
+    "id": 751,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Technology",
+    "question": "Which computer part shows pictures and words?",
+    "options": [
+      "monitor",
+      "keyboard",
+      "mouse"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the screen you look at.",
+    "source": "generated"
+  },
+  {
+    "id": 752,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Repeating patterns",
+    "question": "Repeat this group: red, yellow, green. What follows red, yellow, green, red, yellow?",
+    "options": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "correct_index": 2,
+    "hint": "Start the same three-colour group again.",
+    "source": "generated"
+  },
+  {
+    "id": 753,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Repeating patterns",
+    "question": "A bead pattern repeats large, large, small. What is bead 6?",
+    "options": [
+      "small",
+      "large"
+    ],
+    "correct_index": 0,
+    "hint": "Split the first six beads into two equal groups.",
+    "source": "generated"
+  },
+  {
+    "id": 754,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Repeating patterns",
+    "question": "A row repeats star, moon. What is the fourth shape?",
+    "options": [
+      "star",
+      "moon",
+      "circle"
+    ],
+    "correct_index": 1,
+    "hint": "Say the first four shapes in order.",
+    "source": "generated"
+  },
+  {
+    "id": 755,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Repeating patterns",
+    "question": "The rule is clap, jump, turn, repeat. What follows turn?",
+    "options": [
+      "turn",
+      "jump",
+      "clap"
+    ],
+    "correct_index": 2,
+    "hint": "Return to the start of the repeating group.",
+    "source": "generated"
+  },
+  {
+    "id": 756,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Growing patterns",
+    "question": "The groups have 1 dot, then 3, then 5. Each group gains 2 dots. How many are next?",
+    "options": [
+      "7",
+      "8",
+      "6"
+    ],
+    "correct_index": 0,
+    "hint": "Keep the same increase.",
+    "source": "generated"
+  },
+  {
+    "id": 757,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Shrinking patterns",
+    "question": "Start with 12 blocks and remove 3 each turn: 12, 9, 6, __.",
+    "options": [
+      "3",
+      "2",
+      "4"
+    ],
+    "correct_index": 0,
+    "hint": "Apply the same removal one more time.",
+    "source": "generated"
+  },
+  {
+    "id": 758,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Number rules",
+    "question": "A machine adds 1 to every number. What comes out when 8 goes in?",
+    "options": [
+      "9",
+      "7",
+      "10"
+    ],
+    "correct_index": 0,
+    "hint": "Follow the rule once.",
+    "source": "generated"
+  },
+  {
+    "id": 759,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Number rules",
+    "question": "A machine doubles a number. What comes out for 4?",
+    "options": [
+      "6",
+      "8",
+      "9"
+    ],
+    "correct_index": 1,
+    "hint": "Make two equal copies of the input.",
+    "source": "generated"
+  },
+  {
+    "id": 760,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Letter patterns",
+    "question": "Repeat A, B, C. What comes after A, B, C, A?",
+    "options": [
+      "A",
+      "C",
+      "B"
+    ],
+    "correct_index": 2,
+    "hint": "Find the next place in the group of three.",
+    "source": "generated"
+  },
+  {
+    "id": 761,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Letter patterns",
+    "question": "The rule skips one letter each time: A, C, E, __.",
+    "options": [
+      "H",
+      "F",
+      "G"
+    ],
+    "correct_index": 2,
+    "hint": "Say the alphabet and leave out alternate letters.",
+    "source": "generated"
+  },
+  {
+    "id": 762,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sorting by two features",
+    "question": "Which item belongs in a box labelled “red AND round”?",
+    "options": [
+      "a red ball",
+      "a blue ball",
+      "a red square block"
+    ],
+    "correct_index": 0,
+    "hint": "Both features must match.",
+    "source": "generated"
+  },
+  {
+    "id": 763,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sorting by two features",
+    "question": "Which toy belongs in “small AND wooden”?",
+    "options": [
+      "a large wooden block",
+      "a small plastic car",
+      "a small wooden block"
+    ],
+    "correct_index": 2,
+    "hint": "Check the size and the material.",
+    "source": "generated"
+  },
+  {
+    "id": 764,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sorting",
+    "question": "A shelf is only for books. Which must be moved off it?",
+    "options": [
+      "a lunchbox",
+      "a storybook",
+      "a notebook"
+    ],
+    "correct_index": 0,
+    "hint": "Look for the item outside the stated group.",
+    "source": "generated"
+  },
+  {
+    "id": 765,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sorting",
+    "question": "Which pair can both hold water without leaking?",
+    "options": [
+      "a net and a bowl",
+      "a bowl and a bucket",
+      "a sieve and a bucket"
+    ],
+    "correct_index": 1,
+    "hint": "Check both objects for holes.",
+    "source": "generated"
+  },
+  {
+    "id": 766,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sorting",
+    "question": "Which group is all living things?",
+    "options": [
+      "grass, chair, cup",
+      "tree, rock, dog",
+      "tree, dog, grass"
+    ],
+    "correct_index": 2,
+    "hint": "Every member must be able to grow as a living thing.",
+    "source": "generated"
+  },
+  {
+    "id": 767,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Odd one out",
+    "question": "Which does not belong with the other two shapes?",
+    "options": [
+      "circle",
+      "rectangle",
+      "triangle"
+    ],
+    "correct_index": 0,
+    "hint": "Two have straight sides and corners.",
+    "source": "generated"
+  },
+  {
+    "id": 768,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Odd one out",
+    "question": "Which number does not belong in a group of even numbers?",
+    "options": [
+      "4",
+      "7",
+      "10"
+    ],
+    "correct_index": 1,
+    "hint": "Try pairing up each quantity without a leftover.",
+    "source": "generated"
+  },
+  {
+    "id": 769,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Odd one out",
+    "question": "Which does not belong in a set of things used for measuring?",
+    "options": [
+      "weighing scale",
+      "pillow",
+      "ruler"
+    ],
+    "correct_index": 1,
+    "hint": "Two tools help find a size or amount.",
+    "source": "generated"
+  },
+  {
+    "id": 770,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Analogies",
+    "question": "A spoon is used for eating. A pencil is used for __.",
+    "options": [
+      "washing",
+      "cooking",
+      "writing"
+    ],
+    "correct_index": 2,
+    "hint": "Match an object to its usual job.",
+    "source": "generated"
+  },
+  {
+    "id": 771,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Analogies",
+    "question": "A bird has feathers. A fish has __ covering its body in many familiar kinds.",
+    "options": [
+      "wool",
+      "petals",
+      "scales"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the outer covering of a typical fish.",
+    "source": "generated"
+  },
+  {
+    "id": 772,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Analogies",
+    "question": "A shoe goes on a foot. A glove goes on a __.",
+    "options": [
+      "knee",
+      "head",
+      "hand"
+    ],
+    "correct_index": 2,
+    "hint": "Match the clothing to the body part.",
+    "source": "generated"
+  },
+  {
+    "id": 773,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Analogies",
+    "question": "A teacher works in a school. A baker works in a __.",
+    "options": [
+      "bakery",
+      "airport",
+      "harbour"
+    ],
+    "correct_index": 0,
+    "hint": "Match the worker to the workplace.",
+    "source": "generated"
+  },
+  {
+    "id": 774,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Analogies",
+    "question": "Day is to light as night is to __.",
+    "options": [
+      "sweet",
+      "dark",
+      "loud"
+    ],
+    "correct_index": 1,
+    "hint": "Think about the usual outdoor brightness.",
+    "source": "generated"
+  },
+  {
+    "id": 775,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Order",
+    "question": "Ria finishes before Dev. Dev finishes before Om. Who finishes first?",
+    "options": [
+      "Om",
+      "Dev",
+      "Ria"
+    ],
+    "correct_index": 2,
+    "hint": "Follow the chain from earliest to latest.",
+    "source": "generated"
+  },
+  {
+    "id": 776,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Order",
+    "question": "The green block is below the red block. The red block is below the blue block. Which is highest?",
+    "options": [
+      "blue block",
+      "green block",
+      "red block"
+    ],
+    "correct_index": 0,
+    "hint": "Build the stack in your mind.",
+    "source": "generated"
+  },
+  {
+    "id": 777,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Order",
+    "question": "A red ribbon is shorter than a blue one but longer than a yellow one. Which is longest?",
+    "options": [
+      "blue ribbon",
+      "red ribbon",
+      "yellow ribbon"
+    ],
+    "correct_index": 0,
+    "hint": "Place the three lengths in order.",
+    "source": "generated"
+  },
+  {
+    "id": 778,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Position",
+    "question": "In the row cat, dog, goat, hen, which animal is third from the left?",
+    "options": [
+      "hen",
+      "dog",
+      "goat"
+    ],
+    "correct_index": 2,
+    "hint": "Count positions from the stated side.",
+    "source": "generated"
+  },
+  {
+    "id": 779,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Position",
+    "question": "In the row cup, book, ball, which item is immediately left of the ball?",
+    "options": [
+      "book",
+      "cup"
+    ],
+    "correct_index": 0,
+    "hint": "Look at the next place beside the ball.",
+    "source": "generated"
+  },
+  {
+    "id": 780,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Position",
+    "question": "Neha stands between Asha and Uma. Who is in the middle?",
+    "options": [
+      "Neha",
+      "Asha",
+      "Uma"
+    ],
+    "correct_index": 0,
+    "hint": "Between gives the middle position.",
+    "source": "generated"
+  },
+  {
+    "id": 781,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Directions",
+    "question": "You face the front of a room. You turn right, then turn left by the same amount. Where do you face?",
+    "options": [
+      "the back",
+      "the front again",
+      "the right wall"
+    ],
+    "correct_index": 1,
+    "hint": "The second turn undoes the first.",
+    "source": "generated"
+  },
+  {
+    "id": 782,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Routes",
+    "question": "A path goes home → park → library. Which place is visited just before the library?",
+    "options": [
+      "home",
+      "park"
+    ],
+    "correct_index": 1,
+    "hint": "Follow the arrows in order.",
+    "source": "generated"
+  },
+  {
+    "id": 783,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Routes",
+    "question": "To reach a kite you must go past a tree, then a bench. Which landmark is passed first?",
+    "options": [
+      "tree",
+      "bench"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the order of the directions.",
+    "source": "generated"
+  },
+  {
+    "id": 784,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Deduction",
+    "question": "All cups on the top shelf have handles. This cup is on that shelf. Does it have a handle?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 1,
+    "hint": "Apply the rule to the cup's location.",
+    "source": "generated"
+  },
+  {
+    "id": 785,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Deduction",
+    "question": "A bag holds either a ball or a doll. It does not hold a doll. What is in it?",
+    "options": [
+      "a ball",
+      "a doll"
+    ],
+    "correct_index": 0,
+    "hint": "Remove the choice ruled out by the clue.",
+    "source": "generated"
+  },
+  {
+    "id": 786,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Deduction",
+    "question": "There are only red and blue socks in a drawer. A sock is not red. What colour is it?",
+    "options": [
+      "yellow",
+      "green",
+      "blue"
+    ],
+    "correct_index": 2,
+    "hint": "Use the two allowed colours.",
+    "source": "generated"
+  },
+  {
+    "id": 787,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Deduction",
+    "question": "Only children with tickets enter a game. Ali has no ticket. Can he enter under this rule?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 0,
+    "hint": "Check whether he meets the entry condition.",
+    "source": "generated"
+  },
+  {
+    "id": 788,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Deduction",
+    "question": "No toys are in the yellow box. Is the toy car in that box?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 1,
+    "hint": "The rule applies to every toy.",
+    "source": "generated"
+  },
+  {
+    "id": 789,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Deduction",
+    "question": "Pihu has either a pen or a pencil. Her item has an eraser attached. Which listed item fits?",
+    "options": [
+      "pencil",
+      "pen"
+    ],
+    "correct_index": 0,
+    "hint": "Match the clue to the usual object.",
+    "source": "generated"
+  },
+  {
+    "id": 790,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Deduction",
+    "question": "Three baskets hold apples, oranges and pears. The apple basket is labelled A; the pear basket C. What is in B?",
+    "options": [
+      "apples",
+      "oranges",
+      "pears"
+    ],
+    "correct_index": 1,
+    "hint": "Use each fruit once and eliminate the known baskets.",
+    "source": "generated"
+  },
+  {
+    "id": 791,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Planning",
+    "question": "You need to wrap a gift. Which should you do before sticking the paper shut?",
+    "options": [
+      "place the gift inside the paper",
+      "deliver it",
+      "put the finished parcel away"
+    ],
+    "correct_index": 0,
+    "hint": "Make sure the gift is inside before sealing.",
+    "source": "generated"
+  },
+  {
+    "id": 792,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Planning",
+    "question": "To mail a letter in an envelope, which step must happen before sealing it?",
+    "options": [
+      "receive a reply",
+      "post the sealed envelope",
+      "put the letter inside"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what would be trapped outside if you sealed too soon.",
+    "source": "generated"
+  },
+  {
+    "id": 793,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Planning",
+    "question": "You want to make a sandwich. Which is useful before spreading the filling?",
+    "options": [
+      "wash the empty plate after eating",
+      "get the bread ready",
+      "finish eating"
+    ],
+    "correct_index": 1,
+    "hint": "Follow the task from preparation to completion.",
+    "source": "generated"
+  },
+  {
+    "id": 794,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Evidence",
+    "question": "You see wet footprints coming from a puddle. What is most likely?",
+    "options": [
+      "the floor grew feet",
+      "the puddle is dry",
+      "someone stepped in the puddle"
+    ],
+    "correct_index": 2,
+    "hint": "Use the wet marks as a clue.",
+    "source": "generated"
+  },
+  {
+    "id": 795,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Evidence",
+    "question": "A plant's soil feels dry. Which observation would help you decide if it needs watering?",
+    "options": [
+      "checking the soil near its roots",
+      "naming the wall colour",
+      "counting books nearby"
+    ],
+    "correct_index": 0,
+    "hint": "Choose evidence connected to the plant's water needs.",
+    "source": "generated"
+  },
+  {
+    "id": 796,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Evidence",
+    "question": "A sealed box rattles when shaken gently. What can you know for sure?",
+    "options": [
+      "it contains exactly five coins",
+      "it contains a red toy",
+      "something inside makes a sound"
+    ],
+    "correct_index": 2,
+    "hint": "The sound gives limited information.",
+    "source": "generated"
+  },
+  {
+    "id": 797,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Matching rules",
+    "question": "In a game, a star means clap and a circle means tap. What does star, circle mean?",
+    "options": [
+      "clap, clap",
+      "tap, clap",
+      "clap, tap"
+    ],
+    "correct_index": 2,
+    "hint": "Replace each symbol with its action.",
+    "source": "generated"
+  },
+  {
+    "id": 798,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Matching rules",
+    "question": "A blue card means take one step back. You draw a blue card. What do you do?",
+    "options": [
+      "stay still",
+      "step back once",
+      "step forward twice"
+    ],
+    "correct_index": 1,
+    "hint": "Follow the card's stated rule.",
+    "source": "generated"
+  },
+  {
+    "id": 799,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Possibilities",
+    "question": "A bag has only red balls. Can you pick a blue ball from it?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 1,
+    "hint": "Think about which colours are actually inside.",
+    "source": "generated"
+  },
+  {
+    "id": 800,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Checking claims",
+    "question": "A child says, “Every object in this tray is round.” Which object would show the claim is wrong?",
+    "options": [
+      "a ball",
+      "a square tile",
+      "a round lid"
+    ],
+    "correct_index": 1,
+    "hint": "One object that does not fit can disprove every.",
+    "source": "generated"
+  }
+]

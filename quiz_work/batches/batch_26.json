@@ -1,0 +1,764 @@
+[
+  {
+    "id": 1251,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Ten balloons are given in pairs to children. How many children can get a pair?",
+    "options": [
+      "5",
+      "2",
+      "8"
+    ],
+    "correct_index": 0,
+    "hint": "Count how many groups of two can be made.",
+    "source": "generated"
+  },
+  {
+    "id": 1252,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "A basket holds 11 apples. Give 2 apples to each of 5 children. How many are left?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "correct_index": 2,
+    "hint": "Work out how many are given away first.",
+    "source": "generated"
+  },
+  {
+    "id": 1253,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which flat shape has five straight sides?",
+    "options": [
+      "pentagon",
+      "triangle",
+      "rectangle"
+    ],
+    "correct_index": 0,
+    "hint": "The name refers to its number of sides.",
+    "source": "generated"
+  },
+  {
+    "id": 1254,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which flat shape has six straight sides?",
+    "options": [
+      "square",
+      "hexagon",
+      "pentagon"
+    ],
+    "correct_index": 1,
+    "hint": "Count one side for each of six edges.",
+    "source": "generated"
+  },
+  {
+    "id": 1255,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many corners does a triangle have compared with a rectangle?",
+    "options": [
+      "one fewer",
+      "one more",
+      "the same number"
+    ],
+    "correct_index": 0,
+    "hint": "Compare three with four.",
+    "source": "generated"
+  },
+  {
+    "id": 1256,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which object has a curved surface and two flat circular ends?",
+    "options": [
+      "cylinder",
+      "cone",
+      "cube"
+    ],
+    "correct_index": 0,
+    "hint": "Picture a closed tin.",
+    "source": "generated"
+  },
+  {
+    "id": 1257,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which object has six square faces?",
+    "options": [
+      "sphere",
+      "cube",
+      "cone"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a dice-shaped block.",
+    "source": "generated"
+  },
+  {
+    "id": 1258,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many flat faces does a sphere have?",
+    "options": [
+      "1",
+      "0",
+      "6"
+    ],
+    "correct_index": 1,
+    "hint": "Its whole outside surface is curved.",
+    "source": "generated"
+  },
+  {
+    "id": 1259,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which can roll on its curved side but also stand on a flat round end?",
+    "options": [
+      "cylinder",
+      "flat square",
+      "cube"
+    ],
+    "correct_index": 0,
+    "hint": "Think about using two different parts of its surface.",
+    "source": "generated"
+  },
+  {
+    "id": 1260,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Two triangles cut by a diagonal across a rectangle join to remake what?",
+    "options": [
+      "the rectangle",
+      "a sphere",
+      "a circle"
+    ],
+    "correct_index": 0,
+    "hint": "Put the cut edges back together.",
+    "source": "generated"
+  },
+  {
+    "id": 1261,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "A square is folded exactly along a line through the middle to match both halves. What does this show?",
+    "options": [
+      "unequal parts",
+      "a curved edge",
+      "symmetry"
+    ],
+    "correct_index": 2,
+    "hint": "The two sides can lie on top of each other.",
+    "source": "generated"
+  },
+  {
+    "id": 1262,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which has only straight edges: a square or a circle?",
+    "options": [
+      "circle",
+      "square"
+    ],
+    "correct_index": 1,
+    "hint": "Trace each outline.",
+    "source": "generated"
+  },
+  {
+    "id": 1263,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "A line is drawn from one corner of a square to the opposite corner. What is it called?",
+    "options": [
+      "circle",
+      "centre dot",
+      "diagonal"
+    ],
+    "correct_index": 2,
+    "hint": "It crosses the inside between opposite corners.",
+    "source": "generated"
+  },
+  {
+    "id": 1264,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which unit is suitable for a child's height?",
+    "options": [
+      "litres",
+      "kilograms",
+      "centimetres"
+    ],
+    "correct_index": 2,
+    "hint": "Height measures length rather than liquid or mass.",
+    "source": "generated"
+  },
+  {
+    "id": 1265,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which unit is suitable for a bag of rice's mass?",
+    "options": [
+      "centimetres",
+      "kilograms",
+      "hours"
+    ],
+    "correct_index": 1,
+    "hint": "Think about weighing the bag.",
+    "source": "generated"
+  },
+  {
+    "id": 1266,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which unit is suitable for the water in a large bottle?",
+    "options": [
+      "metres",
+      "days",
+      "litres"
+    ],
+    "correct_index": 2,
+    "hint": "Think about liquid capacity.",
+    "source": "generated"
+  },
+  {
+    "id": 1267,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A ribbon is 18 cm and another is 12 cm. What is their total length?",
+    "options": [
+      "28 cm",
+      "32 cm",
+      "29 cm",
+      "30 cm"
+    ],
+    "correct_index": 3,
+    "hint": "Add both lengths using the same unit.",
+    "source": "generated"
+  },
+  {
+    "id": 1268,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A pencil is 16 cm long and a crayon 9 cm. How much longer is the pencil?",
+    "options": [
+      "6 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 3,
+    "hint": "Find the difference between the lengths.",
+    "source": "generated"
+  },
+  {
+    "id": 1269,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Why should equal-size blocks be used to compare two lengths?",
+    "options": [
+      "bigger blocks always give bigger counts",
+      "block colour decides length",
+      "the measuring units must be consistent"
+    ],
+    "correct_index": 2,
+    "hint": "Unequal units make the comparison unfair.",
+    "source": "generated"
+  },
+  {
+    "id": 1270,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which is longer: 1 metre or 1 centimetre?",
+    "options": [
+      "1 metre",
+      "1 centimetre"
+    ],
+    "correct_index": 0,
+    "hint": "A metre contains many centimetres.",
+    "source": "generated"
+  },
+  {
+    "id": 1271,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A bottle holds 1 litre. Two full bottles hold how many litres?",
+    "options": [
+      "2 litres",
+      "1 litre",
+      "3 litres"
+    ],
+    "correct_index": 0,
+    "hint": "Add the capacities of both bottles.",
+    "source": "generated"
+  },
+  {
+    "id": 1272,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A bag weighs 3 kg and another 2 kg. What is their combined mass?",
+    "options": [
+      "1 kg",
+      "5 kg",
+      "6 kg",
+      "4 kg"
+    ],
+    "correct_index": 1,
+    "hint": "Put the two masses together.",
+    "source": "generated"
+  },
+  {
+    "id": 1273,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A balance stays level with a 2 kg weight on one side and a bag on the other. What is the bag's mass?",
+    "options": [
+      "1 kg",
+      "2 kg",
+      "3 kg"
+    ],
+    "correct_index": 1,
+    "hint": "A level balance shows equal mass.",
+    "source": "generated"
+  },
+  {
+    "id": 1274,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "The hour hand points to 3 and the minute hand to 12. What time is it?",
+    "options": [
+      "12 o'clock",
+      "3 o'clock",
+      "6 o'clock"
+    ],
+    "correct_index": 1,
+    "hint": "The long hand at twelve means a whole hour.",
+    "source": "generated"
+  },
+  {
+    "id": 1275,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "How many days are in one week?",
+    "options": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "correct_index": 2,
+    "hint": "Count from Monday through Sunday.",
+    "source": "generated"
+  },
+  {
+    "id": 1276,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "How many months are in one year?",
+    "options": [
+      "10",
+      "7",
+      "14",
+      "12"
+    ],
+    "correct_index": 3,
+    "hint": "Count the named months from January to December.",
+    "source": "generated"
+  },
+  {
+    "id": 1277,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Which month follows March?",
+    "options": [
+      "February",
+      "May",
+      "April"
+    ],
+    "correct_index": 2,
+    "hint": "Move one month forward in calendar order.",
+    "source": "generated"
+  },
+  {
+    "id": 1278,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Which month ends a calendar year?",
+    "options": [
+      "January",
+      "November",
+      "December"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the month before a new year begins.",
+    "source": "generated"
+  },
+  {
+    "id": 1279,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What is one hour after 4 o'clock?",
+    "options": [
+      "3 o'clock",
+      "6 o'clock",
+      "5 o'clock"
+    ],
+    "correct_index": 2,
+    "hint": "Move the hour hand forward one number.",
+    "source": "generated"
+  },
+  {
+    "id": 1280,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What is two hours after 7 o'clock?",
+    "options": [
+      "8 o'clock",
+      "10 o'clock",
+      "9 o'clock"
+    ],
+    "correct_index": 2,
+    "hint": "Count forward two hours.",
+    "source": "generated"
+  },
+  {
+    "id": 1281,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Which is earlier in the same morning: 8 o'clock or 10 o'clock?",
+    "options": [
+      "10 o'clock",
+      "8 o'clock"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the hour numbers before noon.",
+    "source": "generated"
+  },
+  {
+    "id": 1282,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Lunch begins at 12 noon and ends one hour later. When does it end?",
+    "options": [
+      "1 p.m.",
+      "11 a.m.",
+      "12 noon"
+    ],
+    "correct_index": 0,
+    "hint": "Count forward past twelve on the clock.",
+    "source": "generated"
+  },
+  {
+    "id": 1283,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "A game lasts 10 minutes and a song 3 minutes. Which takes longer?",
+    "options": [
+      "the game",
+      "the song"
+    ],
+    "correct_index": 0,
+    "hint": "Compare both durations in the same unit.",
+    "source": "generated"
+  },
+  {
+    "id": 1284,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "How many hours are in one full day and night?",
+    "options": [
+      "24",
+      "12",
+      "30",
+      "20"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the complete daily cycle.",
+    "source": "generated"
+  },
+  {
+    "id": 1285,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What do we use to look up the date of a birthday?",
+    "options": [
+      "ruler",
+      "weighing scale",
+      "calendar"
+    ],
+    "correct_index": 2,
+    "hint": "Choose the tool that arranges days and months.",
+    "source": "generated"
+  },
+  {
+    "id": 1286,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "How much are ₹10 and ₹5 together?",
+    "options": [
+      "₹12",
+      "₹20",
+      "₹15",
+      "₹14"
+    ],
+    "correct_index": 2,
+    "hint": "Add the two amounts.",
+    "source": "generated"
+  },
+  {
+    "id": 1287,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "A toy costs ₹12. You pay ₹20. What change do you get?",
+    "options": [
+      "₹7",
+      "₹6",
+      "₹8",
+      "₹9"
+    ],
+    "correct_index": 2,
+    "hint": "Subtract the cost from the payment.",
+    "source": "generated"
+  },
+  {
+    "id": 1288,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Which set makes ₹10 exactly?",
+    "options": [
+      "three ₹2 coins",
+      "two ₹2 coins",
+      "five ₹2 coins"
+    ],
+    "correct_index": 2,
+    "hint": "Count the value of each coin in the set.",
+    "source": "generated"
+  },
+  {
+    "id": 1289,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You have ₹7. A pencil costs ₹9. How much more do you need?",
+    "options": [
+      "₹3",
+      "₹2",
+      "₹1",
+      "₹4"
+    ],
+    "correct_index": 1,
+    "hint": "Find the gap between what you have and the price.",
+    "source": "generated"
+  },
+  {
+    "id": 1290,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "A notebook costs ₹18 and an eraser ₹4. How much altogether?",
+    "options": [
+      "₹24",
+      "₹22",
+      "₹21",
+      "₹20"
+    ],
+    "correct_index": 1,
+    "hint": "Add both prices.",
+    "source": "generated"
+  },
+  {
+    "id": 1291,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Which is worth more: one ₹10 coin or three ₹2 coins?",
+    "options": [
+      "three ₹2 coins",
+      "one ₹10 coin"
+    ],
+    "correct_index": 1,
+    "hint": "Work out the total value of the three coins.",
+    "source": "generated"
+  },
+  {
+    "id": 1292,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Four ₹1 coins and one ₹5 coin make how much?",
+    "options": [
+      "₹10",
+      "₹11",
+      "₹9",
+      "₹8"
+    ],
+    "correct_index": 2,
+    "hint": "Count the ones, then add five.",
+    "source": "generated"
+  },
+  {
+    "id": 1293,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You buy a ₹15 item with exactly ₹15. How much change should you receive?",
+    "options": [
+      "₹1",
+      "₹0",
+      "₹5"
+    ],
+    "correct_index": 1,
+    "hint": "The payment and price are equal.",
+    "source": "generated"
+  },
+  {
+    "id": 1294,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "Three erasers cost ₹3 each. What is the total cost?",
+    "options": [
+      "₹8",
+      "₹12",
+      "₹6",
+      "₹9"
+    ],
+    "correct_index": 3,
+    "hint": "Add the same price three times.",
+    "source": "generated"
+  },
+  {
+    "id": 1295,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "You save ₹5 on Monday and ₹10 on Tuesday. Then spend ₹6. How much remains?",
+    "options": [
+      "₹11",
+      "₹8",
+      "₹9",
+      "₹10"
+    ],
+    "correct_index": 2,
+    "hint": "Add the savings before subtracting the spending.",
+    "source": "generated"
+  },
+  {
+    "id": 1296,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart has 6 votes for mango and 4 for apple. How many votes in all?",
+    "options": [
+      "10",
+      "9",
+      "12",
+      "8"
+    ],
+    "correct_index": 0,
+    "hint": "Add the two categories.",
+    "source": "generated"
+  },
+  {
+    "id": 1297,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart shows cats 7, dogs 9, birds 5. Which has the largest count?",
+    "options": [
+      "birds",
+      "dogs",
+      "cats"
+    ],
+    "correct_index": 1,
+    "hint": "Compare all three values.",
+    "source": "generated"
+  },
+  {
+    "id": 1298,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart shows red 8, blue 3, green 6. Which has the smallest count?",
+    "options": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "correct_index": 0,
+    "hint": "Look for the least value.",
+    "source": "generated"
+  },
+  {
+    "id": 1299,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart shows 12 walkers and 8 bus riders. How many more walkers?",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "correct_index": 2,
+    "hint": "Subtract the smaller count from the larger.",
+    "source": "generated"
+  },
+  {
+    "id": 1300,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "Each star on a chart means 2 books. What do 3 stars mean?",
+    "options": [
+      "8 books",
+      "3 books",
+      "6 books",
+      "5 books"
+    ],
+    "correct_index": 2,
+    "hint": "Use the key for every star.",
+    "source": "generated"
+  }
+]

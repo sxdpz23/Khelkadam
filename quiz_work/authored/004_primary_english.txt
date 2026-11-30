@@ -1,0 +1,101 @@
+6-7 | Language/English
+Alphabetical order | Which word comes first alphabetically: bag, ant, cup? | ant | bag ~ cup | Compare the first letters using alphabet order.
+Alphabetical order | Which list is in alphabet order? | dog, egg, fish | fish, egg, dog ~ egg, dog, fish | Move forward through the alphabet.
+Alphabetical order | Which word would come between hen and jug in an alphabet list? | ink | fan ~ mat | Look for a first letter between H and J.
+Alphabetical order | Which name comes last alphabetically: Asha, Meena, Riya? | Riya | Asha ~ Meena | Compare the first letter of each name.
+Letter forms | Which pair is a correct capital-and-small-letter match? | G and g | G and q ~ G and p | The two letters should have the same name.
+Letter forms | Which word begins with a capital letter? | Pune | pune ~ pUne | Look at the very first letter.
+Vowels | How many vowel letters are in the word animal? | 3 | 2 ~ 4 | Look for a, e, i, o and u.
+Consonants | Which letter in the word ice is a consonant? | c | i ~ e | Two of the letters belong to the vowel group.
+Phonics | Which word has the sh sound at the start? | ship | sip ~ tip | Say the words and listen for two letters making one sound.
+Phonics | Which starts with ch? | chair | share ~ fair | Listen to the first sound of each word.
+Phonics | Which begins with th? | thumb | drum ~ plum | Put your tongue gently near your front teeth as you say the sound.
+Phonics | Which pair begins with the same sound? | wheel and whale | wheel and bell ~ whale and nail | Listen to the start, not the end.
+Phonics | What is the first blend in frog? | fr | gr ~ tr | Say the two starting consonants together.
+Phonics | Which word starts with bl? | blue | glue ~ clue | Listen carefully to the two starting sounds.
+Phonics | Which word ends in ck? | duck | drum ~ dust | Listen for the final sound and check its spelling.
+Phonics | Which word contains the long ee sound? | sheep | shop ~ ship | Stretch the middle sound.
+Phonics | Which word has the same middle sound as rain? | train | tin ~ ten | Say each word aloud and compare the vowel sounds.
+Phonics | Which word has the short a sound heard in apple? | map | mop ~ moon | Listen to the vowel in the middle.
+Phonics | Which word ends with the same sound as bell? | hill | him ~ hit | Compare the last sounds.
+Phonics | Which word has a silent e at the end? | kite | kit ~ kid | The final letter changes the vowel sound but is not spoken separately.
+Syllables | How many spoken parts are in el-e-phant? | 3 | 2 ~ 4 | Clap once for each part separated by a dash.
+Syllables | Which word has two spoken beats? | rabbit | cat ~ butterfly | Clap as you say each whole word.
+Word building | Add s to the start of pin. What word do you make? | spin | pins ~ snip | Keep the letters in pin in their original order.
+Word building | Remove the first letter from stop. Which word remains? | top | hop ~ pot | Read the letters that are left in order.
+Word building | Change the first letter of hen to p. What word do you get? | pen | pet ~ pan | Keep the ending letters unchanged.
+Word building | Which word is made from sun and flower? | sunflower | sunlight ~ flowerpot | Join the two given words.
+Word building | Which two words make toothbrush? | tooth and brush | teeth and wash ~ tooth and paste | Split the long word into its two parts.
+Spelling | Complete the word for a thing that opens a lock: k__y. | e | a ~ o | Say the word and picture its spelling.
+Spelling | Which spelling names a colour? | green | grein ~ grean | Think of the two matching vowels in the middle.
+Spelling | Which word names the place where children learn? | school | scoohl ~ shcool | Check the order of the letters after s.
+Rhyming | Which word does not rhyme with ring? | rain | sing ~ wing | Compare the ending sounds.
+Rhyming | Choose the rhyming pair. | moon and spoon | moon and man ~ spoon and spin | Say both words in each pair aloud.
+Rhyming | Complete the rhyme: A goat wore a __. | coat | cap ~ scarf | Match the sound at the end of goat.
+Rhyming | Which word rhymes with play? | day | pie ~ pea | Listen to the vowel sound at the end.
+Opposites | What is the opposite of early? | late | soon ~ first | Think about arriving after the expected time.
+Opposites | What is the opposite of near? | far | close ~ beside | Think of something a long distance away.
+Opposites | Which word means the opposite of heavy? | light | hard ~ large | Think about how easy an object is to lift.
+Opposites | What is the opposite of smooth? | rough | round ~ bright | Think of a bumpy surface.
+Opposites | Choose the opposite of begin. | finish | start ~ open | Think of reaching the end of a task.
+Opposites | What is the opposite of above? | below | beside ~ inside | Picture one shelf higher than another.
+Similar meanings | Which word means almost the same as glad? | happy | tired ~ angry | Think of a pleased feeling.
+Similar meanings | Which word means very small? | tiny | huge ~ wide | Imagine something smaller than your fingernail.
+Similar meanings | Which word means almost the same as quick? | fast | slow ~ still | Think about moving without taking much time.
+Similar meanings | What does neat mean in “a neat desk”? | tidy | noisy ~ broken | Think of things put in their proper places.
+Naming words | Which word names a thing in “The boy kicks a ball”? | ball | kicks ~ a | Find an object you can touch.
+Naming words | Which word names a person in “The baker kneads dough”? | baker | kneads ~ dough | Find who is doing the action.
+Naming words | Which is a name that needs a capital letter? | Mira | table ~ garden | A person's own name begins with a capital.
+Naming words | Which word names a place to borrow books? | library | bakery ~ garage | Think about shelves of books for readers.
+Action words | Choose the action in “The fish swims fast.” | swims | fish ~ fast | Ask what the fish does.
+Action words | Which word completes “Birds __ nests”? | build | blue ~ round | Choose an action, not a colour or shape.
+Action words | Which action can a gardener do to dry soil? | water it | read it ~ wear it | Think about what plants need.
+Describing words | Which word describes the bag in “a heavy bag”? | heavy | bag ~ a | Find the word telling what the bag is like.
+Describing words | Which word describes how a ripe banana may taste? | sweet | noisy ~ sharp | Choose a word about taste.
+Describing words | Complete: The giraffe has a __ neck. | long | loud ~ sour | Think about its shape and size.
+Describing words | Which word describes a sound? | loud | green ~ smooth | Think of something your ears notice.
+Plural words | What do we call more than one bus? | buses | buss ~ busies | Words ending in s often add es.
+Plural words | What is the plural of box? | boxes | boxs ~ boxies | The ending needs an extra syllable.
+Plural words | One child, two __. | children | childs ~ childes | This word does not simply add s.
+Plural words | One foot, two __. | feet | foots ~ feets | The vowel changes in the plural.
+Plural words | Which word is singular? | leaf | leaves ~ branches | Singular means just one.
+Pronouns | The puppy is asleep. __ is on the mat. | It | We ~ They | Choose a word for one animal here.
+Pronouns | Sam and Ben are brothers. __ play together. | They | He ~ It | The word must refer to both boys.
+Pronouns | I am speaking to you. Which word means the person I am speaking to? | you | he ~ they | Think of how we address someone directly.
+Pronouns | “My name is Asha. __ like drawing.” | I | She ~ They | Asha is talking about herself.
+Articles | Choose a or an: __ apple. | an | a | Listen to the first sound of apple.
+Articles | Choose a or an: __ rabbit. | a | an | Listen to the consonant sound at the start.
+Articles | Choose a or an: __ umbrella. | an | a | Say umbrella and listen to its opening sound.
+Prepositions | The shoes are beneath the bed. Which word means beneath? | under | over ~ beside | Think of the space below the bed.
+Prepositions | The book is __ the table, resting on its top. | on | under ~ behind | It touches the table's upper surface.
+Prepositions | The ball is __ the box; you must open it to take the ball out. | in | above ~ beside | The ball is enclosed by the box.
+Prepositions | A boy stands between two trees. Where is he? | in the space separating them | above both trees ~ inside a tree | Think of one tree on each side.
+Sentence building | Which is a complete sentence? | The dog runs. | The brown dog ~ Under the tree | A complete sentence tells a whole idea.
+Sentence building | Choose the correct order. | We like mangoes. | Mangoes we like the. ~ Like we mangoes. | Start with who, then what they do.
+Sentence building | Which word completes “She __ a red bag”? | has | have ~ having | Choose the form used with she.
+Sentence building | Which word completes “They __ happy”? | are | is ~ am | The sentence talks about more than one person.
+Sentence building | Which word completes “I __ ready”? | am | is ~ are | Choose the form used with I.
+Punctuation | Which sentence begins correctly? | My dog is small. | my dog is small. ~ mY dog is small. | The first letter of a sentence is capitalized.
+Punctuation | Which mark separates items in “pens, books and rulers”? | comma | question mark ~ full stop | Look at the mark after pens.
+Punctuation | Which sentence needs a question mark? | Is your bag blue | My bag is blue ~ The blue bag is here | Find the sentence asking something.
+Punctuation | Which word must always be capitalized when it means yourself? | I | me ~ my | It stands alone as one letter.
+Question words | __ is your name? | What | Where ~ When | Ask for a piece of information, not a place or time.
+Question words | __ do you live? | Where | Who ~ Why | You are asking about a place.
+Question words | __ is knocking at the door? | Who | When ~ How many | Ask about a person.
+Question words | __ apples are in the bowl? | How many | Who ~ Where | You want a number.
+Comprehension | Renu lent her blue pencil to Kabir. Who borrowed it? | Kabir | Renu ~ both lent it | Look for the person who received the pencil.
+Comprehension | The bus arrived after the rain stopped. What happened first? | the rain stopped | the bus arrived | After tells you the order.
+Comprehension | Neel packed a towel and went swimming. Why did he need the towel? | to dry himself | to feed a fish ~ to draw a map | Think about what happens when you leave a pool.
+Comprehension | “Keep off the grass” is written on a sign. Where should you walk? | on the path | on the grass ~ through the flowerbed | The sign asks you to avoid one place.
+Comprehension | Sita put a bookmark on page 12. What will it help her do? | find her place again | change the story ~ erase the words | A bookmark stays where you stopped reading.
+Comprehension | The shop is closed on Sunday. Can Rohan shop there that day? | no | yes | Use the information about the shop's opening days.
+Comprehension | A pot fell, but it did not break. What happened to the pot? | it stayed in one piece | it broke into pieces ~ it disappeared | Pay attention to the word not.
+Comprehension | “Please return the book tomorrow.” When should it be returned? | the next day | last week ~ yesterday | Think of the day after today.
+Comprehension | Tara forgot her lunch. Her friend shared some food. What did the friend do? | helped Tara | hid the lunch ~ left Tara hungry | Think about the effect of sharing.
+Comprehension | The kite was stuck in a tall tree. Why did Ravi call an adult? | he needed safe help reaching it | he wanted to hide it ~ the kite was on the floor | Notice how high the kite was.
+Functional language | You did not hear the teacher clearly. What can you say? | Please say that again. | I heard every word. ~ Never speak again. | Ask politely for the words to be repeated.
+Functional language | Which words politely ask to enter a room? | May I come in? | Move out now! ~ I will break the door. | Choose a request rather than a command.
+Functional language | A friend wins a race. What can you say? | Well done! | Stop trying! ~ Go away! | Choose words that celebrate effort and success.
+Functional language | Which message invites a friend? | Please come to my party. | The party is over. ~ I lost my cap. | An invitation asks someone to join an event.
+Functional language | What does “Take turns” ask you to do? | let each person have a go | keep every turn ~ leave at once | Everyone should get a chance.
+Story sequence | A story says “First we packed, then we travelled.” What happened second? | we travelled | we packed | The word then introduces the next event.

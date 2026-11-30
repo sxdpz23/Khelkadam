@@ -1,0 +1,635 @@
+[
+  {
+    "id": 142,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "A box has 8 red crayons and 7 blue crayons. How many crayons are in the box?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "correct_index": 1,
+    "hint": "Count on 7 from 8.",
+    "source": "generated"
+  },
+  {
+    "id": 143,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "There were 18 biscuits. Six were eaten. How many are left?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correct_index": 1,
+    "hint": "Count back 6 from 18.",
+    "source": "generated"
+  },
+  {
+    "id": 144,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number has 5 tens and no ones?",
+    "options": [
+      "5",
+      "50",
+      "15",
+      "55"
+    ],
+    "correct_index": 1,
+    "hint": "Put zero in the ones place.",
+    "source": "generated"
+  },
+  {
+    "id": 145,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Ordering",
+    "question": "Which is the smallest number: 34, 43 or 30?",
+    "options": [
+      "34",
+      "43",
+      "30"
+    ],
+    "correct_index": 2,
+    "hint": "Compare the tens first, then the ones.",
+    "source": "generated"
+  },
+  {
+    "id": 146,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Counting",
+    "question": "What is 10 more than 26?",
+    "options": [
+      "16",
+      "27",
+      "36",
+      "46"
+    ],
+    "correct_index": 2,
+    "hint": "Add one more ten.",
+    "source": "generated"
+  },
+  {
+    "id": 147,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which is usually heavier?",
+    "options": [
+      "a watermelon",
+      "a feather"
+    ],
+    "correct_index": 0,
+    "hint": "Think about which is harder to lift.",
+    "source": "generated"
+  },
+  {
+    "id": 148,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What comes after evening?",
+    "options": [
+      "night",
+      "morning",
+      "noon",
+      "afternoon"
+    ],
+    "correct_index": 0,
+    "hint": "Think about when people usually go to bed.",
+    "source": "generated"
+  },
+  {
+    "id": 149,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Money",
+    "question": "How much are two ₹5 coins worth together?",
+    "options": [
+      "₹2",
+      "₹5",
+      "₹10",
+      "₹15"
+    ],
+    "correct_index": 2,
+    "hint": "Add the two coin values.",
+    "source": "generated"
+  },
+  {
+    "id": 150,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Shapes",
+    "question": "Which object is shaped most like a sphere?",
+    "options": [
+      "ball",
+      "book",
+      "door",
+      "sheet of paper"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a solid object that rolls in many directions.",
+    "source": "generated"
+  },
+  {
+    "id": 151,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "There are 3 plates with 2 laddus on each plate. How many laddus are there?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "9"
+    ],
+    "correct_index": 1,
+    "hint": "Count two for each plate.",
+    "source": "generated"
+  },
+  {
+    "id": 152,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Spelling",
+    "question": "Which spelling names a small animal that says woof?",
+    "options": [
+      "dog",
+      "dgo",
+      "god",
+      "ogd"
+    ],
+    "correct_index": 0,
+    "hint": "The word starts with d and ends with g.",
+    "source": "generated"
+  },
+  {
+    "id": 153,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Word meaning",
+    "question": "Which word means the opposite of noisy?",
+    "options": [
+      "quiet",
+      "loud",
+      "bright",
+      "fast"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a library where people speak softly.",
+    "source": "generated"
+  },
+  {
+    "id": 154,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Which word rhymes with cake?",
+    "options": [
+      "lake",
+      "cook",
+      "look",
+      "lick"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the ending sound.",
+    "source": "generated"
+  },
+  {
+    "id": 155,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Alphabet",
+    "question": "Which letter comes before P?",
+    "options": [
+      "N",
+      "O",
+      "Q",
+      "R"
+    ],
+    "correct_index": 1,
+    "hint": "Say the alphabet ending at P.",
+    "source": "generated"
+  },
+  {
+    "id": 156,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentences",
+    "question": "Choose the word that completes the sentence: The baby is __.",
+    "options": [
+      "sleeping",
+      "sleep",
+      "sleeps",
+      "slept"
+    ],
+    "correct_index": 0,
+    "hint": "The word follows “is”.",
+    "source": "generated"
+  },
+  {
+    "id": 157,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names an animal?",
+    "options": [
+      "rabbit",
+      "run",
+      "round",
+      "read"
+    ],
+    "correct_index": 0,
+    "hint": "It has long ears and can hop.",
+    "source": "generated"
+  },
+  {
+    "id": 158,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word tells an action?",
+    "options": [
+      "dance",
+      "yellow",
+      "chair",
+      "soft"
+    ],
+    "correct_index": 0,
+    "hint": "You can do this action to music.",
+    "source": "generated"
+  },
+  {
+    "id": 159,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Amit put on boots because it was raining. Why did he wear them?",
+    "options": [
+      "to keep his feet dry",
+      "to help him fly",
+      "to sleep",
+      "to eat lunch"
+    ],
+    "correct_index": 0,
+    "hint": "Think about what rain makes wet.",
+    "source": "generated"
+  },
+  {
+    "id": 160,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Polite words",
+    "question": "You accidentally bump into a friend. What can you say?",
+    "options": [
+      "Sorry",
+      "Good night",
+      "Welcome home",
+      "Happy birthday"
+    ],
+    "correct_index": 0,
+    "hint": "Choose words that acknowledge the accident.",
+    "source": "generated"
+  },
+  {
+    "id": 161,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "Which word means more than one tree?",
+    "options": [
+      "trees",
+      "tree",
+      "treeing",
+      "treed"
+    ],
+    "correct_index": 0,
+    "hint": "Many naming words add s.",
+    "source": "generated"
+  },
+  {
+    "id": 162,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which part of a plant can grow into a new plant?",
+    "options": [
+      "seed",
+      "stone",
+      "plastic cap",
+      "paper clip"
+    ],
+    "correct_index": 0,
+    "hint": "It is often found inside a fruit.",
+    "source": "generated"
+  },
+  {
+    "id": 163,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal lives in water?",
+    "options": [
+      "fish",
+      "camel",
+      "monkey",
+      "goat"
+    ],
+    "correct_index": 0,
+    "hint": "It swims using fins.",
+    "source": "generated"
+  },
+  {
+    "id": 164,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Senses",
+    "question": "Which sense helps you notice that a lemon tastes sour?",
+    "options": [
+      "taste",
+      "hearing",
+      "sight",
+      "touch"
+    ],
+    "correct_index": 0,
+    "hint": "Your tongue helps with this sense.",
+    "source": "generated"
+  },
+  {
+    "id": 165,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "What should you do if you are lost in a crowded place?",
+    "options": [
+      "ask a trusted adult or uniformed helper for help",
+      "go away with a stranger",
+      "hide in traffic",
+      "run across the road"
+    ],
+    "correct_index": 0,
+    "hint": "Look for someone who can help you contact your family.",
+    "source": "generated"
+  },
+  {
+    "id": 166,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Who is your mother’s mother?",
+    "options": [
+      "grandmother",
+      "sister",
+      "daughter",
+      "aunt"
+    ],
+    "correct_index": 0,
+    "hint": "She is one of your grandparents.",
+    "source": "generated"
+  },
+  {
+    "id": 167,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Where should a banana peel go?",
+    "options": [
+      "a suitable food-waste bin",
+      "the middle of the road",
+      "a river",
+      "a classroom desk"
+    ],
+    "correct_index": 0,
+    "hint": "Put waste in an appropriate bin.",
+    "source": "generated"
+  },
+  {
+    "id": 168,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Clothing",
+    "question": "What can protect your head from the Sun?",
+    "options": [
+      "a hat",
+      "a sock",
+      "a shoe",
+      "a mitten"
+    ],
+    "correct_index": 0,
+    "hint": "You wear it on your head.",
+    "source": "generated"
+  },
+  {
+    "id": 169,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Where does a train usually travel?",
+    "options": [
+      "on tracks",
+      "on water",
+      "in the sky",
+      "under a desk"
+    ],
+    "correct_index": 0,
+    "hint": "Look for the pair of rails.",
+    "source": "generated"
+  },
+  {
+    "id": 170,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which drink is best for quenching thirst during the day?",
+    "options": [
+      "clean water",
+      "paint",
+      "soapy water",
+      "ink"
+    ],
+    "correct_index": 0,
+    "hint": "Choose something safe to drink.",
+    "source": "generated"
+  },
+  {
+    "id": 171,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Day and night",
+    "question": "What do we usually see in a clear daytime sky?",
+    "options": [
+      "the Sun",
+      "a streetlamp",
+      "a bedroom ceiling",
+      "a torch"
+    ],
+    "correct_index": 0,
+    "hint": "It gives us daylight.",
+    "source": "generated"
+  },
+  {
+    "id": 172,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What comes next: red, blue, red, blue, __?",
+    "options": [
+      "red",
+      "green",
+      "yellow",
+      "black"
+    ],
+    "correct_index": 0,
+    "hint": "The two colours take turns.",
+    "source": "generated"
+  },
+  {
+    "id": 173,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Odd one out",
+    "question": "Which does not belong with the others?",
+    "options": [
+      "pencil",
+      "eraser",
+      "ruler",
+      "banana"
+    ],
+    "correct_index": 3,
+    "hint": "Three are used for schoolwork.",
+    "source": "generated"
+  },
+  {
+    "id": 174,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sequences",
+    "question": "What usually happens just before you eat an orange?",
+    "options": [
+      "peel it",
+      "plant its seed",
+      "watch it grow",
+      "pick a flower"
+    ],
+    "correct_index": 0,
+    "hint": "Remove the outside covering.",
+    "source": "generated"
+  },
+  {
+    "id": 175,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which object goes with writing on a blackboard?",
+    "options": [
+      "chalk",
+      "pillow",
+      "fork",
+      "soap"
+    ],
+    "correct_index": 0,
+    "hint": "Teachers can make marks with it.",
+    "source": "generated"
+  },
+  {
+    "id": 176,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What is missing: 11, 13, 15, __, 19?",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "20"
+    ],
+    "correct_index": 1,
+    "hint": "Count forward by twos.",
+    "source": "generated"
+  },
+  {
+    "id": 177,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Classification",
+    "question": "Which group contains only fruits?",
+    "options": [
+      "apple, mango, banana",
+      "apple, chair, mango",
+      "spoon, mango, cup",
+      "banana, shoe, apple"
+    ],
+    "correct_index": 0,
+    "hint": "All the items should be foods that grow on plants.",
+    "source": "generated"
+  },
+  {
+    "id": 178,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Direction",
+    "question": "A ball rolls into a box. Where is it now?",
+    "options": [
+      "inside the box",
+      "above the box",
+      "behind the Sun",
+      "under the floor"
+    ],
+    "correct_index": 0,
+    "hint": "Think about the word “into”.",
+    "source": "generated"
+  },
+  {
+    "id": 179,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Reasoning",
+    "question": "All three cups are empty. Is there water in any of the cups?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 1,
+    "hint": "What does empty mean?",
+    "source": "generated"
+  },
+  {
+    "id": 180,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Comparisons",
+    "question": "A ribbon is longer than a string. Which is shorter?",
+    "options": [
+      "ribbon",
+      "string"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the two lengths.",
+    "source": "generated"
+  },
+  {
+    "id": 181,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Sequences",
+    "question": "To write your name on a blank card, what must you do first?",
+    "options": [
+      "pick up a pencil",
+      "put the finished card away",
+      "read the name you wrote",
+      "erase the name you wrote"
+    ],
+    "correct_index": 0,
+    "hint": "You need something to write with.",
+    "source": "generated"
+  }
+]

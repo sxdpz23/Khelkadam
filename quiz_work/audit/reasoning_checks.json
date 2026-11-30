@@ -1,0 +1,730 @@
+[
+  {
+    "draft_id": 1,
+    "answer": "3",
+    "independent_result": 3,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 2,
+    "answer": "4 bananas",
+    "independent_result": 4,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 5,
+    "answer": "12",
+    "independent_result": 12,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 6,
+    "answer": "7",
+    "independent_result": 7,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 7,
+    "answer": "12",
+    "independent_result": 12,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 8,
+    "answer": "14",
+    "independent_result": 14,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 9,
+    "answer": "17",
+    "independent_result": 17,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 10,
+    "answer": "64",
+    "independent_result": 64,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 11,
+    "answer": "47",
+    "independent_result": 47,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 12,
+    "answer": "24",
+    "independent_result": 24,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 13,
+    "answer": "7",
+    "independent_result": 7,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 14,
+    "answer": "24",
+    "independent_result": 24,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 15,
+    "answer": "15",
+    "independent_result": 15,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 16,
+    "answer": "15",
+    "independent_result": 15,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 17,
+    "answer": "2",
+    "independent_result": 2,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 18,
+    "answer": "3",
+    "independent_result": 3,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 21,
+    "answer": "5",
+    "independent_result": 5,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 22,
+    "answer": "6",
+    "independent_result": 6,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 23,
+    "answer": "1 cup",
+    "independent_result": 1,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 26,
+    "answer": "5",
+    "independent_result": 5,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 55,
+    "answer": "4",
+    "independent_result": 4,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 56,
+    "answer": "36",
+    "independent_result": 36,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 57,
+    "answer": "30",
+    "independent_result": 30,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 59,
+    "answer": "13",
+    "independent_result": 13,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 60,
+    "answer": "13",
+    "independent_result": 13,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 62,
+    "answer": "4",
+    "independent_result": 4,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 65,
+    "answer": "₹7",
+    "independent_result": 7,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 67,
+    "answer": "20",
+    "independent_result": 20,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 68,
+    "answer": "8",
+    "independent_result": 8,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 69,
+    "answer": "3",
+    "independent_result": 3,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 97,
+    "answer": "2",
+    "independent_result": 2,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 100,
+    "answer": "60",
+    "independent_result": 60,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 101,
+    "answer": "429",
+    "independent_result": 429,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 102,
+    "answer": "40",
+    "independent_result": 40,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 103,
+    "answer": "4",
+    "independent_result": 4,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 108,
+    "answer": "₹2",
+    "independent_result": 2,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 109,
+    "answer": "12 cm",
+    "independent_result": 12,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 110,
+    "answer": "4",
+    "independent_result": 4,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 111,
+    "answer": "11",
+    "independent_result": 11,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 132,
+    "answer": "32",
+    "independent_result": 32,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 135,
+    "answer": "2",
+    "independent_result": 2,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 140,
+    "answer": "20",
+    "independent_result": 20,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 141,
+    "answer": "12",
+    "independent_result": 12,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 142,
+    "answer": "15",
+    "independent_result": 15,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 143,
+    "answer": "12",
+    "independent_result": 12,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 144,
+    "answer": "50",
+    "independent_result": 50,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 145,
+    "answer": "30",
+    "independent_result": 30,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 146,
+    "answer": "36",
+    "independent_result": 36,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 149,
+    "answer": "₹10",
+    "independent_result": 10,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 151,
+    "answer": "6",
+    "independent_result": 6,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 176,
+    "answer": "17",
+    "independent_result": 17,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 756,
+    "answer": "7",
+    "independent_result": 7,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 757,
+    "answer": "3",
+    "independent_result": 3,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 758,
+    "answer": "9",
+    "independent_result": 9,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 759,
+    "answer": "8",
+    "independent_result": 8,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 801,
+    "answer": "34",
+    "independent_result": 34,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 802,
+    "answer": "12",
+    "independent_result": 12,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 803,
+    "answer": "6",
+    "independent_result": 6,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 804,
+    "answer": "16",
+    "independent_result": 16,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 805,
+    "answer": "14",
+    "independent_result": 14,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 806,
+    "answer": "9",
+    "independent_result": 9,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 807,
+    "answer": "9",
+    "independent_result": 9,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 816,
+    "answer": "6",
+    "independent_result": 6,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 822,
+    "answer": "third",
+    "independent_result": 3,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 823,
+    "answer": "fifth",
+    "independent_result": 5,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 826,
+    "answer": "seat 3",
+    "independent_result": 3,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 842,
+    "answer": "8",
+    "independent_result": 8,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 855,
+    "answer": "4",
+    "independent_result": 4,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 856,
+    "answer": "6",
+    "independent_result": 6,
+    "method": "number",
+    "status": "pass"
+  },
+  {
+    "draft_id": 104,
+    "answer": "1/4",
+    "independent_result": "1/4",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 105,
+    "answer": "half",
+    "independent_result": "half",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 107,
+    "answer": "10:00",
+    "independent_result": "10:00",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 138,
+    "answer": "Sunday",
+    "independent_result": "Sunday",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 753,
+    "answer": "small",
+    "independent_result": "small",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 808,
+    "answer": "circle",
+    "independent_result": "circle",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 809,
+    "answer": "blue",
+    "independent_result": "blue",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 810,
+    "answer": "K",
+    "independent_result": "K",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 811,
+    "answer": "T",
+    "independent_result": "T",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 812,
+    "answer": "GH",
+    "independent_result": "GH",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 813,
+    "answer": "3-1-2",
+    "independent_result": "3-1-2",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 814,
+    "answer": "BED",
+    "independent_result": "BED",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 815,
+    "answer": "EPH",
+    "independent_result": "EPH",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 817,
+    "answer": "□ △ □",
+    "independent_result": "□ △ □",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 818,
+    "answer": "Vina",
+    "independent_result": "Vina",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 819,
+    "answer": "green book",
+    "independent_result": "green book",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 820,
+    "answer": "Arun",
+    "independent_result": "Arun",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 821,
+    "answer": "P",
+    "independent_result": "P",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 824,
+    "answer": "B",
+    "independent_result": "B",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 825,
+    "answer": "Chet",
+    "independent_result": "Chet",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 827,
+    "answer": "east",
+    "independent_result": "east",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 828,
+    "answer": "west",
+    "independent_result": "west",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 829,
+    "answer": "at the starting point",
+    "independent_result": "at the starting point",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 830,
+    "answer": "west",
+    "independent_result": "west",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 831,
+    "answer": "bridge",
+    "independent_result": "bridge",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 832,
+    "answer": "route B",
+    "independent_result": "route B",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 840,
+    "answer": "kite",
+    "independent_result": "kite",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 841,
+    "answer": "Jai",
+    "independent_result": "Jai",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 859,
+    "answer": "Friday",
+    "independent_result": "Friday",
+    "method": "exact",
+    "status": "pass"
+  },
+  {
+    "draft_id": 1455,
+    "answer": "10:45 a.m.",
+    "independent_result": "10:45 a.m.",
+    "method": "minute arithmetic",
+    "status": "pass"
+  },
+  {
+    "draft_id": 1457,
+    "answer": "5:15 p.m.",
+    "independent_result": "5:15 p.m.",
+    "method": "minute arithmetic",
+    "status": "pass"
+  },
+  {
+    "draft_id": 1458,
+    "answer": "7:45 a.m.",
+    "independent_result": "7:45 a.m.",
+    "method": "minute arithmetic",
+    "status": "pass"
+  },
+  {
+    "draft_id": 1428,
+    "answer": "3/5",
+    "independent_result": "3/5",
+    "method": "rational arithmetic",
+    "status": "pass"
+  },
+  {
+    "draft_id": 1429,
+    "answer": "3/6",
+    "independent_result": "1/2",
+    "method": "rational arithmetic",
+    "status": "pass"
+  },
+  {
+    "draft_id": 1430,
+    "answer": "3/8",
+    "independent_result": "3/8",
+    "method": "rational arithmetic",
+    "status": "pass"
+  }
+]

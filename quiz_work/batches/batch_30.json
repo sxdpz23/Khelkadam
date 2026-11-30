@@ -1,0 +1,793 @@
+[
+  {
+    "id": 1451,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which unit suits the distance between two cities?",
+    "options": [
+      "seconds",
+      "kilometres",
+      "grams",
+      "millilitres"
+    ],
+    "correct_index": 1,
+    "hint": "Choose a unit for a long distance.",
+    "source": "generated"
+  },
+  {
+    "id": 1452,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A rope is 90 cm. Another is 1 m. Which is longer?",
+    "options": [
+      "the 90 cm rope",
+      "the 1 m rope"
+    ],
+    "correct_index": 1,
+    "hint": "Compare both in centimetres.",
+    "source": "generated"
+  },
+  {
+    "id": 1453,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A bucket contains 5 litres. You use 2 litres 500 ml. How much remains?",
+    "options": [
+      "1 litre 500 ml",
+      "3 litres 500 ml",
+      "2 litres",
+      "2 litres 500 ml"
+    ],
+    "correct_index": 3,
+    "hint": "Write both amounts in millilitres first.",
+    "source": "generated"
+  },
+  {
+    "id": 1454,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "How many minutes are in 2 hours?",
+    "options": [
+      "120",
+      "100",
+      "200",
+      "60"
+    ],
+    "correct_index": 0,
+    "hint": "Each hour has sixty minutes.",
+    "source": "generated"
+  },
+  {
+    "id": 1455,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What time is 30 minutes after 10:15 a.m.?",
+    "options": [
+      "10:45 a.m.",
+      "10:30 a.m.",
+      "11:15 a.m.",
+      "9:45 a.m."
+    ],
+    "correct_index": 0,
+    "hint": "Add the minutes while keeping track of the hour.",
+    "source": "generated"
+  },
+  {
+    "id": 1456,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "A class runs from 9:20 a.m. to 10:00 a.m. How long is it?",
+    "options": [
+      "40 minutes",
+      "30 minutes",
+      "20 minutes",
+      "60 minutes"
+    ],
+    "correct_index": 0,
+    "hint": "Count the minutes remaining until ten.",
+    "source": "generated"
+  },
+  {
+    "id": 1457,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "A game starts at 4:45 p.m. and lasts 30 minutes. When does it end?",
+    "options": [
+      "5:15 p.m.",
+      "4:15 p.m.",
+      "5:45 p.m.",
+      "4:75 p.m."
+    ],
+    "correct_index": 0,
+    "hint": "Use fifteen minutes to reach five, then add the rest.",
+    "source": "generated"
+  },
+  {
+    "id": 1458,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "What is 15 minutes before 8:00 a.m.?",
+    "options": [
+      "7:45 a.m.",
+      "8:15 a.m.",
+      "7:30 a.m.",
+      "7:15 a.m."
+    ],
+    "correct_index": 0,
+    "hint": "Move back into the previous hour.",
+    "source": "generated"
+  },
+  {
+    "id": 1459,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "How many days are in 3 weeks?",
+    "options": [
+      "20",
+      "24",
+      "21",
+      "18"
+    ],
+    "correct_index": 2,
+    "hint": "Each week contributes seven days.",
+    "source": "generated"
+  },
+  {
+    "id": 1460,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Which month always has 30 days?",
+    "options": [
+      "January",
+      "March",
+      "May",
+      "April"
+    ],
+    "correct_index": 3,
+    "hint": "Check the usual month lengths.",
+    "source": "generated"
+  },
+  {
+    "id": 1461,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "How many days does February have in a leap year?",
+    "options": [
+      "30",
+      "28",
+      "31",
+      "29"
+    ],
+    "correct_index": 3,
+    "hint": "Leap years add one extra day to February.",
+    "source": "generated"
+  },
+  {
+    "id": 1462,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "Which is longer: 90 minutes or 1 hour?",
+    "options": [
+      "90 minutes",
+      "1 hour"
+    ],
+    "correct_index": 0,
+    "hint": "Convert the hour to minutes.",
+    "source": "generated"
+  },
+  {
+    "id": 1463,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Time",
+    "question": "A reading task takes 25 minutes and writing takes 20 minutes. What is their combined time?",
+    "options": [
+      "40 minutes",
+      "50 minutes",
+      "35 minutes",
+      "45 minutes"
+    ],
+    "correct_index": 3,
+    "hint": "Add the two durations.",
+    "source": "generated"
+  },
+  {
+    "id": 1464,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "What is the perimeter of a rectangle 6 cm long and 4 cm wide?",
+    "options": [
+      "24 cm",
+      "16 cm",
+      "10 cm",
+      "20 cm"
+    ],
+    "correct_index": 3,
+    "hint": "Add two lengths and two widths.",
+    "source": "generated"
+  },
+  {
+    "id": 1465,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "A square has a perimeter of 28 cm. How long is each side?",
+    "options": [
+      "14 cm",
+      "6 cm",
+      "8 cm",
+      "7 cm"
+    ],
+    "correct_index": 3,
+    "hint": "Its four sides have equal length.",
+    "source": "generated"
+  },
+  {
+    "id": 1466,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "A triangle has sides 4 cm, 5 cm and 6 cm. What is its perimeter?",
+    "options": [
+      "20 cm",
+      "9 cm",
+      "15 cm",
+      "11 cm"
+    ],
+    "correct_index": 2,
+    "hint": "Add all its side lengths.",
+    "source": "generated"
+  },
+  {
+    "id": 1467,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many sides does an octagon have?",
+    "options": [
+      "7",
+      "6",
+      "9",
+      "8"
+    ],
+    "correct_index": 3,
+    "hint": "Think of the prefix oct-, as in eight.",
+    "source": "generated"
+  },
+  {
+    "id": 1468,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "What is the name of a corner where two sides meet?",
+    "options": [
+      "vertex",
+      "face",
+      "centre",
+      "curve"
+    ],
+    "correct_index": 0,
+    "hint": "It is the point at the meeting of edges.",
+    "source": "generated"
+  },
+  {
+    "id": 1469,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many edges does a cube have?",
+    "options": [
+      "10",
+      "12",
+      "8",
+      "6"
+    ],
+    "correct_index": 1,
+    "hint": "Count four on top, four below and four joining them.",
+    "source": "generated"
+  },
+  {
+    "id": 1470,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many vertices does a cube have?",
+    "options": [
+      "12",
+      "10",
+      "6",
+      "8"
+    ],
+    "correct_index": 3,
+    "hint": "Count the corners on top and underneath.",
+    "source": "generated"
+  },
+  {
+    "id": 1471,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many flat circular faces does a cylinder have?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "correct_index": 2,
+    "hint": "Look at the two ends, not the curved side.",
+    "source": "generated"
+  },
+  {
+    "id": 1472,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which shape has exactly one flat circular face and one pointed vertex?",
+    "options": [
+      "cube",
+      "cone",
+      "cylinder",
+      "sphere"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a solid party-hat shape.",
+    "source": "generated"
+  },
+  {
+    "id": 1473,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "A right angle matches which part of a square?",
+    "options": [
+      "its centre point",
+      "the middle of a side",
+      "a corner"
+    ],
+    "correct_index": 2,
+    "hint": "Its sides turn through a quarter-turn.",
+    "source": "generated"
+  },
+  {
+    "id": 1474,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which lines stay the same distance apart and never meet on a flat page?",
+    "options": [
+      "curved circles",
+      "parallel lines",
+      "crossing lines"
+    ],
+    "correct_index": 1,
+    "hint": "Think of straight railway-track lines in a drawing.",
+    "source": "generated"
+  },
+  {
+    "id": 1475,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many lines of symmetry does a non-square rectangle have?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correct_index": 0,
+    "hint": "Fold through the centre in two directions; diagonals do not match.",
+    "source": "generated"
+  },
+  {
+    "id": 1476,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many lines of symmetry does a square have?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correct_index": 1,
+    "hint": "Try both middle folds and both diagonal folds.",
+    "source": "generated"
+  },
+  {
+    "id": 1477,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "A floor design has 3 rows of 4 equal square tiles. How many tiles cover it?",
+    "options": [
+      "7",
+      "14",
+      "12",
+      "10"
+    ],
+    "correct_index": 2,
+    "hint": "Count equal rows of squares.",
+    "source": "generated"
+  },
+  {
+    "id": 1478,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "A rectangle is 5 squares long and 2 squares wide on a grid. What is its area?",
+    "options": [
+      "7 square units",
+      "10 square units",
+      "14 square units",
+      "12 square units"
+    ],
+    "correct_index": 1,
+    "hint": "Count the unit squares inside, not the boundary.",
+    "source": "generated"
+  },
+  {
+    "id": 1479,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A pictograph uses one star for 5 books. What do 4 stars represent?",
+    "options": [
+      "4 books",
+      "20 books",
+      "9 books",
+      "25 books"
+    ],
+    "correct_index": 1,
+    "hint": "Multiply the key by the number of symbols.",
+    "source": "generated"
+  },
+  {
+    "id": 1480,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart shows 18 votes for cricket and 12 for football. How many more votes for cricket?",
+    "options": [
+      "6",
+      "8",
+      "5",
+      "30"
+    ],
+    "correct_index": 0,
+    "hint": "Find the difference, not the total.",
+    "source": "generated"
+  },
+  {
+    "id": 1481,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A table lists 14 red, 9 blue and 7 green balls. How many balls altogether?",
+    "options": [
+      "30",
+      "29",
+      "23",
+      "31"
+    ],
+    "correct_index": 0,
+    "hint": "Add all three categories once.",
+    "source": "generated"
+  },
+  {
+    "id": 1482,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A graph shows buses 8, cars 15 and cycles 12. Which category is second largest?",
+    "options": [
+      "cars",
+      "buses",
+      "cycles"
+    ],
+    "correct_index": 2,
+    "hint": "Order the three counts from largest to smallest.",
+    "source": "generated"
+  },
+  {
+    "id": 1483,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A tally shows three complete groups of five and four extra marks. What is the count?",
+    "options": [
+      "20",
+      "15",
+      "19",
+      "17"
+    ],
+    "correct_index": 2,
+    "hint": "Combine the full groups and the remaining marks.",
+    "source": "generated"
+  },
+  {
+    "id": 1484,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A chart key says one picture means 2 children. How many pictures represent 14 children?",
+    "options": [
+      "12",
+      "7",
+      "6",
+      "8"
+    ],
+    "correct_index": 1,
+    "hint": "Divide the total by the value of one picture.",
+    "source": "generated"
+  },
+  {
+    "id": 1485,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "Rainfall was 10 mm Monday, 15 mm Tuesday and 5 mm Wednesday. Which day had least?",
+    "options": [
+      "Tuesday",
+      "Monday",
+      "Wednesday"
+    ],
+    "correct_index": 2,
+    "hint": "Compare the recorded amounts.",
+    "source": "generated"
+  },
+  {
+    "id": 1486,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A class has 40 children. Twenty-five walk to school; all others ride a bus. How many ride the bus?",
+    "options": [
+      "10",
+      "15",
+      "25",
+      "20"
+    ],
+    "correct_index": 1,
+    "hint": "Remove the walkers from the class total.",
+    "source": "generated"
+  },
+  {
+    "id": 1487,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "Four children read 3, 5, 2 and 6 books. How many did they read in all?",
+    "options": [
+      "18",
+      "15",
+      "16",
+      "14"
+    ],
+    "correct_index": 2,
+    "hint": "Add the four recorded counts.",
+    "source": "generated"
+  },
+  {
+    "id": 1488,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Data",
+    "question": "A shop sells 24 loaves on Monday and 31 Tuesday. How many more on Tuesday?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "5"
+    ],
+    "correct_index": 0,
+    "hint": "Compare Tuesday with Monday by subtraction.",
+    "source": "generated"
+  },
+  {
+    "id": 1489,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "A class has 4 boxes of 12 crayons. Eight crayons break. How many unbroken crayons remain?",
+    "options": [
+      "36",
+      "44",
+      "40",
+      "48"
+    ],
+    "correct_index": 2,
+    "hint": "Find the total in the boxes, then remove the broken ones.",
+    "source": "generated"
+  },
+  {
+    "id": 1490,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "You buy 3 books at ₹20 each and pay ₹100. What change should you get?",
+    "options": [
+      "₹40",
+      "₹60",
+      "₹20",
+      "₹30"
+    ],
+    "correct_index": 0,
+    "hint": "Calculate the cost of all books before subtracting it.",
+    "source": "generated"
+  },
+  {
+    "id": 1491,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "There are 18 red and 12 blue beads. They are shared equally among 5 children. How many beads each?",
+    "options": [
+      "7",
+      "5",
+      "8",
+      "6"
+    ],
+    "correct_index": 3,
+    "hint": "Combine the beads before making equal shares.",
+    "source": "generated"
+  },
+  {
+    "id": 1492,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "A bus starts with 32 passengers. Nine leave and 14 board. How many now?",
+    "options": [
+      "35",
+      "39",
+      "36",
+      "37"
+    ],
+    "correct_index": 3,
+    "hint": "Subtract those leaving, then add those boarding.",
+    "source": "generated"
+  },
+  {
+    "id": 1493,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "A 100 cm ribbon is folded into two equal halves. One half is cut into five equal pieces. How long is each small piece?",
+    "options": [
+      "10 cm",
+      "20 cm",
+      "5 cm",
+      "25 cm"
+    ],
+    "correct_index": 0,
+    "hint": "Halve the whole length, then share that half into five parts.",
+    "source": "generated"
+  },
+  {
+    "id": 1494,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "A farmer packs 45 eggs in trays of 6. How many full trays and leftover eggs?",
+    "options": [
+      "7 trays and 3 eggs",
+      "8 trays and 3 eggs",
+      "6 trays and 9 eggs"
+    ],
+    "correct_index": 0,
+    "hint": "Make the greatest possible number of complete trays.",
+    "source": "generated"
+  },
+  {
+    "id": 1495,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "A child reads 8 pages each day for 5 days, then 6 more pages. How many pages altogether?",
+    "options": [
+      "40",
+      "44",
+      "46",
+      "48"
+    ],
+    "correct_index": 2,
+    "hint": "Multiply the daily reading, then add the extra pages.",
+    "source": "generated"
+  },
+  {
+    "id": 1496,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "Half of 24 mangoes are sold. The remaining mangoes are shared equally between 3 baskets. How many per basket?",
+    "options": [
+      "3",
+      "6",
+      "8",
+      "4"
+    ],
+    "correct_index": 3,
+    "hint": "Find what remains after selling half, then divide.",
+    "source": "generated"
+  },
+  {
+    "id": 1497,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "Three teams have 7 players each. Four extra players join the whole group. How many players now?",
+    "options": [
+      "21",
+      "25",
+      "28",
+      "24"
+    ],
+    "correct_index": 1,
+    "hint": "Count the teams before adding the extras.",
+    "source": "generated"
+  },
+  {
+    "id": 1498,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "A shop had 80 bottles, sold 35, then received 20 more. How many bottles are there now?",
+    "options": [
+      "65",
+      "55",
+      "75",
+      "60"
+    ],
+    "correct_index": 0,
+    "hint": "Follow the stock changes in order.",
+    "source": "generated"
+  },
+  {
+    "id": 1499,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "A square garden has side 5 m. A 2 m section of its boundary is a gate. How much fencing is needed for the rest?",
+    "options": [
+      "20 m",
+      "15 m",
+      "22 m",
+      "18 m"
+    ],
+    "correct_index": 3,
+    "hint": "Find the full perimeter and remove the gate's width.",
+    "source": "generated"
+  },
+  {
+    "id": 1500,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Two-step problems",
+    "question": "A child has ₹90, spends one third of it, then receives ₹15. How much money remains?",
+    "options": [
+      "₹65",
+      "₹60",
+      "₹75",
+      "₹85"
+    ],
+    "correct_index": 2,
+    "hint": "Find one third, subtract it, then add the gift.",
+    "source": "generated"
+  }
+]

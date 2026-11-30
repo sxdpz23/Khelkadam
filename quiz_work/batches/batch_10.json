@@ -1,0 +1,752 @@
+[
+  {
+    "id": 451,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Part and whole",
+    "question": "A handle and bristles belong to which item?",
+    "options": [
+      "ball",
+      "pillow",
+      "brush"
+    ],
+    "correct_index": 2,
+    "hint": "Think of something used for brushing.",
+    "source": "generated"
+  },
+  {
+    "id": 452,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Alphabetical order",
+    "question": "Which word comes first alphabetically: bag, ant, cup?",
+    "options": [
+      "ant",
+      "bag",
+      "cup"
+    ],
+    "correct_index": 0,
+    "hint": "Compare the first letters using alphabet order.",
+    "source": "generated"
+  },
+  {
+    "id": 453,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Alphabetical order",
+    "question": "Which list is in alphabet order?",
+    "options": [
+      "dog, egg, fish",
+      "fish, egg, dog",
+      "egg, dog, fish"
+    ],
+    "correct_index": 0,
+    "hint": "Move forward through the alphabet.",
+    "source": "generated"
+  },
+  {
+    "id": 454,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Alphabetical order",
+    "question": "Which word would come between hen and jug in an alphabet list?",
+    "options": [
+      "fan",
+      "mat",
+      "ink"
+    ],
+    "correct_index": 2,
+    "hint": "Look for a first letter between H and J.",
+    "source": "generated"
+  },
+  {
+    "id": 455,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Alphabetical order",
+    "question": "Which name comes last alphabetically: Asha, Meena, Riya?",
+    "options": [
+      "Meena",
+      "Riya",
+      "Asha"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the first letter of each name.",
+    "source": "generated"
+  },
+  {
+    "id": 456,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Letter forms",
+    "question": "Which pair is a correct capital-and-small-letter match?",
+    "options": [
+      "G and p",
+      "G and g",
+      "G and q"
+    ],
+    "correct_index": 1,
+    "hint": "The two letters should have the same name.",
+    "source": "generated"
+  },
+  {
+    "id": 457,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Letter forms",
+    "question": "Which word begins with a capital letter?",
+    "options": [
+      "pUne",
+      "Pune",
+      "pune"
+    ],
+    "correct_index": 1,
+    "hint": "Look at the very first letter.",
+    "source": "generated"
+  },
+  {
+    "id": 458,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Vowels",
+    "question": "How many vowel letters are in the word animal?",
+    "options": [
+      "4",
+      "2",
+      "3"
+    ],
+    "correct_index": 2,
+    "hint": "Look for a, e, i, o and u.",
+    "source": "generated"
+  },
+  {
+    "id": 459,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Consonants",
+    "question": "Which letter in the word ice is a consonant?",
+    "options": [
+      "c",
+      "i",
+      "e"
+    ],
+    "correct_index": 0,
+    "hint": "Two of the letters belong to the vowel group.",
+    "source": "generated"
+  },
+  {
+    "id": 460,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which word has the sh sound at the start?",
+    "options": [
+      "sip",
+      "tip",
+      "ship"
+    ],
+    "correct_index": 2,
+    "hint": "Say the words and listen for two letters making one sound.",
+    "source": "generated"
+  },
+  {
+    "id": 461,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which starts with ch?",
+    "options": [
+      "chair",
+      "share",
+      "fair"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the first sound of each word.",
+    "source": "generated"
+  },
+  {
+    "id": 462,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which begins with th?",
+    "options": [
+      "thumb",
+      "plum",
+      "drum"
+    ],
+    "correct_index": 0,
+    "hint": "Put your tongue gently near your front teeth as you say the sound.",
+    "source": "generated"
+  },
+  {
+    "id": 463,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which pair begins with the same sound?",
+    "options": [
+      "wheel and bell",
+      "whale and nail",
+      "wheel and whale"
+    ],
+    "correct_index": 2,
+    "hint": "Listen to the start, not the end.",
+    "source": "generated"
+  },
+  {
+    "id": 464,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "What is the first blend in frog?",
+    "options": [
+      "fr",
+      "gr",
+      "tr"
+    ],
+    "correct_index": 0,
+    "hint": "Say the two starting consonants together.",
+    "source": "generated"
+  },
+  {
+    "id": 465,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which word starts with bl?",
+    "options": [
+      "clue",
+      "blue",
+      "glue"
+    ],
+    "correct_index": 1,
+    "hint": "Listen carefully to the two starting sounds.",
+    "source": "generated"
+  },
+  {
+    "id": 466,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which word ends in ck?",
+    "options": [
+      "duck",
+      "drum",
+      "dust"
+    ],
+    "correct_index": 0,
+    "hint": "Listen for the final sound and check its spelling.",
+    "source": "generated"
+  },
+  {
+    "id": 467,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which word contains the long ee sound?",
+    "options": [
+      "sheep",
+      "shop",
+      "ship"
+    ],
+    "correct_index": 0,
+    "hint": "Stretch the middle sound.",
+    "source": "generated"
+  },
+  {
+    "id": 468,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which word has the same middle sound as rain?",
+    "options": [
+      "ten",
+      "tin",
+      "train"
+    ],
+    "correct_index": 2,
+    "hint": "Say each word aloud and compare the vowel sounds.",
+    "source": "generated"
+  },
+  {
+    "id": 469,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which word has the short a sound heard in apple?",
+    "options": [
+      "moon",
+      "map",
+      "mop"
+    ],
+    "correct_index": 1,
+    "hint": "Listen to the vowel in the middle.",
+    "source": "generated"
+  },
+  {
+    "id": 470,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which word ends with the same sound as bell?",
+    "options": [
+      "hit",
+      "hill",
+      "him"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the last sounds.",
+    "source": "generated"
+  },
+  {
+    "id": 471,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Phonics",
+    "question": "Which word has a silent e at the end?",
+    "options": [
+      "kid",
+      "kit",
+      "kite"
+    ],
+    "correct_index": 2,
+    "hint": "The final letter changes the vowel sound but is not spoken separately.",
+    "source": "generated"
+  },
+  {
+    "id": 472,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Syllables",
+    "question": "How many spoken parts are in el-e-phant?",
+    "options": [
+      "4",
+      "3",
+      "2"
+    ],
+    "correct_index": 1,
+    "hint": "Clap once for each part separated by a dash.",
+    "source": "generated"
+  },
+  {
+    "id": 473,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Syllables",
+    "question": "Which word has two spoken beats?",
+    "options": [
+      "butterfly",
+      "rabbit",
+      "cat"
+    ],
+    "correct_index": 1,
+    "hint": "Clap as you say each whole word.",
+    "source": "generated"
+  },
+  {
+    "id": 474,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Word building",
+    "question": "Add s to the start of pin. What word do you make?",
+    "options": [
+      "pins",
+      "snip",
+      "spin"
+    ],
+    "correct_index": 2,
+    "hint": "Keep the letters in pin in their original order.",
+    "source": "generated"
+  },
+  {
+    "id": 475,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Word building",
+    "question": "Remove the first letter from stop. Which word remains?",
+    "options": [
+      "hop",
+      "top",
+      "pot"
+    ],
+    "correct_index": 1,
+    "hint": "Read the letters that are left in order.",
+    "source": "generated"
+  },
+  {
+    "id": 476,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Word building",
+    "question": "Change the first letter of hen to p. What word do you get?",
+    "options": [
+      "pan",
+      "pen",
+      "pet"
+    ],
+    "correct_index": 1,
+    "hint": "Keep the ending letters unchanged.",
+    "source": "generated"
+  },
+  {
+    "id": 477,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Word building",
+    "question": "Which word is made from sun and flower?",
+    "options": [
+      "sunflower",
+      "flowerpot",
+      "sunlight"
+    ],
+    "correct_index": 0,
+    "hint": "Join the two given words.",
+    "source": "generated"
+  },
+  {
+    "id": 478,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Word building",
+    "question": "Which two words make toothbrush?",
+    "options": [
+      "tooth and paste",
+      "tooth and brush",
+      "teeth and wash"
+    ],
+    "correct_index": 1,
+    "hint": "Split the long word into its two parts.",
+    "source": "generated"
+  },
+  {
+    "id": 479,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Spelling",
+    "question": "Complete the word for a thing that opens a lock: k__y.",
+    "options": [
+      "o",
+      "a",
+      "e"
+    ],
+    "correct_index": 2,
+    "hint": "Say the word and picture its spelling.",
+    "source": "generated"
+  },
+  {
+    "id": 480,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Spelling",
+    "question": "Which spelling names a colour?",
+    "options": [
+      "green",
+      "grein",
+      "grean"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the two matching vowels in the middle.",
+    "source": "generated"
+  },
+  {
+    "id": 481,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Spelling",
+    "question": "Which word names the place where children learn?",
+    "options": [
+      "shcool",
+      "school",
+      "scoohl"
+    ],
+    "correct_index": 1,
+    "hint": "Check the order of the letters after s.",
+    "source": "generated"
+  },
+  {
+    "id": 482,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Which word does not rhyme with ring?",
+    "options": [
+      "wing",
+      "rain",
+      "sing"
+    ],
+    "correct_index": 1,
+    "hint": "Compare the ending sounds.",
+    "source": "generated"
+  },
+  {
+    "id": 483,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Choose the rhyming pair.",
+    "options": [
+      "moon and spoon",
+      "moon and man",
+      "spoon and spin"
+    ],
+    "correct_index": 0,
+    "hint": "Say both words in each pair aloud.",
+    "source": "generated"
+  },
+  {
+    "id": 484,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Complete the rhyme: A goat wore a __.",
+    "options": [
+      "scarf",
+      "coat",
+      "cap"
+    ],
+    "correct_index": 1,
+    "hint": "Match the sound at the end of goat.",
+    "source": "generated"
+  },
+  {
+    "id": 485,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Rhyming",
+    "question": "Which word rhymes with play?",
+    "options": [
+      "pie",
+      "pea",
+      "day"
+    ],
+    "correct_index": 2,
+    "hint": "Listen to the vowel sound at the end.",
+    "source": "generated"
+  },
+  {
+    "id": 486,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of early?",
+    "options": [
+      "soon",
+      "first",
+      "late"
+    ],
+    "correct_index": 2,
+    "hint": "Think about arriving after the expected time.",
+    "source": "generated"
+  },
+  {
+    "id": 487,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of near?",
+    "options": [
+      "far",
+      "close",
+      "beside"
+    ],
+    "correct_index": 0,
+    "hint": "Think of something a long distance away.",
+    "source": "generated"
+  },
+  {
+    "id": 488,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "Which word means the opposite of heavy?",
+    "options": [
+      "light",
+      "large",
+      "hard"
+    ],
+    "correct_index": 0,
+    "hint": "Think about how easy an object is to lift.",
+    "source": "generated"
+  },
+  {
+    "id": 489,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of smooth?",
+    "options": [
+      "bright",
+      "rough",
+      "round"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a bumpy surface.",
+    "source": "generated"
+  },
+  {
+    "id": 490,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "Choose the opposite of begin.",
+    "options": [
+      "finish",
+      "start",
+      "open"
+    ],
+    "correct_index": 0,
+    "hint": "Think of reaching the end of a task.",
+    "source": "generated"
+  },
+  {
+    "id": 491,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of above?",
+    "options": [
+      "beside",
+      "below",
+      "inside"
+    ],
+    "correct_index": 1,
+    "hint": "Picture one shelf higher than another.",
+    "source": "generated"
+  },
+  {
+    "id": 492,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Similar meanings",
+    "question": "Which word means almost the same as glad?",
+    "options": [
+      "angry",
+      "tired",
+      "happy"
+    ],
+    "correct_index": 2,
+    "hint": "Think of a pleased feeling.",
+    "source": "generated"
+  },
+  {
+    "id": 493,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Similar meanings",
+    "question": "Which word means very small?",
+    "options": [
+      "huge",
+      "wide",
+      "tiny"
+    ],
+    "correct_index": 2,
+    "hint": "Imagine something smaller than your fingernail.",
+    "source": "generated"
+  },
+  {
+    "id": 494,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Similar meanings",
+    "question": "Which word means almost the same as quick?",
+    "options": [
+      "slow",
+      "fast",
+      "still"
+    ],
+    "correct_index": 1,
+    "hint": "Think about moving without taking much time.",
+    "source": "generated"
+  },
+  {
+    "id": 495,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Similar meanings",
+    "question": "What does neat mean in “a neat desk”?",
+    "options": [
+      "noisy",
+      "broken",
+      "tidy"
+    ],
+    "correct_index": 2,
+    "hint": "Think of things put in their proper places.",
+    "source": "generated"
+  },
+  {
+    "id": 496,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names a thing in “The boy kicks a ball”?",
+    "options": [
+      "kicks",
+      "ball",
+      "a"
+    ],
+    "correct_index": 1,
+    "hint": "Find an object you can touch.",
+    "source": "generated"
+  },
+  {
+    "id": 497,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names a person in “The baker kneads dough”?",
+    "options": [
+      "baker",
+      "kneads",
+      "dough"
+    ],
+    "correct_index": 0,
+    "hint": "Find who is doing the action.",
+    "source": "generated"
+  },
+  {
+    "id": 498,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which is a name that needs a capital letter?",
+    "options": [
+      "Mira",
+      "table",
+      "garden"
+    ],
+    "correct_index": 0,
+    "hint": "A person's own name begins with a capital.",
+    "source": "generated"
+  },
+  {
+    "id": 499,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names a place to borrow books?",
+    "options": [
+      "bakery",
+      "garage",
+      "library"
+    ],
+    "correct_index": 2,
+    "hint": "Think about shelves of books for readers.",
+    "source": "generated"
+  },
+  {
+    "id": 500,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Choose the action in “The fish swims fast.”",
+    "options": [
+      "fast",
+      "swims",
+      "fish"
+    ],
+    "correct_index": 1,
+    "hint": "Ask what the fish does.",
+    "source": "generated"
+  }
+]

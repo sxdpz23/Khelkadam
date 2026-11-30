@@ -1,0 +1,751 @@
+[
+  {
+    "id": 851,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal is a wild big cat?",
+    "options": [
+      "tiger",
+      "dog",
+      "cow"
+    ],
+    "correct_index": 0,
+    "hint": "It has stripes and hunts other animals.",
+    "source": "generated"
+  },
+  {
+    "id": 852,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which bird cannot fly but can run very fast?",
+    "options": [
+      "pigeon",
+      "ostrich",
+      "sparrow"
+    ],
+    "correct_index": 1,
+    "hint": "It is a very large, long-legged bird.",
+    "source": "generated"
+  },
+  {
+    "id": 853,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal's young is called a calf?",
+    "options": [
+      "hen",
+      "cow",
+      "cat"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a baby farm animal that drinks its mother's milk.",
+    "source": "generated"
+  },
+  {
+    "id": 854,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal's young is called a lamb?",
+    "options": [
+      "sheep",
+      "pig",
+      "horse"
+    ],
+    "correct_index": 0,
+    "hint": "Its parent has a woolly coat.",
+    "source": "generated"
+  },
+  {
+    "id": 855,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "What do bees collect from flowers to make honey?",
+    "options": [
+      "pebbles",
+      "nectar",
+      "bark"
+    ],
+    "correct_index": 1,
+    "hint": "It is a sweet liquid inside flowers.",
+    "source": "generated"
+  },
+  {
+    "id": 856,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has six legs?",
+    "options": [
+      "spider",
+      "dog",
+      "ant"
+    ],
+    "correct_index": 2,
+    "hint": "Insects have three pairs of legs.",
+    "source": "generated"
+  },
+  {
+    "id": 857,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has eight legs?",
+    "options": [
+      "sparrow",
+      "butterfly",
+      "spider"
+    ],
+    "correct_index": 2,
+    "hint": "Count four pairs rather than three.",
+    "source": "generated"
+  },
+  {
+    "id": 858,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal breathes air and feeds its baby milk, even though it lives in the sea?",
+    "options": [
+      "dolphin",
+      "octopus",
+      "shark"
+    ],
+    "correct_index": 0,
+    "hint": "Living in water does not make every animal a fish.",
+    "source": "generated"
+  },
+  {
+    "id": 859,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "What do birds use to build many kinds of nests?",
+    "options": [
+      "steel spoons",
+      "glass cups",
+      "twigs and grass"
+    ],
+    "correct_index": 2,
+    "hint": "Think of light natural materials they can carry.",
+    "source": "generated"
+  },
+  {
+    "id": 860,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Why should we avoid disturbing a bird's nest?",
+    "options": [
+      "nests are toys",
+      "eggs are stones",
+      "eggs and young birds need safety"
+    ],
+    "correct_index": 2,
+    "hint": "Think about who may be living inside.",
+    "source": "generated"
+  },
+  {
+    "id": 861,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Body",
+    "question": "Which body part helps you take air in and out?",
+    "options": [
+      "lungs",
+      "teeth",
+      "hair"
+    ],
+    "correct_index": 0,
+    "hint": "They are inside your chest.",
+    "source": "generated"
+  },
+  {
+    "id": 862,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Body",
+    "question": "Which organ pumps blood around the body?",
+    "options": [
+      "stomach",
+      "heart",
+      "tongue"
+    ],
+    "correct_index": 1,
+    "hint": "Feel the steady beat in your chest.",
+    "source": "generated"
+  },
+  {
+    "id": 863,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Body",
+    "question": "Why do we have bones?",
+    "options": [
+      "to make our clothes",
+      "to replace food",
+      "to support the body"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the framework beneath your skin.",
+    "source": "generated"
+  },
+  {
+    "id": 864,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Body",
+    "question": "What helps protect your head when cycling?",
+    "options": [
+      "a paper crown",
+      "a woollen scarf",
+      "a correctly fitted helmet"
+    ],
+    "correct_index": 2,
+    "hint": "Choose protective equipment made for riding.",
+    "source": "generated"
+  },
+  {
+    "id": 865,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Why do we cover food?",
+    "options": [
+      "to stop it having colour",
+      "to make it disappear",
+      "to keep flies and dust away"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what could land on uncovered food.",
+    "source": "generated"
+  },
+  {
+    "id": 866,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Why should drinking-water containers be kept clean and covered?",
+    "options": [
+      "to help keep the water clean",
+      "to make the water salty",
+      "to turn water into juice"
+    ],
+    "correct_index": 0,
+    "hint": "Think about preventing dirt from entering.",
+    "source": "generated"
+  },
+  {
+    "id": 867,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Which activity gives the body exercise?",
+    "options": [
+      "playing an active outdoor game",
+      "watching television all evening",
+      "sitting all day"
+    ],
+    "correct_index": 0,
+    "hint": "Think about moving your muscles.",
+    "source": "generated"
+  },
+  {
+    "id": 868,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "What is a helpful routine for keeping nails clean?",
+    "options": [
+      "hide dirt under them",
+      "keep them trimmed and wash them",
+      "paint over every bit of dirt"
+    ],
+    "correct_index": 1,
+    "hint": "Dirt can collect beneath long nails.",
+    "source": "generated"
+  },
+  {
+    "id": 869,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "If you feel unwell at school, whom should you tell?",
+    "options": [
+      "nobody",
+      "your teacher",
+      "only a toy"
+    ],
+    "correct_index": 1,
+    "hint": "Tell a responsible adult who can help.",
+    "source": "generated"
+  },
+  {
+    "id": 870,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Should you take medicine found in a drawer by yourself?",
+    "options": [
+      "no, ask a trusted adult",
+      "yes, any medicine is fine"
+    ],
+    "correct_index": 0,
+    "hint": "Medicines need an adult's guidance.",
+    "source": "generated"
+  },
+  {
+    "id": 871,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "What should you do with a bleeding cut at school?",
+    "options": [
+      "rub dirt into it",
+      "hide it all day",
+      "tell a teacher or responsible adult promptly"
+    ],
+    "correct_index": 2,
+    "hint": "Ask someone who can arrange proper care.",
+    "source": "generated"
+  },
+  {
+    "id": 872,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Which is a safe way to use your own water bottle?",
+    "options": [
+      "wash it with paint",
+      "place the mouthpiece in mud",
+      "keep the drinking opening clean"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what touches your mouth.",
+    "source": "generated"
+  },
+  {
+    "id": 873,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which food is made from milk?",
+    "options": [
+      "curd",
+      "rice",
+      "apple"
+    ],
+    "correct_index": 0,
+    "hint": "It is often eaten with rice or made into raita.",
+    "source": "generated"
+  },
+  {
+    "id": 874,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which meal includes several different food groups?",
+    "options": [
+      "rice, dal and vegetables",
+      "only chips",
+      "only sweets"
+    ],
+    "correct_index": 0,
+    "hint": "Look for variety rather than just one snack.",
+    "source": "generated"
+  },
+  {
+    "id": 875,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Why should we avoid wasting food?",
+    "options": [
+      "wasted food feeds everyone automatically",
+      "food takes work and resources to produce",
+      "food grows in bins"
+    ],
+    "correct_index": 1,
+    "hint": "Think of the farmer, cook and water used.",
+    "source": "generated"
+  },
+  {
+    "id": 876,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Who turns grain into flour at a mill?",
+    "options": [
+      "a miller",
+      "a pilot",
+      "a tailor"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the person working where grains are ground.",
+    "source": "generated"
+  },
+  {
+    "id": 877,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which crop gives us rice?",
+    "options": [
+      "paddy",
+      "tea",
+      "cotton"
+    ],
+    "correct_index": 0,
+    "hint": "It is commonly grown in wet fields.",
+    "source": "generated"
+  },
+  {
+    "id": 878,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which crop is used to make cotton cloth?",
+    "options": [
+      "wheat",
+      "cotton",
+      "mango"
+    ],
+    "correct_index": 1,
+    "hint": "Think of soft white fibres from a plant.",
+    "source": "generated"
+  },
+  {
+    "id": 879,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "Which is a natural source of water?",
+    "options": [
+      "river",
+      "empty bucket",
+      "plastic cup"
+    ],
+    "correct_index": 0,
+    "hint": "A source supplies water rather than just holding it.",
+    "source": "generated"
+  },
+  {
+    "id": 880,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "What collects on the ground after heavy rain?",
+    "options": [
+      "puddles",
+      "dry flour",
+      "wool"
+    ],
+    "correct_index": 0,
+    "hint": "Think of water gathering in low spots.",
+    "source": "generated"
+  },
+  {
+    "id": 881,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "Which activity needs water?",
+    "options": [
+      "washing clothes",
+      "reading a sign",
+      "folding a dry scarf"
+    ],
+    "correct_index": 0,
+    "hint": "Think of cleaning dirt from fabric.",
+    "source": "generated"
+  },
+  {
+    "id": 882,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "A bottle is labelled “Not for drinking.” What should you do?",
+    "options": [
+      "share it as a drink",
+      "taste it to check",
+      "do not drink from it"
+    ],
+    "correct_index": 2,
+    "hint": "Follow the warning on the label.",
+    "source": "generated"
+  },
+  {
+    "id": 883,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "What fills a balloon when you blow into it?",
+    "options": [
+      "air",
+      "rice",
+      "soil"
+    ],
+    "correct_index": 0,
+    "hint": "Think of what leaves your mouth when you blow.",
+    "source": "generated"
+  },
+  {
+    "id": 884,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "How can you tell that wind is blowing?",
+    "options": [
+      "stones grow",
+      "shadows become food",
+      "flags move"
+    ],
+    "correct_index": 2,
+    "hint": "Look for movement caused by air.",
+    "source": "generated"
+  },
+  {
+    "id": 885,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "What is a season with much rainfall often called in Maharashtra?",
+    "options": [
+      "monsoon",
+      "winter",
+      "summer"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the time when umbrellas are used often.",
+    "source": "generated"
+  },
+  {
+    "id": 886,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "Why do wet clothes often dry faster in sunshine?",
+    "options": [
+      "the clothes eat sunlight",
+      "sunshine adds more water",
+      "warmth helps water evaporate"
+    ],
+    "correct_index": 2,
+    "hint": "Think about water leaving the cloth.",
+    "source": "generated"
+  },
+  {
+    "id": 887,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "Which season is usually the hottest?",
+    "options": [
+      "summer",
+      "winter",
+      "monsoon"
+    ],
+    "correct_index": 0,
+    "hint": "Think of long, warm days.",
+    "source": "generated"
+  },
+  {
+    "id": 888,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "In cold weather, why do people wear extra layers?",
+    "options": [
+      "to help keep body warmth in",
+      "to stop needing sleep",
+      "to make the air colder"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a warm covering around the body.",
+    "source": "generated"
+  },
+  {
+    "id": 889,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky",
+    "question": "What is the Moon?",
+    "options": [
+      "a natural object that goes around Earth",
+      "a cloud made of cotton",
+      "a lamp hanging from a tree"
+    ],
+    "correct_index": 0,
+    "hint": "Think of Earth's natural companion in space.",
+    "source": "generated"
+  },
+  {
+    "id": 890,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky",
+    "question": "Which do we live on?",
+    "options": [
+      "Earth",
+      "the Moon",
+      "the Sun"
+    ],
+    "correct_index": 0,
+    "hint": "It is our home planet.",
+    "source": "generated"
+  },
+  {
+    "id": 891,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Your father's sister is your __.",
+    "options": [
+      "aunt",
+      "grandmother",
+      "daughter"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a parent's sibling.",
+    "source": "generated"
+  },
+  {
+    "id": 892,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Your aunt's child is your __.",
+    "options": [
+      "cousin",
+      "grandparent",
+      "parent"
+    ],
+    "correct_index": 0,
+    "hint": "You share a connection through your parents' families.",
+    "source": "generated"
+  },
+  {
+    "id": 893,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Which is a helpful way to share chores at home?",
+    "options": [
+      "everyone helps in an age-appropriate way",
+      "only one person must do everything",
+      "children should break things"
+    ],
+    "correct_index": 0,
+    "hint": "Think of teamwork and safe tasks.",
+    "source": "generated"
+  },
+  {
+    "id": 894,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Which task can a child usually help with safely?",
+    "options": [
+      "putting toys away",
+      "handling boiling oil",
+      "repairing electric wires"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a simple task without dangerous equipment.",
+    "source": "generated"
+  },
+  {
+    "id": 895,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "School",
+    "question": "Why do we keep bags out of classroom walkways?",
+    "options": [
+      "to hide the floor",
+      "to prevent trips and falls",
+      "to make walking harder"
+    ],
+    "correct_index": 1,
+    "hint": "People need a clear path.",
+    "source": "generated"
+  },
+  {
+    "id": 896,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "School",
+    "question": "What should you do with a borrowed library book?",
+    "options": [
+      "return it carefully and on time",
+      "tear out pictures",
+      "keep it forever"
+    ],
+    "correct_index": 0,
+    "hint": "Others need a chance to read it too.",
+    "source": "generated"
+  },
+  {
+    "id": 897,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "School",
+    "question": "Why should we listen when someone else is speaking?",
+    "options": [
+      "to make more noise",
+      "to understand their ideas",
+      "to stop them thinking"
+    ],
+    "correct_index": 1,
+    "hint": "Listening helps people communicate.",
+    "source": "generated"
+  },
+  {
+    "id": 898,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who repairs leaking water pipes?",
+    "options": [
+      "tailor",
+      "plumber",
+      "baker"
+    ],
+    "correct_index": 1,
+    "hint": "Think of taps, pipes and drains.",
+    "source": "generated"
+  },
+  {
+    "id": 899,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who repairs shoes?",
+    "options": [
+      "farmer",
+      "cobbler",
+      "pilot"
+    ],
+    "correct_index": 1,
+    "hint": "This worker uses tools for footwear.",
+    "source": "generated"
+  },
+  {
+    "id": 900,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who cares for sick animals?",
+    "options": [
+      "veterinarian",
+      "carpenter",
+      "potter"
+    ],
+    "correct_index": 0,
+    "hint": "Animals need their own kind of health professional.",
+    "source": "generated"
+  }
+]

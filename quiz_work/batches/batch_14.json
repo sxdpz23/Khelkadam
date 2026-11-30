@@ -1,0 +1,751 @@
+[
+  {
+    "id": 651,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A passage says a weaver bird builds a hanging nest. Which detail is stated?",
+    "options": [
+      "the bird lives in snow",
+      "the nest is underwater",
+      "the nest hangs"
+    ],
+    "correct_index": 2,
+    "hint": "Choose only information actually given.",
+    "source": "generated"
+  },
+  {
+    "id": 652,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“First mix the flour and water. Then knead the dough.” What happens before kneading?",
+    "options": [
+      "baking bread",
+      "mixing flour and water",
+      "slicing bread"
+    ],
+    "correct_index": 1,
+    "hint": "Follow the order signalled by first and then.",
+    "source": "generated"
+  },
+  {
+    "id": 653,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A story describes dark clouds, thunder and people taking shelter. Which title fits best?",
+    "options": [
+      "A Day in the Desert",
+      "A Quiet Picnic in Sunshine",
+      "A Storm Arrives"
+    ],
+    "correct_index": 2,
+    "hint": "Match the title to the main events.",
+    "source": "generated"
+  },
+  {
+    "id": 654,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Mehul rehearsed his poem many times before the show. Why is rehearsal useful?",
+    "options": [
+      "it changes the poem into a painting",
+      "it helps him remember and speak clearly",
+      "it removes every word"
+    ],
+    "correct_index": 1,
+    "hint": "Think about the effect of practice.",
+    "source": "generated"
+  },
+  {
+    "id": 655,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“The well was dry, so the villagers collected rainwater.” Why did they collect rainwater?",
+    "options": [
+      "the well had no water",
+      "the well was overflowing",
+      "they wanted to waste water"
+    ],
+    "correct_index": 0,
+    "hint": "The word so connects the problem with their response.",
+    "source": "generated"
+  },
+  {
+    "id": 656,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A diary entry begins “Today I planted a neem sapling.” Who is telling the event?",
+    "options": [
+      "an unnamed tree",
+      "the person who planted it",
+      "only a person who watched"
+    ],
+    "correct_index": 1,
+    "hint": "The word I shows the writer's viewpoint.",
+    "source": "generated"
+  },
+  {
+    "id": 657,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A poem says “The wind whispered through the trees.” What real sound is suggested?",
+    "options": [
+      "a soft rustling sound",
+      "human speech from the wind",
+      "a drumbeat from every leaf"
+    ],
+    "correct_index": 0,
+    "hint": "Poetry can compare a natural sound to a person's action.",
+    "source": "generated"
+  },
+  {
+    "id": 658,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Functional reading",
+    "question": "Which note clearly tells a friend where to meet?",
+    "options": [
+      "Meet me somewhere.",
+      "Meet me at the school gate.",
+      "We should meet one day."
+    ],
+    "correct_index": 1,
+    "hint": "Look for a named place.",
+    "source": "generated"
+  },
+  {
+    "id": 659,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Functional reading",
+    "question": "On an invitation, which detail tells you when to come?",
+    "options": [
+      "the size of the envelope",
+      "the colour of the ink",
+      "date and time"
+    ],
+    "correct_index": 2,
+    "hint": "Guests need to know the day and hour.",
+    "source": "generated"
+  },
+  {
+    "id": 660,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Functional reading",
+    "question": "What does the sign “No entry” mean?",
+    "options": [
+      "come inside",
+      "do not go in",
+      "wait for a story"
+    ],
+    "correct_index": 1,
+    "hint": "Think about the rule for that doorway.",
+    "source": "generated"
+  },
+  {
+    "id": 661,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Editing",
+    "question": "Which sentence has correct word order?",
+    "options": [
+      "Outside are the playing children the.",
+      "The children are playing outside.",
+      "The playing are children outside."
+    ],
+    "correct_index": 1,
+    "hint": "Put the subject before its helping verb and action.",
+    "source": "generated"
+  },
+  {
+    "id": 662,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which part of a plant carries water from roots toward leaves?",
+    "options": [
+      "stem",
+      "seed",
+      "petal"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the plant's supporting stalk.",
+    "source": "generated"
+  },
+  {
+    "id": 663,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What may a flower develop into after pollination?",
+    "options": [
+      "stone",
+      "fruit",
+      "feather"
+    ],
+    "correct_index": 1,
+    "hint": "Think about where seeds are found in many plants.",
+    "source": "generated"
+  },
+  {
+    "id": 664,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which seed do we commonly cook and eat as dal?",
+    "options": [
+      "lentil",
+      "mango seed",
+      "neem seed"
+    ],
+    "correct_index": 0,
+    "hint": "Think of small pulses sold for cooking.",
+    "source": "generated"
+  },
+  {
+    "id": 665,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which plant has a thick, fleshy stem suited to dry places?",
+    "options": [
+      "lotus",
+      "rice plant",
+      "cactus"
+    ],
+    "correct_index": 2,
+    "hint": "It stores water in its stem.",
+    "source": "generated"
+  },
+  {
+    "id": 666,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which plant commonly grows in water?",
+    "options": [
+      "cactus",
+      "lotus",
+      "neem"
+    ],
+    "correct_index": 1,
+    "hint": "Picture a pond with broad floating leaves.",
+    "source": "generated"
+  },
+  {
+    "id": 667,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Why should a small potted plant not be kept in a dark cupboard for weeks?",
+    "options": [
+      "it needs clothes",
+      "it needs a television",
+      "it needs light to grow well"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what green plants use from the Sun.",
+    "source": "generated"
+  },
+  {
+    "id": 668,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which is a climber that needs support as it grows?",
+    "options": [
+      "pea plant",
+      "banyan tree",
+      "coconut tree"
+    ],
+    "correct_index": 0,
+    "hint": "Think of slender stems that hold onto a support.",
+    "source": "generated"
+  },
+  {
+    "id": 669,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which vegetable is a leaf that we eat?",
+    "options": [
+      "carrot",
+      "spinach",
+      "potato"
+    ],
+    "correct_index": 1,
+    "hint": "Look for the leafy part rather than a root or underground stem.",
+    "source": "generated"
+  },
+  {
+    "id": 670,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which food is an underground stem?",
+    "options": [
+      "spinach leaf",
+      "apple",
+      "potato"
+    ],
+    "correct_index": 2,
+    "hint": "Its eyes can grow into new shoots.",
+    "source": "generated"
+  },
+  {
+    "id": 671,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal eats mainly grass and other plants?",
+    "options": [
+      "goat",
+      "eagle",
+      "tiger"
+    ],
+    "correct_index": 0,
+    "hint": "Think of an animal grazing in a field.",
+    "source": "generated"
+  },
+  {
+    "id": 672,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal is a wild big cat?",
+    "options": [
+      "tiger",
+      "dog",
+      "cow"
+    ],
+    "correct_index": 0,
+    "hint": "It has stripes and hunts other animals.",
+    "source": "generated"
+  },
+  {
+    "id": 673,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which bird cannot fly but can run very fast?",
+    "options": [
+      "pigeon",
+      "ostrich",
+      "sparrow"
+    ],
+    "correct_index": 1,
+    "hint": "It is a very large, long-legged bird.",
+    "source": "generated"
+  },
+  {
+    "id": 674,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal's young is called a calf?",
+    "options": [
+      "hen",
+      "cow",
+      "cat"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a baby farm animal that drinks its mother's milk.",
+    "source": "generated"
+  },
+  {
+    "id": 675,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal's young is called a lamb?",
+    "options": [
+      "sheep",
+      "pig",
+      "horse"
+    ],
+    "correct_index": 0,
+    "hint": "Its parent has a woolly coat.",
+    "source": "generated"
+  },
+  {
+    "id": 676,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "What do bees collect from flowers to make honey?",
+    "options": [
+      "pebbles",
+      "nectar",
+      "bark"
+    ],
+    "correct_index": 1,
+    "hint": "It is a sweet liquid inside flowers.",
+    "source": "generated"
+  },
+  {
+    "id": 677,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has six legs?",
+    "options": [
+      "spider",
+      "dog",
+      "ant"
+    ],
+    "correct_index": 2,
+    "hint": "Insects have three pairs of legs.",
+    "source": "generated"
+  },
+  {
+    "id": 678,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has eight legs?",
+    "options": [
+      "sparrow",
+      "butterfly",
+      "spider"
+    ],
+    "correct_index": 2,
+    "hint": "Count four pairs rather than three.",
+    "source": "generated"
+  },
+  {
+    "id": 679,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal breathes air and feeds its baby milk, even though it lives in the sea?",
+    "options": [
+      "dolphin",
+      "octopus",
+      "shark"
+    ],
+    "correct_index": 0,
+    "hint": "Living in water does not make every animal a fish.",
+    "source": "generated"
+  },
+  {
+    "id": 680,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "What do birds use to build many kinds of nests?",
+    "options": [
+      "steel spoons",
+      "glass cups",
+      "twigs and grass"
+    ],
+    "correct_index": 2,
+    "hint": "Think of light natural materials they can carry.",
+    "source": "generated"
+  },
+  {
+    "id": 681,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Why should we avoid disturbing a bird's nest?",
+    "options": [
+      "nests are toys",
+      "eggs are stones",
+      "eggs and young birds need safety"
+    ],
+    "correct_index": 2,
+    "hint": "Think about who may be living inside.",
+    "source": "generated"
+  },
+  {
+    "id": 682,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Body",
+    "question": "Which body part helps you take air in and out?",
+    "options": [
+      "lungs",
+      "teeth",
+      "hair"
+    ],
+    "correct_index": 0,
+    "hint": "They are inside your chest.",
+    "source": "generated"
+  },
+  {
+    "id": 683,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Body",
+    "question": "Which organ pumps blood around the body?",
+    "options": [
+      "stomach",
+      "heart",
+      "tongue"
+    ],
+    "correct_index": 1,
+    "hint": "Feel the steady beat in your chest.",
+    "source": "generated"
+  },
+  {
+    "id": 684,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Body",
+    "question": "Why do we have bones?",
+    "options": [
+      "to make our clothes",
+      "to replace food",
+      "to support the body"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the framework beneath your skin.",
+    "source": "generated"
+  },
+  {
+    "id": 685,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Body",
+    "question": "What helps protect your head when cycling?",
+    "options": [
+      "a paper crown",
+      "a woollen scarf",
+      "a correctly fitted helmet"
+    ],
+    "correct_index": 2,
+    "hint": "Choose protective equipment made for riding.",
+    "source": "generated"
+  },
+  {
+    "id": 686,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Why do we cover food?",
+    "options": [
+      "to stop it having colour",
+      "to make it disappear",
+      "to keep flies and dust away"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what could land on uncovered food.",
+    "source": "generated"
+  },
+  {
+    "id": 687,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Why should drinking-water containers be kept clean and covered?",
+    "options": [
+      "to help keep the water clean",
+      "to make the water salty",
+      "to turn water into juice"
+    ],
+    "correct_index": 0,
+    "hint": "Think about preventing dirt from entering.",
+    "source": "generated"
+  },
+  {
+    "id": 688,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Which activity gives the body exercise?",
+    "options": [
+      "playing an active outdoor game",
+      "watching television all evening",
+      "sitting all day"
+    ],
+    "correct_index": 0,
+    "hint": "Think about moving your muscles.",
+    "source": "generated"
+  },
+  {
+    "id": 689,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "What is a helpful routine for keeping nails clean?",
+    "options": [
+      "hide dirt under them",
+      "keep them trimmed and wash them",
+      "paint over every bit of dirt"
+    ],
+    "correct_index": 1,
+    "hint": "Dirt can collect beneath long nails.",
+    "source": "generated"
+  },
+  {
+    "id": 690,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "If you feel unwell at school, whom should you tell?",
+    "options": [
+      "nobody",
+      "your teacher",
+      "only a toy"
+    ],
+    "correct_index": 1,
+    "hint": "Tell a responsible adult who can help.",
+    "source": "generated"
+  },
+  {
+    "id": 691,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Should you take medicine found in a drawer by yourself?",
+    "options": [
+      "no, ask a trusted adult",
+      "yes, any medicine is fine"
+    ],
+    "correct_index": 0,
+    "hint": "Medicines need an adult's guidance.",
+    "source": "generated"
+  },
+  {
+    "id": 692,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "What should you do with a bleeding cut at school?",
+    "options": [
+      "rub dirt into it",
+      "hide it all day",
+      "tell a teacher or responsible adult promptly"
+    ],
+    "correct_index": 2,
+    "hint": "Ask someone who can arrange proper care.",
+    "source": "generated"
+  },
+  {
+    "id": 693,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health habits",
+    "question": "Which is a safe way to use your own water bottle?",
+    "options": [
+      "wash it with paint",
+      "place the mouthpiece in mud",
+      "keep the drinking opening clean"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what touches your mouth.",
+    "source": "generated"
+  },
+  {
+    "id": 694,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which food is made from milk?",
+    "options": [
+      "curd",
+      "rice",
+      "apple"
+    ],
+    "correct_index": 0,
+    "hint": "It is often eaten with rice or made into raita.",
+    "source": "generated"
+  },
+  {
+    "id": 695,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which meal includes several different food groups?",
+    "options": [
+      "rice, dal and vegetables",
+      "only chips",
+      "only sweets"
+    ],
+    "correct_index": 0,
+    "hint": "Look for variety rather than just one snack.",
+    "source": "generated"
+  },
+  {
+    "id": 696,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Why should we avoid wasting food?",
+    "options": [
+      "wasted food feeds everyone automatically",
+      "food takes work and resources to produce",
+      "food grows in bins"
+    ],
+    "correct_index": 1,
+    "hint": "Think of the farmer, cook and water used.",
+    "source": "generated"
+  },
+  {
+    "id": 697,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Who turns grain into flour at a mill?",
+    "options": [
+      "a miller",
+      "a pilot",
+      "a tailor"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the person working where grains are ground.",
+    "source": "generated"
+  },
+  {
+    "id": 698,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which crop gives us rice?",
+    "options": [
+      "paddy",
+      "tea",
+      "cotton"
+    ],
+    "correct_index": 0,
+    "hint": "It is commonly grown in wet fields.",
+    "source": "generated"
+  },
+  {
+    "id": 699,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which crop is used to make cotton cloth?",
+    "options": [
+      "wheat",
+      "cotton",
+      "mango"
+    ],
+    "correct_index": 1,
+    "hint": "Think of soft white fibres from a plant.",
+    "source": "generated"
+  },
+  {
+    "id": 700,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "Which is a natural source of water?",
+    "options": [
+      "river",
+      "empty bucket",
+      "plastic cup"
+    ],
+    "correct_index": 0,
+    "hint": "A source supplies water rather than just holding it.",
+    "source": "generated"
+  }
+]

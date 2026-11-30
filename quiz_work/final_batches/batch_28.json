@@ -1,0 +1,753 @@
+[
+  {
+    "id": 1351,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Why do some seeds have wings or light fluff?",
+    "options": [
+      "to let them eat insects",
+      "to make them swim like fish",
+      "to help wind carry them"
+    ],
+    "correct_index": 2,
+    "hint": "Think of how light objects travel in moving air.",
+    "source": "generated"
+  },
+  {
+    "id": 1352,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "How can animals help spread some seeds?",
+    "options": [
+      "by carrying them on fur or passing them after eating fruit",
+      "by stopping every seed from moving",
+      "by turning them into stones"
+    ],
+    "correct_index": 0,
+    "hint": "Think of seeds travelling away from the parent plant.",
+    "source": "generated"
+  },
+  {
+    "id": 1353,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Why do we plant a sapling with enough space around it?",
+    "options": [
+      "all plants need no space",
+      "it never changes size",
+      "its roots and branches need room to grow"
+    ],
+    "correct_index": 2,
+    "hint": "Think about the plant's future size.",
+    "source": "generated"
+  },
+  {
+    "id": 1354,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which example is germination?",
+    "options": [
+      "a fruit being sliced",
+      "a seed beginning to sprout",
+      "a dry leaf falling"
+    ],
+    "correct_index": 1,
+    "hint": "Think of the start of a new plant's growth.",
+    "source": "generated"
+  },
+  {
+    "id": 1355,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which plant part makes most of the food in a typical green plant?",
+    "options": [
+      "dry bark",
+      "leaves",
+      "flowers only"
+    ],
+    "correct_index": 1,
+    "hint": "Look for the broad green surfaces that receive light.",
+    "source": "generated"
+  },
+  {
+    "id": 1356,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "What is camouflage useful for?",
+    "options": [
+      "replacing the need for food",
+      "making every animal fly",
+      "blending with surroundings"
+    ],
+    "correct_index": 2,
+    "hint": "Matching colours can make an animal harder to notice.",
+    "source": "generated"
+  },
+  {
+    "id": 1357,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Why do ducks' webbed feet help them swim?",
+    "options": [
+      "they push against more water",
+      "they make the water disappear",
+      "they act as lungs"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a paddle spreading through water.",
+    "source": "generated"
+  },
+  {
+    "id": 1358,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which feature helps a camel walk on sand?",
+    "options": [
+      "broad feet",
+      "sticky feathers",
+      "fins"
+    ],
+    "correct_index": 0,
+    "hint": "Spreading weight over a wider area reduces sinking.",
+    "source": "generated"
+  },
+  {
+    "id": 1359,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "What is a habitat?",
+    "options": [
+      "the natural place where an organism lives",
+      "only an animal's name",
+      "a kind of schoolbag"
+    ],
+    "correct_index": 0,
+    "hint": "Think about food, water, shelter and space together.",
+    "source": "generated"
+  },
+  {
+    "id": 1360,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "What is an herbivore?",
+    "options": [
+      "an animal that eats plants",
+      "an animal that eats only metal",
+      "any animal with wings"
+    ],
+    "correct_index": 0,
+    "hint": "The name describes its diet.",
+    "source": "generated"
+  },
+  {
+    "id": 1361,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "What is an omnivore?",
+    "options": [
+      "an animal that eats both plants and animals",
+      "an animal that never eats",
+      "an animal that eats only stones"
+    ],
+    "correct_index": 0,
+    "hint": "Think about a mixed diet.",
+    "source": "generated"
+  },
+  {
+    "id": 1362,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "In grass → grasshopper → frog, what does the frog eat?",
+    "options": [
+      "grasshopper",
+      "sunlight",
+      "grass directly"
+    ],
+    "correct_index": 0,
+    "hint": "Follow the food chain one link at a time.",
+    "source": "generated"
+  },
+  {
+    "id": 1363,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Why should wild animals not be kept as toys?",
+    "options": [
+      "they need no care",
+      "they have needs and belong in suitable habitats",
+      "every wild animal likes being held"
+    ],
+    "correct_index": 1,
+    "hint": "Living animals are not playthings.",
+    "source": "generated"
+  },
+  {
+    "id": 1364,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "What does migration mean for many birds?",
+    "options": [
+      "never leaving one branch",
+      "changing into fish",
+      "travelling seasonally between regions"
+    ],
+    "correct_index": 2,
+    "hint": "Think of regular journeys as conditions change.",
+    "source": "generated"
+  },
+  {
+    "id": 1365,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky and space",
+    "question": "Why does the Moon appear bright at night?",
+    "options": [
+      "it is an electric lamp",
+      "it burns like the Sun",
+      "it reflects sunlight"
+    ],
+    "correct_index": 2,
+    "hint": "The Moon does not make its own daylight.",
+    "source": "generated"
+  },
+  {
+    "id": 1366,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky and space",
+    "question": "What causes day and night on Earth?",
+    "options": [
+      "the Moon covering all of Earth daily",
+      "Earth rotating",
+      "the Sun switching off"
+    ],
+    "correct_index": 1,
+    "hint": "Different parts of Earth face toward or away from the Sun.",
+    "source": "generated"
+  },
+  {
+    "id": 1367,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky and space",
+    "question": "About how long does Earth take to rotate once?",
+    "options": [
+      "24 months",
+      "24 hours",
+      "24 minutes"
+    ],
+    "correct_index": 1,
+    "hint": "Think of one full cycle of day and night.",
+    "source": "generated"
+  },
+  {
+    "id": 1368,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky and space",
+    "question": "About how long does Earth take to go around the Sun once?",
+    "options": [
+      "one day",
+      "one hour",
+      "one year"
+    ],
+    "correct_index": 2,
+    "hint": "This journey helps define a year.",
+    "source": "generated"
+  },
+  {
+    "id": 1369,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky and space",
+    "question": "What is the Sun?",
+    "options": [
+      "a planet",
+      "a star",
+      "a satellite",
+      "a cloud"
+    ],
+    "correct_index": 1,
+    "hint": "It produces its own light and heat.",
+    "source": "generated"
+  },
+  {
+    "id": 1370,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky and space",
+    "question": "Which object goes around Earth naturally?",
+    "options": [
+      "Mars",
+      "the Moon",
+      "the Sun"
+    ],
+    "correct_index": 1,
+    "hint": "Think of Earth's nearest natural companion.",
+    "source": "generated"
+  },
+  {
+    "id": 1371,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Light",
+    "question": "Why does a shadow form behind an opaque object?",
+    "options": [
+      "light passes through completely",
+      "the object creates darkness as a liquid",
+      "the object blocks light"
+    ],
+    "correct_index": 2,
+    "hint": "Think of what happens to the light's path.",
+    "source": "generated"
+  },
+  {
+    "id": 1372,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Light",
+    "question": "Which material lets most visible light pass through clearly?",
+    "options": [
+      "wood",
+      "brick",
+      "clear glass"
+    ],
+    "correct_index": 2,
+    "hint": "You can see objects through it.",
+    "source": "generated"
+  },
+  {
+    "id": 1373,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Light",
+    "question": "Why should you never stare directly at the Sun?",
+    "options": [
+      "it will become smaller",
+      "it will follow you home",
+      "its intense light can harm eyes"
+    ],
+    "correct_index": 2,
+    "hint": "Bright sunlight is not safe to look at directly.",
+    "source": "generated"
+  },
+  {
+    "id": 1374,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sound",
+    "question": "How is sound made by a plucked guitar string?",
+    "options": [
+      "the string vibrates",
+      "the string turns into air",
+      "the string stops all movement"
+    ],
+    "correct_index": 0,
+    "hint": "Watch the string moving rapidly back and forth.",
+    "source": "generated"
+  },
+  {
+    "id": 1375,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Sound",
+    "question": "Why is very loud sound unpleasant or harmful?",
+    "options": [
+      "it adds vitamins",
+      "it makes ears stronger automatically",
+      "it can affect hearing"
+    ],
+    "correct_index": 2,
+    "hint": "Ears need protection from excessive noise.",
+    "source": "generated"
+  },
+  {
+    "id": 1376,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which material is attracted by an ordinary magnet?",
+    "options": [
+      "wood",
+      "glass",
+      "iron"
+    ],
+    "correct_index": 2,
+    "hint": "Think of some metal nails, not every metal.",
+    "source": "generated"
+  },
+  {
+    "id": 1377,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which property makes rubber useful for an elastic band?",
+    "options": [
+      "it is as brittle as glass",
+      "it dissolves instantly in air",
+      "it can stretch and return toward its shape"
+    ],
+    "correct_index": 2,
+    "hint": "Think of pulling and releasing it gently.",
+    "source": "generated"
+  },
+  {
+    "id": 1378,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which object will usually float in water?",
+    "options": [
+      "a dry cork",
+      "a stone",
+      "a steel nail"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a light material used in floating stoppers.",
+    "source": "generated"
+  },
+  {
+    "id": 1379,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "What happens to sugar stirred into warm water?",
+    "options": [
+      "it dissolves",
+      "it becomes sand",
+      "it turns into a stone"
+    ],
+    "correct_index": 0,
+    "hint": "It may no longer be visible but is still in the water.",
+    "source": "generated"
+  },
+  {
+    "id": 1380,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which mixture can a sieve separate well?",
+    "options": [
+      "dry pebbles from fine sand",
+      "sugar dissolved in tea",
+      "dissolved salt from water"
+    ],
+    "correct_index": 0,
+    "hint": "The pieces must differ enough in size for the holes.",
+    "source": "generated"
+  },
+  {
+    "id": 1381,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Why is a towel useful for drying a spill?",
+    "options": [
+      "it repels every liquid",
+      "its fibres absorb water",
+      "it makes water solid"
+    ],
+    "correct_index": 1,
+    "hint": "Think about water entering the cloth.",
+    "source": "generated"
+  },
+  {
+    "id": 1382,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Which nutrient helps build and repair the body?",
+    "options": [
+      "only added colouring",
+      "protein",
+      "only salt"
+    ],
+    "correct_index": 1,
+    "hint": "Pulses, eggs and many other foods can provide it.",
+    "source": "generated"
+  },
+  {
+    "id": 1383,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why does the body need food?",
+    "options": [
+      "only to fill plates",
+      "for energy, growth and repair",
+      "to avoid ever drinking"
+    ],
+    "correct_index": 1,
+    "hint": "Food supports several jobs in the body.",
+    "source": "generated"
+  },
+  {
+    "id": 1384,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why is fibre in food useful?",
+    "options": [
+      "it helps normal movement of waste through the digestive system",
+      "it makes bones disappear",
+      "it replaces all water"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the path food takes through the body.",
+    "source": "generated"
+  },
+  {
+    "id": 1385,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why should fruit and vegetables be washed with clean water before eating?",
+    "options": [
+      "to add sugar inside",
+      "to remove surface dirt",
+      "to make every seed grow"
+    ],
+    "correct_index": 1,
+    "hint": "Think about what may be on their surfaces.",
+    "source": "generated"
+  },
+  {
+    "id": 1386,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why should food be stored as instructed and checked before eating?",
+    "options": [
+      "all food keeps forever in sunlight",
+      "food never changes",
+      "unsuitable storage can let it spoil"
+    ],
+    "correct_index": 2,
+    "hint": "Temperature and time can affect food.",
+    "source": "generated"
+  },
+  {
+    "id": 1387,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why is regular sleep important?",
+    "options": [
+      "it replaces all meals",
+      "it stops the need for activity",
+      "it helps the body and mind rest"
+    ],
+    "correct_index": 2,
+    "hint": "Think about feeling refreshed and alert.",
+    "source": "generated"
+  },
+  {
+    "id": 1388,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Which practice supports dental health?",
+    "options": [
+      "brushing regularly with suitable toothpaste",
+      "never cleaning teeth",
+      "using teeth to crack stones"
+    ],
+    "correct_index": 0,
+    "hint": "Teeth need routine cleaning and care.",
+    "source": "generated"
+  },
+  {
+    "id": 1389,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "What is a sensible response if someone offers you an unknown pill?",
+    "options": [
+      "do not take it and tell a trusted adult",
+      "share it with friends",
+      "swallow it to find out"
+    ],
+    "correct_index": 0,
+    "hint": "Medicine should come through responsible adult guidance.",
+    "source": "generated"
+  },
+  {
+    "id": 1390,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Health and food",
+    "question": "Why should stagnant water in unused containers be removed safely?",
+    "options": [
+      "it always becomes milk",
+      "mosquitoes can breed there",
+      "it cannot hold living things"
+    ],
+    "correct_index": 1,
+    "hint": "Think about small insects developing in standing water.",
+    "source": "generated"
+  },
+  {
+    "id": 1391,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Shelter",
+    "question": "Why do houses in rainy places often have sloping roofs?",
+    "options": [
+      "to help rainwater run off",
+      "to stop air moving",
+      "to store all rain above bedrooms"
+    ],
+    "correct_index": 0,
+    "hint": "Think about water flowing downhill.",
+    "source": "generated"
+  },
+  {
+    "id": 1392,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Shelter",
+    "question": "Why do homes need ventilation?",
+    "options": [
+      "to remove the need for windows or doors",
+      "to keep every room sealed forever",
+      "to allow air exchange"
+    ],
+    "correct_index": 2,
+    "hint": "Fresh air should be able to circulate.",
+    "source": "generated"
+  },
+  {
+    "id": 1393,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Shelter",
+    "question": "What is a key purpose of a house foundation?",
+    "options": [
+      "to support the building",
+      "to cook food",
+      "to decorate the curtains"
+    ],
+    "correct_index": 0,
+    "hint": "Think about the part beneath the structure.",
+    "source": "generated"
+  },
+  {
+    "id": 1394,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Shelter",
+    "question": "Which home design can help in places that flood?",
+    "options": [
+      "blocking all drainage",
+      "raising living areas above expected floodwater",
+      "putting every room below ground"
+    ],
+    "correct_index": 1,
+    "hint": "Keep living spaces away from rising water.",
+    "source": "generated"
+  },
+  {
+    "id": 1395,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Clothing",
+    "question": "Why is light, breathable clothing often comfortable in hot weather?",
+    "options": [
+      "it prevents all sweating",
+      "it makes the Sun cold",
+      "it allows air movement and sweat to evaporate"
+    ],
+    "correct_index": 2,
+    "hint": "Think about heat leaving the body.",
+    "source": "generated"
+  },
+  {
+    "id": 1396,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Clothing",
+    "question": "Why are waterproof outer layers useful in rain?",
+    "options": [
+      "they help stop water reaching inner clothes",
+      "they produce heat without limit",
+      "they turn rain into snow"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a barrier against raindrops.",
+    "source": "generated"
+  },
+  {
+    "id": 1397,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "What does recycling mean?",
+    "options": [
+      "burning all rubbish",
+      "processing waste materials into usable materials or products",
+      "dumping every item together"
+    ],
+    "correct_index": 1,
+    "hint": "Think of making materials useful again.",
+    "source": "generated"
+  },
+  {
+    "id": 1398,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "Which is an example of reusing?",
+    "options": [
+      "using an empty clean jar to store buttons",
+      "throwing a jar into a river",
+      "smashing it for fun"
+    ],
+    "correct_index": 0,
+    "hint": "The same object gets another job.",
+    "source": "generated"
+  },
+  {
+    "id": 1399,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "Why should waste be sorted according to local collection rules?",
+    "options": [
+      "different waste types need different handling",
+      "bins change waste into air instantly",
+      "every item is edible"
+    ],
+    "correct_index": 0,
+    "hint": "Sorting helps treatment and recovery.",
+    "source": "generated"
+  },
+  {
+    "id": 1400,
+    "age_group": "8-9",
+    "subject": "EVS/General Awareness",
+    "topic": "Waste",
+    "question": "Why should used batteries be kept out of ordinary play materials?",
+    "options": [
+      "they are safe sweets",
+      "they improve soil automatically",
+      "they can contain harmful substances and need proper disposal"
+    ],
+    "correct_index": 2,
+    "hint": "Ask an adult to use the appropriate collection route.",
+    "source": "generated"
+  }
+]

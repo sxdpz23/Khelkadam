@@ -1,0 +1,748 @@
+[
+  {
+    "id": 1101,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "You place 5 blocks in a box, then another 5. How many blocks?",
+    "options": [
+      "9",
+      "10",
+      "8"
+    ],
+    "correct_index": 1,
+    "hint": "Count the second group after the first.",
+    "source": "generated"
+  },
+  {
+    "id": 1102,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Joining groups",
+    "question": "A box has 4 toys. You add no toys. How many are still in it?",
+    "options": [
+      "5",
+      "0",
+      "4"
+    ],
+    "correct_index": 2,
+    "hint": "Adding nothing leaves the count unchanged.",
+    "source": "generated"
+  },
+  {
+    "id": 1103,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "You have 2 crackers and eat 1. How many remain?",
+    "options": [
+      "0",
+      "1",
+      "2"
+    ],
+    "correct_index": 1,
+    "hint": "Remove one from the group.",
+    "source": "generated"
+  },
+  {
+    "id": 1104,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Four birds sit on a wall. Three fly away. How many stay?",
+    "options": [
+      "3",
+      "2",
+      "1"
+    ],
+    "correct_index": 2,
+    "hint": "Count only the birds still on the wall.",
+    "source": "generated"
+  },
+  {
+    "id": 1105,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "You put 2 of 3 blocks away. How many are left out?",
+    "options": [
+      "3",
+      "2",
+      "1"
+    ],
+    "correct_index": 2,
+    "hint": "Move two aside and count what remains.",
+    "source": "generated"
+  },
+  {
+    "id": 1106,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Seven ducks are on a pond. Three leave. How many remain?",
+    "options": [
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 1,
+    "hint": "Count back once for each duck that leaves.",
+    "source": "generated"
+  },
+  {
+    "id": 1107,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "A plate has 4 pieces of fruit. You eat 2. How many are left?",
+    "options": [
+      "1",
+      "3",
+      "2"
+    ],
+    "correct_index": 2,
+    "hint": "Take two away from four.",
+    "source": "generated"
+  },
+  {
+    "id": 1108,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Five children are playing. One goes home. How many stay?",
+    "options": [
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 1,
+    "hint": "Reduce the group by one.",
+    "source": "generated"
+  },
+  {
+    "id": 1109,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Five pencils are on a desk. Two are put away. How many remain?",
+    "options": [
+      "4",
+      "2",
+      "3"
+    ],
+    "correct_index": 2,
+    "hint": "Count back twice from five.",
+    "source": "generated"
+  },
+  {
+    "id": 1110,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "A box has 5 balls. You take out 3. How many stay inside?",
+    "options": [
+      "2",
+      "1",
+      "3"
+    ],
+    "correct_index": 0,
+    "hint": "Keep track of the balls not taken out.",
+    "source": "generated"
+  },
+  {
+    "id": 1111,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "You have 6 stickers and give away 1. How many are left?",
+    "options": [
+      "4",
+      "6",
+      "5"
+    ],
+    "correct_index": 2,
+    "hint": "Remove one sticker from the count.",
+    "source": "generated"
+  },
+  {
+    "id": 1112,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Eight apples are in a bowl. Three are eaten. How many remain?",
+    "options": [
+      "6",
+      "5",
+      "4"
+    ],
+    "correct_index": 1,
+    "hint": "Count back once for each apple eaten.",
+    "source": "generated"
+  },
+  {
+    "id": 1113,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "You have 6 beads. You use 3. How many are unused?",
+    "options": [
+      "4",
+      "3",
+      "2"
+    ],
+    "correct_index": 1,
+    "hint": "Split off the used group and count the rest.",
+    "source": "generated"
+  },
+  {
+    "id": 1114,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Seven cups are on a tray. One is removed. How many remain?",
+    "options": [
+      "7",
+      "5",
+      "6"
+    ],
+    "correct_index": 2,
+    "hint": "Take one counting step backward.",
+    "source": "generated"
+  },
+  {
+    "id": 1115,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Seven toy cars are parked. Two move away. How many stay?",
+    "options": [
+      "6",
+      "5",
+      "4"
+    ],
+    "correct_index": 1,
+    "hint": "Remove the cars that left.",
+    "source": "generated"
+  },
+  {
+    "id": 1116,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "There are 8 leaves. One blows away. How many are left?",
+    "options": [
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_index": 1,
+    "hint": "Count one less than the starting group.",
+    "source": "generated"
+  },
+  {
+    "id": 1117,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Eight blocks are in a tower. Two are taken off. How many remain?",
+    "options": [
+      "7",
+      "6",
+      "5"
+    ],
+    "correct_index": 1,
+    "hint": "Count back twice.",
+    "source": "generated"
+  },
+  {
+    "id": 1118,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Nine crackers are on a plate. One is eaten. How many remain?",
+    "options": [
+      "9",
+      "8",
+      "7"
+    ],
+    "correct_index": 1,
+    "hint": "One cracker is no longer on the plate.",
+    "source": "generated"
+  },
+  {
+    "id": 1119,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "A box has 10 balls. Three are removed. How many stay?",
+    "options": [
+      "8",
+      "6",
+      "7"
+    ],
+    "correct_index": 2,
+    "hint": "Count back three from ten.",
+    "source": "generated"
+  },
+  {
+    "id": 1120,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Three shells are on a mat. All three are removed. How many remain?",
+    "options": [
+      "3",
+      "1",
+      "0"
+    ],
+    "correct_index": 2,
+    "hint": "None of the original shells stay.",
+    "source": "generated"
+  },
+  {
+    "id": 1121,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Four toys are in a box. None are taken out. How many remain?",
+    "options": [
+      "3",
+      "4",
+      "0"
+    ],
+    "correct_index": 1,
+    "hint": "Taking away nothing does not change the count.",
+    "source": "generated"
+  },
+  {
+    "id": 1122,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Taking away",
+    "question": "Six stars are drawn. Four are rubbed out. How many can you still see?",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_index": 1,
+    "hint": "Count the stars not rubbed out.",
+    "source": "generated"
+  },
+  {
+    "id": 1123,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Share 2 biscuits equally between 2 children. How many does each get?",
+    "options": [
+      "2",
+      "1",
+      "0"
+    ],
+    "correct_index": 1,
+    "hint": "Give one biscuit to each child in turn.",
+    "source": "generated"
+  },
+  {
+    "id": 1124,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Share 4 blocks equally between 2 children. How many each?",
+    "options": [
+      "3",
+      "2",
+      "1"
+    ],
+    "correct_index": 1,
+    "hint": "Make two groups with the same count.",
+    "source": "generated"
+  },
+  {
+    "id": 1125,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Share 6 grapes equally onto 2 plates. How many on each?",
+    "options": [
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 1,
+    "hint": "Place one grape on each plate in turn.",
+    "source": "generated"
+  },
+  {
+    "id": 1126,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Put 6 blocks into 3 equal groups. How many blocks per group?",
+    "options": [
+      "3",
+      "2",
+      "1"
+    ],
+    "correct_index": 1,
+    "hint": "Give each group the same number.",
+    "source": "generated"
+  },
+  {
+    "id": 1127,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Pairing",
+    "question": "Two socks make a pair. How many socks are in 2 pairs?",
+    "options": [
+      "4",
+      "2",
+      "3"
+    ],
+    "correct_index": 0,
+    "hint": "Count two socks for each pair.",
+    "source": "generated"
+  },
+  {
+    "id": 1128,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Pairing",
+    "question": "You have 3 shoes. Can all three make complete pairs with no shoe left?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 0,
+    "hint": "Pair two at a time and look for a leftover.",
+    "source": "generated"
+  },
+  {
+    "id": 1129,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Pairing",
+    "question": "Four gloves make how many pairs of two?",
+    "options": [
+      "3",
+      "1",
+      "2"
+    ],
+    "correct_index": 2,
+    "hint": "Group the gloves two at a time.",
+    "source": "generated"
+  },
+  {
+    "id": 1130,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Two children share a round roti equally. How many equal pieces are needed for one each?",
+    "options": [
+      "3",
+      "2",
+      "1"
+    ],
+    "correct_index": 1,
+    "hint": "Match one equal piece to each child.",
+    "source": "generated"
+  },
+  {
+    "id": 1131,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "A sandwich is cut into two equal pieces. What do we call one piece?",
+    "options": [
+      "a half",
+      "a pair",
+      "a whole"
+    ],
+    "correct_index": 0,
+    "hint": "The whole has been shared into two equal parts.",
+    "source": "generated"
+  },
+  {
+    "id": 1132,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Two equal halves are put together. What do they make?",
+    "options": [
+      "three wholes",
+      "one whole",
+      "nothing"
+    ],
+    "correct_index": 1,
+    "hint": "Join both parts of the original shape.",
+    "source": "generated"
+  },
+  {
+    "id": 1133,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "A chart says cats: ● ●; dogs: ● ● ●. Which animal has more votes?",
+    "options": [
+      "cats",
+      "dogs"
+    ],
+    "correct_index": 1,
+    "hint": "Each dot stands for one vote.",
+    "source": "generated"
+  },
+  {
+    "id": 1134,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "A chart says apples: ★ ★ ★; pears: ★. How many pear votes?",
+    "options": [
+      "2",
+      "3",
+      "1"
+    ],
+    "correct_index": 2,
+    "hint": "Count only the marks on the pear row.",
+    "source": "generated"
+  },
+  {
+    "id": 1135,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "Children choose colours: red 2, blue 4, yellow 1. Which colour is most chosen?",
+    "options": [
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "correct_index": 1,
+    "hint": "Find the largest count.",
+    "source": "generated"
+  },
+  {
+    "id": 1136,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "A toy list shows cars 3, dolls 1, balls 2. Which has the fewest?",
+    "options": [
+      "balls",
+      "cars",
+      "dolls"
+    ],
+    "correct_index": 2,
+    "hint": "Find the smallest count.",
+    "source": "generated"
+  },
+  {
+    "id": 1137,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "A picture chart shows 2 bikes and 2 scooters. Are the counts equal?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "correct_index": 0,
+    "hint": "Compare the numbers beside each name.",
+    "source": "generated"
+  },
+  {
+    "id": 1138,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "A weather chart shows 3 sunny days and 1 rainy day. How many days are recorded?",
+    "options": [
+      "3",
+      "2",
+      "4"
+    ],
+    "correct_index": 2,
+    "hint": "Count both kinds of day.",
+    "source": "generated"
+  },
+  {
+    "id": 1139,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "A tally has four marks: / / / /. How many does it show?",
+    "options": [
+      "5",
+      "3",
+      "4"
+    ],
+    "correct_index": 2,
+    "hint": "Each mark counts once.",
+    "source": "generated"
+  },
+  {
+    "id": 1140,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "A row has 2 red beads and 1 blue bead. How many beads are NOT red?",
+    "options": [
+      "3",
+      "1",
+      "2"
+    ],
+    "correct_index": 1,
+    "hint": "Look only at the other colour.",
+    "source": "generated"
+  },
+  {
+    "id": 1141,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "A chart shows 5 toy cars. Two are red and the rest blue. How many are blue?",
+    "options": [
+      "4",
+      "2",
+      "3"
+    ],
+    "correct_index": 2,
+    "hint": "Remove the red cars from the total.",
+    "source": "generated"
+  },
+  {
+    "id": 1142,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Simple data",
+    "question": "Three children each choose one fruit. How many votes should their chart show in total?",
+    "options": [
+      "3",
+      "2",
+      "4"
+    ],
+    "correct_index": 0,
+    "hint": "Count one vote for each child.",
+    "source": "generated"
+  },
+  {
+    "id": 1143,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Ordinal positions",
+    "question": "In the line A, B, C, D, E, which letter is fourth from the left?",
+    "options": [
+      "C",
+      "E",
+      "D"
+    ],
+    "correct_index": 2,
+    "hint": "Count positions from the beginning.",
+    "source": "generated"
+  },
+  {
+    "id": 1144,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Coins",
+    "question": "A coin is marked ₹5. How many rupees does it show?",
+    "options": [
+      "5",
+      "1",
+      "2"
+    ],
+    "correct_index": 0,
+    "hint": "Read the number beside the rupee sign.",
+    "source": "generated"
+  },
+  {
+    "id": 1145,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Counting parts",
+    "question": "A tricycle has one front wheel and two back wheels. How many wheels in all?",
+    "options": [
+      "4",
+      "3",
+      "2"
+    ],
+    "correct_index": 1,
+    "hint": "Count both the front and back wheels.",
+    "source": "generated"
+  },
+  {
+    "id": 1146,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Shape parts",
+    "question": "How many corners does a square have?",
+    "options": [
+      "3",
+      "5",
+      "4"
+    ],
+    "correct_index": 2,
+    "hint": "Trace its edge and count each turn.",
+    "source": "generated"
+  },
+  {
+    "id": 1147,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Distance",
+    "question": "The slide is 8 steps away. The swing is 3 steps away. Which is closer?",
+    "options": [
+      "the swing",
+      "the slide"
+    ],
+    "correct_index": 0,
+    "hint": "Use fewer steps to find the nearer place.",
+    "source": "generated"
+  },
+  {
+    "id": 1148,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "How many ones are in 58 after making five full tens?",
+    "options": [
+      "8",
+      "5",
+      "3"
+    ],
+    "correct_index": 0,
+    "hint": "Look at the right-hand digit.",
+    "source": "generated"
+  },
+  {
+    "id": 1149,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "In 72, what is the value of the digit 7?",
+    "options": [
+      "7",
+      "2",
+      "70"
+    ],
+    "correct_index": 2,
+    "hint": "Its place tells you how many tens.",
+    "source": "generated"
+  },
+  {
+    "id": 1150,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Place value",
+    "question": "Which number is 6 tens and 4 ones?",
+    "options": [
+      "46",
+      "10",
+      "64"
+    ],
+    "correct_index": 2,
+    "hint": "Write the tens before the ones.",
+    "source": "generated"
+  }
+]

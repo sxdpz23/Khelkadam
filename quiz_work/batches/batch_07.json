@@ -1,0 +1,752 @@
+[
+  {
+    "id": 301,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Senses",
+    "question": "Which sense tells you a drum is loud?",
+    "options": [
+      "smell",
+      "taste",
+      "hearing"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the sound coming from the drum.",
+    "source": "generated"
+  },
+  {
+    "id": 302,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Senses",
+    "question": "How can you notice that a towel feels soft?",
+    "options": [
+      "listen to it",
+      "touch it",
+      "smell it"
+    ],
+    "correct_index": 1,
+    "hint": "Think about the feeling on your fingers.",
+    "source": "generated"
+  },
+  {
+    "id": 303,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Senses",
+    "question": "Which sense helps you choose a red crayon?",
+    "options": [
+      "taste",
+      "sight",
+      "hearing"
+    ],
+    "correct_index": 1,
+    "hint": "You need to notice its colour.",
+    "source": "generated"
+  },
+  {
+    "id": 304,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal says moo?",
+    "options": [
+      "horse",
+      "cow",
+      "sheep"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a large farm animal that gives milk.",
+    "source": "generated"
+  },
+  {
+    "id": 305,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal says neigh?",
+    "options": [
+      "pig",
+      "horse",
+      "duck"
+    ],
+    "correct_index": 1,
+    "hint": "It can carry a rider on its back.",
+    "source": "generated"
+  },
+  {
+    "id": 306,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a shell on its back?",
+    "options": [
+      "rabbit",
+      "turtle",
+      "puppy"
+    ],
+    "correct_index": 1,
+    "hint": "Its hard covering helps protect it.",
+    "source": "generated"
+  },
+  {
+    "id": 307,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has very long ears?",
+    "options": [
+      "rabbit",
+      "cat",
+      "mouse"
+    ],
+    "correct_index": 0,
+    "hint": "Think of an animal that hops.",
+    "source": "generated"
+  },
+  {
+    "id": 308,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has black and white stripes?",
+    "options": [
+      "lion",
+      "zebra",
+      "giraffe"
+    ],
+    "correct_index": 1,
+    "hint": "Its coat has lines rather than spots.",
+    "source": "generated"
+  },
+  {
+    "id": 309,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a very long neck?",
+    "options": [
+      "giraffe",
+      "bear",
+      "tiger"
+    ],
+    "correct_index": 0,
+    "hint": "It can reach leaves high in trees.",
+    "source": "generated"
+  },
+  {
+    "id": 310,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a woolly coat?",
+    "options": [
+      "hen",
+      "sheep",
+      "fish"
+    ],
+    "correct_index": 1,
+    "hint": "Think about an animal whose wool can make a sweater.",
+    "source": "generated"
+  },
+  {
+    "id": 311,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a curly tail and says oink?",
+    "options": [
+      "cow",
+      "pig",
+      "goat"
+    ],
+    "correct_index": 1,
+    "hint": "Imagine the sound at a farm.",
+    "source": "generated"
+  },
+  {
+    "id": 312,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal crawls with no legs?",
+    "options": [
+      "snake",
+      "horse",
+      "cat"
+    ],
+    "correct_index": 0,
+    "hint": "It moves along on its body.",
+    "source": "generated"
+  },
+  {
+    "id": 313,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a mane around its face?",
+    "options": [
+      "zebra",
+      "deer",
+      "lion"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the big cat with long hair around its head.",
+    "source": "generated"
+  },
+  {
+    "id": 314,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which of these is a bird?",
+    "options": [
+      "mouse",
+      "parrot",
+      "lizard"
+    ],
+    "correct_index": 1,
+    "hint": "Look for an animal with feathers.",
+    "source": "generated"
+  },
+  {
+    "id": 315,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which bird often swims in a pond?",
+    "options": [
+      "sparrow",
+      "duck",
+      "hen"
+    ],
+    "correct_index": 1,
+    "hint": "Think of webbed feet paddling in water.",
+    "source": "generated"
+  },
+  {
+    "id": 316,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which tiny animal makes a web?",
+    "options": [
+      "ant",
+      "spider",
+      "snail"
+    ],
+    "correct_index": 1,
+    "hint": "Think of silky threads between leaves.",
+    "source": "generated"
+  },
+  {
+    "id": 317,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal carries its shell as it crawls very slowly?",
+    "options": [
+      "worm",
+      "bee",
+      "snail"
+    ],
+    "correct_index": 2,
+    "hint": "It has a curled shell on its back.",
+    "source": "generated"
+  },
+  {
+    "id": 318,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal changes from a caterpillar into a winged adult?",
+    "options": [
+      "goat",
+      "butterfly",
+      "cat"
+    ],
+    "correct_index": 1,
+    "hint": "Think of colourful wings near flowers.",
+    "source": "generated"
+  },
+  {
+    "id": 319,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has fins?",
+    "options": [
+      "fish",
+      "hen",
+      "rabbit"
+    ],
+    "correct_index": 0,
+    "hint": "It uses them while swimming.",
+    "source": "generated"
+  },
+  {
+    "id": 320,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal can swing from branches using its hands?",
+    "options": [
+      "duck",
+      "monkey",
+      "cow"
+    ],
+    "correct_index": 1,
+    "hint": "Think about climbing high in trees.",
+    "source": "generated"
+  },
+  {
+    "id": 321,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animal care",
+    "question": "What should a thirsty pet have?",
+    "options": [
+      "paint",
+      "clean drinking water",
+      "salty mud"
+    ],
+    "correct_index": 1,
+    "hint": "Think about a safe drink.",
+    "source": "generated"
+  },
+  {
+    "id": 322,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animal care",
+    "question": "How should you touch a pet when an adult says it is safe?",
+    "options": [
+      "by squeezing hard",
+      "by pulling its tail",
+      "gently"
+    ],
+    "correct_index": 2,
+    "hint": "The animal can feel pain too.",
+    "source": "generated"
+  },
+  {
+    "id": 323,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animal care",
+    "question": "A dog you do not know comes near. What is a safe choice?",
+    "options": [
+      "chase it",
+      "grab its ears",
+      "stay calm and ask an adult for help"
+    ],
+    "correct_index": 2,
+    "hint": "Let a trusted adult guide you.",
+    "source": "generated"
+  },
+  {
+    "id": 324,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which part of a tree is usually green?",
+    "options": [
+      "dry bark",
+      "trunk",
+      "leaves"
+    ],
+    "correct_index": 2,
+    "hint": "Look at the tree's leafy branches.",
+    "source": "generated"
+  },
+  {
+    "id": 325,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What grows from a tiny seed in soil?",
+    "options": [
+      "a shoe",
+      "a plant",
+      "a spoon"
+    ],
+    "correct_index": 1,
+    "hint": "Think of watering a seed in a pot.",
+    "source": "generated"
+  },
+  {
+    "id": 326,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which is a part of a flower?",
+    "options": [
+      "petal",
+      "wheel",
+      "handle"
+    ],
+    "correct_index": 0,
+    "hint": "Look at the coloured parts around its centre.",
+    "source": "generated"
+  },
+  {
+    "id": 327,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Where do mangoes grow?",
+    "options": [
+      "on a tree",
+      "inside a stone",
+      "under a chair"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a mango orchard.",
+    "source": "generated"
+  },
+  {
+    "id": 328,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What should you do when looking at flowers in a garden?",
+    "options": [
+      "pull them all out",
+      "stamp on them",
+      "leave them growing"
+    ],
+    "correct_index": 2,
+    "hint": "Others can enjoy them too.",
+    "source": "generated"
+  },
+  {
+    "id": 329,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which is usually tall with a woody trunk?",
+    "options": [
+      "a daisy",
+      "grass",
+      "a tree"
+    ],
+    "correct_index": 2,
+    "hint": "Think of shade from large branches.",
+    "source": "generated"
+  },
+  {
+    "id": 330,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which fruit has a thick orange peel?",
+    "options": [
+      "apple",
+      "orange",
+      "grape"
+    ],
+    "correct_index": 1,
+    "hint": "Its name is also a colour.",
+    "source": "generated"
+  },
+  {
+    "id": 331,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which food is long and orange and grows underground?",
+    "options": [
+      "carrot",
+      "grape",
+      "pea"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a crunchy root vegetable.",
+    "source": "generated"
+  },
+  {
+    "id": 332,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which food is made into chapatis?",
+    "options": [
+      "wheat flour",
+      "tea leaves",
+      "salt alone"
+    ],
+    "correct_index": 0,
+    "hint": "Think about the dough used to roll them.",
+    "source": "generated"
+  },
+  {
+    "id": 333,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which food can you eat with a spoon from a bowl?",
+    "options": [
+      "an unpeeled orange",
+      "soup",
+      "a whole coconut"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a liquid food.",
+    "source": "generated"
+  },
+  {
+    "id": 334,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which fruit is very small and often grows in bunches?",
+    "options": [
+      "grape",
+      "papaya",
+      "watermelon"
+    ],
+    "correct_index": 0,
+    "hint": "Many can fit in one hand.",
+    "source": "generated"
+  },
+  {
+    "id": 335,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which fruit has many black seeds inside its red flesh?",
+    "options": [
+      "watermelon",
+      "banana",
+      "pear"
+    ],
+    "correct_index": 0,
+    "hint": "It is large and often green outside.",
+    "source": "generated"
+  },
+  {
+    "id": 336,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "What should you do to a banana before eating it?",
+    "options": [
+      "remove the peel",
+      "put soap inside",
+      "eat the whole peel"
+    ],
+    "correct_index": 0,
+    "hint": "Think about opening its outside covering.",
+    "source": "generated"
+  },
+  {
+    "id": 337,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Meals",
+    "question": "Which meal do we usually eat after waking in the morning?",
+    "options": [
+      "dinner",
+      "breakfast",
+      "midnight snack"
+    ],
+    "correct_index": 1,
+    "hint": "It is the first meal of the day.",
+    "source": "generated"
+  },
+  {
+    "id": 338,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Meals",
+    "question": "Where is a good place to eat your meal?",
+    "options": [
+      "running on stairs",
+      "lying under a swing",
+      "sitting at a clean table"
+    ],
+    "correct_index": 2,
+    "hint": "Choose a calm, safe eating place.",
+    "source": "generated"
+  },
+  {
+    "id": 339,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Hygiene",
+    "question": "What do you use to brush your teeth?",
+    "options": [
+      "hairbrush",
+      "toothbrush",
+      "shoe brush"
+    ],
+    "correct_index": 1,
+    "hint": "Choose the small brush made for your mouth.",
+    "source": "generated"
+  },
+  {
+    "id": 340,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Hygiene",
+    "question": "What do you use to dry your hands after washing?",
+    "options": [
+      "paintbrush",
+      "muddy cloth",
+      "a clean towel"
+    ],
+    "correct_index": 2,
+    "hint": "Your hands should stay clean.",
+    "source": "generated"
+  },
+  {
+    "id": 341,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Hygiene",
+    "question": "You need to sneeze. Where can you cover it?",
+    "options": [
+      "onto the food",
+      "toward a friend's face",
+      "into a tissue or bent elbow"
+    ],
+    "correct_index": 2,
+    "hint": "Keep the spray away from others.",
+    "source": "generated"
+  },
+  {
+    "id": 342,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Hygiene",
+    "question": "What should you do after using the toilet?",
+    "options": [
+      "wash your hands",
+      "wipe hands on the wall",
+      "touch everyone's food"
+    ],
+    "correct_index": 0,
+    "hint": "Think about keeping your hands clean.",
+    "source": "generated"
+  },
+  {
+    "id": 343,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Hygiene",
+    "question": "Your shirt is muddy. What should you change into?",
+    "options": [
+      "another muddy shirt",
+      "a clean shirt",
+      "a wet paint apron"
+    ],
+    "correct_index": 1,
+    "hint": "Pick clothing that is ready to wear.",
+    "source": "generated"
+  },
+  {
+    "id": 344,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Rest",
+    "question": "What helps your body rest at bedtime?",
+    "options": [
+      "shouting",
+      "sleep",
+      "running around"
+    ],
+    "correct_index": 1,
+    "hint": "Think of closing your eyes in a quiet room.",
+    "source": "generated"
+  },
+  {
+    "id": 345,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Play",
+    "question": "Which is a safe place to play with a ball?",
+    "options": [
+      "a busy road",
+      "a staircase",
+      "an open playground"
+    ],
+    "correct_index": 2,
+    "hint": "Look for space away from traffic.",
+    "source": "generated"
+  },
+  {
+    "id": 346,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "A cup of tea is very hot. What should you do?",
+    "options": [
+      "ask an adult and wait",
+      "grab it quickly",
+      "tip it onto yourself"
+    ],
+    "correct_index": 0,
+    "hint": "Hot drinks can hurt your skin.",
+    "source": "generated"
+  },
+  {
+    "id": 347,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "You find a matchbox. What should you do?",
+    "options": [
+      "put it under your pillow",
+      "tell a trusted adult",
+      "strike a match"
+    ],
+    "correct_index": 1,
+    "hint": "Matches are for adults to handle safely.",
+    "source": "generated"
+  },
+  {
+    "id": 348,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "Which item should a grown-up handle?",
+    "options": [
+      "a picture book",
+      "a sharp kitchen knife",
+      "a soft toy"
+    ],
+    "correct_index": 1,
+    "hint": "Look for the object that can cut.",
+    "source": "generated"
+  },
+  {
+    "id": 349,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "What keeps you safer when riding in a car?",
+    "options": [
+      "standing on the seat",
+      "a suitable child seat or seat belt",
+      "leaning out of the window"
+    ],
+    "correct_index": 1,
+    "hint": "Ask an adult to help fasten it.",
+    "source": "generated"
+  },
+  {
+    "id": 350,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "What should you do before leaving home with someone?",
+    "options": [
+      "follow any stranger",
+      "leave without telling anyone",
+      "check with your parent or carer"
+    ],
+    "correct_index": 2,
+    "hint": "Your trusted adult needs to know.",
+    "source": "generated"
+  }
+]

@@ -1,0 +1,50 @@
+6-7 | Logic
+Repeating patterns | Repeat this group: red, yellow, green. What follows red, yellow, green, red, yellow? | green | red ~ blue | Start the same three-colour group again.
+Repeating patterns | A bead pattern repeats large, large, small. What is bead 6? | small | large | Split the first six beads into two equal groups.
+Repeating patterns | A row repeats star, moon. What is the fourth shape? | moon | star ~ circle | Say the first four shapes in order.
+Repeating patterns | The rule is clap, jump, turn, repeat. What follows turn? | clap | jump ~ turn | Return to the start of the repeating group.
+Growing patterns | The groups have 1 dot, then 3, then 5. Each group gains 2 dots. How many are next? | 7 | 6 ~ 8 | Keep the same increase.
+Shrinking patterns | Start with 12 blocks and remove 3 each turn: 12, 9, 6, __. | 3 | 2 ~ 4 | Apply the same removal one more time.
+Number rules | A machine adds 1 to every number. What comes out when 8 goes in? | 9 | 7 ~ 10 | Follow the rule once.
+Number rules | A machine doubles a number. What comes out for 4? | 8 | 6 ~ 9 | Make two equal copies of the input.
+Letter patterns | Repeat A, B, C. What comes after A, B, C, A? | B | A ~ C | Find the next place in the group of three.
+Letter patterns | The rule skips one letter each time: A, C, E, __. | G | F ~ H | Say the alphabet and leave out alternate letters.
+Sorting by two features | Which item belongs in a box labelled “red AND round”? | a red ball | a blue ball ~ a red square block | Both features must match.
+Sorting by two features | Which toy belongs in “small AND wooden”? | a small wooden block | a large wooden block ~ a small plastic car | Check the size and the material.
+Sorting | A shelf is only for books. Which must be moved off it? | a lunchbox | a storybook ~ a notebook | Look for the item outside the stated group.
+Sorting | Which pair can both hold water without leaking? | a bowl and a bucket | a sieve and a bucket ~ a net and a bowl | Check both objects for holes.
+Sorting | Which group is all living things? | tree, dog, grass | tree, rock, dog ~ grass, chair, cup | Every member must be able to grow as a living thing.
+Odd one out | Which does not belong with the other two shapes? | circle | triangle ~ rectangle | Two have straight sides and corners.
+Odd one out | Which number does not belong in a group of even numbers? | 7 | 4 ~ 10 | Try pairing up each quantity without a leftover.
+Odd one out | Which does not belong in a set of things used for measuring? | pillow | ruler ~ weighing scale | Two tools help find a size or amount.
+Analogies | A spoon is used for eating. A pencil is used for __. | writing | washing ~ cooking | Match an object to its usual job.
+Analogies | A bird has feathers. A fish has __ covering its body in many familiar kinds. | scales | wool ~ petals | Think of the outer covering of a typical fish.
+Analogies | A shoe goes on a foot. A glove goes on a __. | hand | head ~ knee | Match the clothing to the body part.
+Analogies | A teacher works in a school. A baker works in a __. | bakery | airport ~ harbour | Match the worker to the workplace.
+Analogies | Day is to light as night is to __. | dark | loud ~ sweet | Think about the usual outdoor brightness.
+Order | Ria finishes before Dev. Dev finishes before Om. Who finishes first? | Ria | Dev ~ Om | Follow the chain from earliest to latest.
+Order | The green block is below the red block. The red block is below the blue block. Which is highest? | blue block | red block ~ green block | Build the stack in your mind.
+Order | A red ribbon is shorter than a blue one but longer than a yellow one. Which is longest? | blue ribbon | red ribbon ~ yellow ribbon | Place the three lengths in order.
+Position | In the row cat, dog, goat, hen, which animal is third from the left? | goat | dog ~ hen | Count positions from the stated side.
+Position | In the row cup, book, ball, which item is immediately left of the ball? | book | cup | Look at the next place beside the ball.
+Position | Neha stands between Asha and Uma. Who is in the middle? | Neha | Asha ~ Uma | Between gives the middle position.
+Directions | You face the front of a room. You turn right, then turn left by the same amount. Where do you face? | the front again | the back ~ the right wall | The second turn undoes the first.
+Routes | A path goes home → park → library. Which place is visited just before the library? | park | home | Follow the arrows in order.
+Routes | To reach a kite you must go past a tree, then a bench. Which landmark is passed first? | tree | bench | Listen to the order of the directions.
+Deduction | All cups on the top shelf have handles. This cup is on that shelf. Does it have a handle? | yes | no | Apply the rule to the cup's location.
+Deduction | A bag holds either a ball or a doll. It does not hold a doll. What is in it? | a ball | a doll | Remove the choice ruled out by the clue.
+Deduction | There are only red and blue socks in a drawer. A sock is not red. What colour is it? | blue | green ~ yellow | Use the two allowed colours.
+Deduction | Only children with tickets enter a game. Ali has no ticket. Can he enter under this rule? | no | yes | Check whether he meets the entry condition.
+Deduction | No toys are in the yellow box. Is the toy car in that box? | no | yes | The rule applies to every toy.
+Deduction | Pihu has either a pen or a pencil. Her item has an eraser attached. Which listed item fits? | pencil | pen | Match the clue to the usual object.
+Deduction | Three baskets hold apples, oranges and pears. The apple basket is labelled A; the pear basket C. What is in B? | oranges | apples ~ pears | Use each fruit once and eliminate the known baskets.
+Planning | You need to wrap a gift. Which should you do before sticking the paper shut? | place the gift inside the paper | put the finished parcel away ~ deliver it | Make sure the gift is inside before sealing.
+Planning | To mail a letter in an envelope, which step must happen before sealing it? | put the letter inside | post the sealed envelope ~ receive a reply | Think about what would be trapped outside if you sealed too soon.
+Planning | You want to make a sandwich. Which is useful before spreading the filling? | get the bread ready | wash the empty plate after eating ~ finish eating | Follow the task from preparation to completion.
+Evidence | You see wet footprints coming from a puddle. What is most likely? | someone stepped in the puddle | the floor grew feet ~ the puddle is dry | Use the wet marks as a clue.
+Evidence | A plant's soil feels dry. Which observation would help you decide if it needs watering? | checking the soil near its roots | counting books nearby ~ naming the wall colour | Choose evidence connected to the plant's water needs.
+Evidence | A sealed box rattles when shaken gently. What can you know for sure? | something inside makes a sound | it contains exactly five coins ~ it contains a red toy | The sound gives limited information.
+Matching rules | In a game, a star means clap and a circle means tap. What does star, circle mean? | clap, tap | tap, clap ~ clap, clap | Replace each symbol with its action.
+Matching rules | A blue card means take one step back. You draw a blue card. What do you do? | step back once | step forward twice ~ stay still | Follow the card's stated rule.
+Possibilities | A bag has only red balls. Can you pick a blue ball from it? | no | yes | Think about which colours are actually inside.
+Checking claims | A child says, “Every object in this tray is round.” Which object would show the claim is wrong? | a square tile | a round lid ~ a ball | One object that does not fit can disprove every.

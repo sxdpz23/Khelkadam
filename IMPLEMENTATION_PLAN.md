@@ -1,0 +1,17 @@
+# Khelkadam implementation plan
+
+Set `--dart-define=KHELKADAM_DOWNLOAD_URL=https://…` to the public download page for release builds. Share App copies the bundled invitation locally. Builds without a configured URL show a text-only invitation and explain that a link is unavailable.
+
+Each of the three age groups has 500 levels, one question per attempt. Draw from that group's 500-question bank as specified for random play. Gradually shorten timed levels across the full range, ending at 12 seconds.
+
+Retry the same question after a wrong answer or timeout and reshuffle the answer positions. Keep scoring tied to the source option index. Keep both gameplay screens free of scrolling. Fit full question and answer text within the available space and keep large lettered answer buttons near the bottom. Use arrow buttons to page through levels. On reopening an unfinished level, exclude its last question whenever another unreserved question is available. Track every attempt in SQLite, reserve each successfully completed question for that level, and prefer questions that have not been answered on a different level. With 500 questions for 500 levels, use the last unreserved question when there is no alternative.
+
+Generate Hindi and Marathi draft overlays before packaging with `python tool/translate_question_bank.py <local-model-directory>`. Use the official AI4Bharat IndicTrans2 English-to-Indic distilled checkpoint, PyTorch, Transformers, and IndicTransToolkit in a separate Python environment. Drafts go into `quiz_work/translation_drafts`. Review age suitability, arithmetic, spelling puzzles, and whether translated choices remain distinct and preserve the correct answer before bundling an overlay. The Flutter app only reads bundled JSON.
+
+Design direction: warm cream and dark teal, with sunny yellow, mint, peach and sky blue on large, readable game controls. Use short ease-in/ease-out transitions for menus, question changes and hints. Keep motion tied to player actions and respect the device’s reduced-motion setting. Pair answer colors with check or cross icons.
+
+1. Bootstrap Flutter for Android and iOS. Bundle `assets/quiz_1500.json` unchanged as the quiz source. Validate IDs, age groups, option counts and zero-based answer indices. Use the supplied two to four choices without adding or removing options.
+2. Build localized onboarding, Home and the level selector. Add **Change Language** to the Home menu with English, हिन्दी and मराठी. Persist the selection and share progress across languages. Bundle Fredoka and Nunito for English, and Baloo 2 and Noto Sans Devanagari for Hindi and Marathi. Check Devanagari shaping and text scaling on both platforms.
+3. Build the quiz using local random selection, timed and untimed levels, hints, feedback sounds and progression. The supplied bank contains English only. Add reviewed offline translation overlays keyed by question ID, preserving option order. Until overlays are complete, use the English question, hint and options together when a translation is missing. Require full translation coverage for the multilingual release.
+4. Add Drift/SQLite persistence, Riverpod screen state, badges and parent reports. Store the parent PIN in platform secure storage and put the timer setting in the parent area.
+5. Add the bundled privacy policy and copyable invitation. Verify clean installs in airplane mode on Android and iOS, including language changes, gameplay, analytics and relaunch. All runtime assets must be bundled and all personal data stays on the device.

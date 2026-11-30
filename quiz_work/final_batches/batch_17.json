@@ -1,0 +1,765 @@
+[
+  {
+    "id": 801,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Question words",
+    "question": "__ is your name?",
+    "options": [
+      "When",
+      "Where",
+      "What"
+    ],
+    "correct_index": 2,
+    "hint": "Ask for a piece of information, not a place or time.",
+    "source": "generated"
+  },
+  {
+    "id": 802,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Question words",
+    "question": "__ do you live?",
+    "options": [
+      "Who",
+      "Why",
+      "Where"
+    ],
+    "correct_index": 2,
+    "hint": "You are asking about a place.",
+    "source": "generated"
+  },
+  {
+    "id": 803,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Question words",
+    "question": "__ is knocking at the door?",
+    "options": [
+      "When",
+      "How many",
+      "Who"
+    ],
+    "correct_index": 2,
+    "hint": "Ask about a person.",
+    "source": "generated"
+  },
+  {
+    "id": 804,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Question words",
+    "question": "__ apples are in the bowl?",
+    "options": [
+      "Who",
+      "How many",
+      "Where"
+    ],
+    "correct_index": 1,
+    "hint": "You want a number.",
+    "source": "generated"
+  },
+  {
+    "id": 805,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Renu lent her blue pencil to Kabir. Who borrowed it?",
+    "options": [
+      "both lent it",
+      "Renu",
+      "Kabir"
+    ],
+    "correct_index": 2,
+    "hint": "Look for the person who received the pencil.",
+    "source": "generated"
+  },
+  {
+    "id": 806,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "The bus arrived after the rain stopped. What happened first?",
+    "options": [
+      "the bus arrived",
+      "the rain stopped"
+    ],
+    "correct_index": 1,
+    "hint": "After tells you the order.",
+    "source": "generated"
+  },
+  {
+    "id": 807,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Neel packed a towel and went swimming. Why did he need the towel?",
+    "options": [
+      "to feed a fish",
+      "to draw a map",
+      "to dry himself"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what happens when you leave a pool.",
+    "source": "generated"
+  },
+  {
+    "id": 808,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“Keep off the grass” is written on a sign. Where should you walk?",
+    "options": [
+      "through the flowerbed",
+      "on the path",
+      "on the grass"
+    ],
+    "correct_index": 1,
+    "hint": "The sign asks you to avoid one place.",
+    "source": "generated"
+  },
+  {
+    "id": 809,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Sita put a bookmark on page 12. What will it help her do?",
+    "options": [
+      "find her place again",
+      "change the story",
+      "erase the words"
+    ],
+    "correct_index": 0,
+    "hint": "A bookmark stays where you stopped reading.",
+    "source": "generated"
+  },
+  {
+    "id": 810,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "The shop is closed on Sunday. Can Rohan shop there that day?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 0,
+    "hint": "Use the information about the shop's opening days.",
+    "source": "generated"
+  },
+  {
+    "id": 811,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A pot fell, but it did not break. What happened to the pot?",
+    "options": [
+      "it broke into pieces",
+      "it stayed in one piece",
+      "it disappeared"
+    ],
+    "correct_index": 1,
+    "hint": "Pay attention to the word not.",
+    "source": "generated"
+  },
+  {
+    "id": 812,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“Please return the book tomorrow.” When should it be returned?",
+    "options": [
+      "the next day",
+      "last week",
+      "yesterday"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the day after today.",
+    "source": "generated"
+  },
+  {
+    "id": 813,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Tara forgot her lunch. Her friend shared some food. What did the friend do?",
+    "options": [
+      "left Tara hungry",
+      "hid the lunch",
+      "helped Tara"
+    ],
+    "correct_index": 2,
+    "hint": "Think about the effect of sharing.",
+    "source": "generated"
+  },
+  {
+    "id": 814,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "The kite was stuck in a tall tree. Why did Ravi call an adult?",
+    "options": [
+      "he wanted to hide it",
+      "he needed safe help reaching it",
+      "the kite was on the floor"
+    ],
+    "correct_index": 1,
+    "hint": "Notice how high the kite was.",
+    "source": "generated"
+  },
+  {
+    "id": 815,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "You did not hear the teacher clearly. What can you say?",
+    "options": [
+      "I heard every word.",
+      "Never speak again.",
+      "Please say that again."
+    ],
+    "correct_index": 2,
+    "hint": "Ask politely for the words to be repeated.",
+    "source": "generated"
+  },
+  {
+    "id": 816,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "Which words politely ask to enter a room?",
+    "options": [
+      "May I come in?",
+      "I will break the door.",
+      "Move out now!"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a request rather than a command.",
+    "source": "generated"
+  },
+  {
+    "id": 817,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "A friend wins a race. What can you say?",
+    "options": [
+      "Stop trying!",
+      "Well done!",
+      "Go away!"
+    ],
+    "correct_index": 1,
+    "hint": "Choose words that celebrate effort and success.",
+    "source": "generated"
+  },
+  {
+    "id": 818,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "Which message invites a friend?",
+    "options": [
+      "I lost my cap.",
+      "Please come to my party.",
+      "The party is over."
+    ],
+    "correct_index": 1,
+    "hint": "An invitation asks someone to join an event.",
+    "source": "generated"
+  },
+  {
+    "id": 819,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "What does “Take turns” ask you to do?",
+    "options": [
+      "keep every turn",
+      "let each person have a go",
+      "leave at once"
+    ],
+    "correct_index": 1,
+    "hint": "Everyone should get a chance.",
+    "source": "generated"
+  },
+  {
+    "id": 820,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Story sequence",
+    "question": "A story says “First we packed, then we travelled.” What happened second?",
+    "options": [
+      "we packed",
+      "we travelled"
+    ],
+    "correct_index": 1,
+    "hint": "The word then introduces the next event.",
+    "source": "generated"
+  },
+  {
+    "id": 821,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Body and senses",
+    "question": "Which body part helps you see a rainbow?",
+    "options": [
+      "nose",
+      "tongue",
+      "eyes",
+      "ears"
+    ],
+    "correct_index": 2,
+    "hint": "You use them to look at colours.",
+    "source": "generated"
+  },
+  {
+    "id": 822,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Health",
+    "question": "When should you wash your hands?",
+    "options": [
+      "never",
+      "before eating",
+      "only on Sundays",
+      "only after sleeping"
+    ],
+    "correct_index": 1,
+    "hint": "Think about keeping food clean.",
+    "source": "generated"
+  },
+  {
+    "id": 823,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which part of a plant usually grows under the soil?",
+    "options": [
+      "fruit",
+      "leaf",
+      "flower",
+      "root"
+    ],
+    "correct_index": 3,
+    "hint": "It takes in water from the ground.",
+    "source": "generated"
+  },
+  {
+    "id": 824,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal gives birth to live young?",
+    "options": [
+      "butterfly",
+      "hen",
+      "frog",
+      "cow"
+    ],
+    "correct_index": 3,
+    "hint": "Think of the farm animal that feeds its calf milk.",
+    "source": "generated"
+  },
+  {
+    "id": 825,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "Which clothes help keep you warm in winter?",
+    "options": [
+      "swimsuit",
+      "thin scarf only",
+      "raincoat only",
+      "woollen sweater"
+    ],
+    "correct_index": 3,
+    "hint": "Choose something made for cold weather.",
+    "source": "generated"
+  },
+  {
+    "id": 826,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community helpers",
+    "question": "Who helps put out a fire?",
+    "options": [
+      "tailor",
+      "firefighter",
+      "painter",
+      "baker"
+    ],
+    "correct_index": 1,
+    "hint": "This person may arrive in a fire engine.",
+    "source": "generated"
+  },
+  {
+    "id": 827,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "Before crossing a busy road, what should a child do?",
+    "options": [
+      "play on the road",
+      "stop with a trusted adult and check traffic",
+      "run without looking",
+      "close their eyes"
+    ],
+    "correct_index": 1,
+    "hint": "A grown-up can help you choose a safe place and time.",
+    "source": "generated"
+  },
+  {
+    "id": 828,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "How can you save water while brushing?",
+    "options": [
+      "play with the tap",
+      "fill the sink to the top",
+      "turn off the tap",
+      "leave the tap running"
+    ],
+    "correct_index": 2,
+    "hint": "Use water only when you need it.",
+    "source": "generated"
+  },
+  {
+    "id": 829,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which food comes from a plant?",
+    "options": [
+      "curd",
+      "egg",
+      "lentils",
+      "milk"
+    ],
+    "correct_index": 2,
+    "hint": "Think about seeds that are cooked as dal.",
+    "source": "generated"
+  },
+  {
+    "id": 830,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Homes",
+    "question": "Which room is usually used for cooking?",
+    "options": [
+      "balcony",
+      "bedroom",
+      "bathroom",
+      "kitchen"
+    ],
+    "correct_index": 3,
+    "hint": "Think of where a stove is kept.",
+    "source": "generated"
+  },
+  {
+    "id": 831,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Why should we handle a rose stem carefully?",
+    "options": [
+      "it has sharp glass inside",
+      "it is always boiling hot",
+      "it may have sharp prickles"
+    ],
+    "correct_index": 2,
+    "hint": "Look closely at the stem before touching it.",
+    "source": "generated"
+  },
+  {
+    "id": 832,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal lives in water?",
+    "options": [
+      "fish",
+      "camel",
+      "monkey",
+      "goat"
+    ],
+    "correct_index": 0,
+    "hint": "It swims using fins.",
+    "source": "generated"
+  },
+  {
+    "id": 833,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Senses",
+    "question": "Which parts close quickly to protect your eyes when dust comes near?",
+    "options": [
+      "heels",
+      "elbows",
+      "kneecaps",
+      "eyelids"
+    ],
+    "correct_index": 3,
+    "hint": "Think about what moves when you blink.",
+    "source": "generated"
+  },
+  {
+    "id": 834,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "What should you do if you are lost in a crowded place?",
+    "options": [
+      "hide in traffic",
+      "ask a trusted adult or uniformed helper for help",
+      "run across the road",
+      "go away with a stranger"
+    ],
+    "correct_index": 1,
+    "hint": "Look for someone who can help you contact your family.",
+    "source": "generated"
+  },
+  {
+    "id": 835,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Who is your mother’s mother?",
+    "options": [
+      "aunt",
+      "grandmother",
+      "sister",
+      "daughter"
+    ],
+    "correct_index": 1,
+    "hint": "She is one of your grandparents.",
+    "source": "generated"
+  },
+  {
+    "id": 836,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Where should a banana peel go?",
+    "options": [
+      "a suitable food-waste bin",
+      "the middle of the road",
+      "a classroom desk",
+      "a river"
+    ],
+    "correct_index": 0,
+    "hint": "Put waste in an appropriate bin.",
+    "source": "generated"
+  },
+  {
+    "id": 837,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Clothing",
+    "question": "Why should wet clothes be dried before storing them in a cupboard?",
+    "options": [
+      "damp clothes can develop an unpleasant smell and mould",
+      "cupboards need wet clothes to grow",
+      "water makes clothes turn to metal"
+    ],
+    "correct_index": 0,
+    "hint": "Stored clothes should be clean and dry.",
+    "source": "generated"
+  },
+  {
+    "id": 838,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which transport can carry people across a river where there is no bridge?",
+    "options": [
+      "train on ordinary land tracks",
+      "ferry",
+      "bicycle without a bridge"
+    ],
+    "correct_index": 1,
+    "hint": "Choose transport designed to float on water.",
+    "source": "generated"
+  },
+  {
+    "id": 839,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which drink is best for quenching thirst during the day?",
+    "options": [
+      "clean water",
+      "paint",
+      "ink",
+      "soapy water"
+    ],
+    "correct_index": 0,
+    "hint": "Choose something safe to drink.",
+    "source": "generated"
+  },
+  {
+    "id": 840,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Day and night",
+    "question": "Why might an adult choose to walk a short distance instead of driving?",
+    "options": [
+      "walking creates more car smoke",
+      "walking uses no vehicle fuel and provides activity",
+      "cars cannot travel short distances"
+    ],
+    "correct_index": 1,
+    "hint": "Think about movement and pollution.",
+    "source": "generated"
+  },
+  {
+    "id": 841,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which part of a plant carries water from roots toward leaves?",
+    "options": [
+      "stem",
+      "seed",
+      "petal"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the plant's supporting stalk.",
+    "source": "generated"
+  },
+  {
+    "id": 842,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What may a flower develop into after pollination?",
+    "options": [
+      "stone",
+      "fruit",
+      "feather"
+    ],
+    "correct_index": 1,
+    "hint": "Think about where seeds are found in many plants.",
+    "source": "generated"
+  },
+  {
+    "id": 843,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which seed do we commonly cook and eat as dal?",
+    "options": [
+      "lentil",
+      "mango seed",
+      "neem seed"
+    ],
+    "correct_index": 0,
+    "hint": "Think of small pulses sold for cooking.",
+    "source": "generated"
+  },
+  {
+    "id": 844,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which plant has a thick, fleshy stem suited to dry places?",
+    "options": [
+      "lotus",
+      "rice plant",
+      "cactus"
+    ],
+    "correct_index": 2,
+    "hint": "It stores water in its stem.",
+    "source": "generated"
+  },
+  {
+    "id": 845,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which plant commonly grows in water?",
+    "options": [
+      "cactus",
+      "lotus",
+      "neem"
+    ],
+    "correct_index": 1,
+    "hint": "Picture a pond with broad floating leaves.",
+    "source": "generated"
+  },
+  {
+    "id": 846,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Why should a small potted plant not be kept in a dark cupboard for weeks?",
+    "options": [
+      "it needs clothes",
+      "it needs a television",
+      "it needs light to grow well"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what green plants use from the Sun.",
+    "source": "generated"
+  },
+  {
+    "id": 847,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which is a climber that needs support as it grows?",
+    "options": [
+      "pea plant",
+      "banyan tree",
+      "coconut tree"
+    ],
+    "correct_index": 0,
+    "hint": "Think of slender stems that hold onto a support.",
+    "source": "generated"
+  },
+  {
+    "id": 848,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which vegetable is a leaf that we eat?",
+    "options": [
+      "carrot",
+      "spinach",
+      "potato"
+    ],
+    "correct_index": 1,
+    "hint": "Look for the leafy part rather than a root or underground stem.",
+    "source": "generated"
+  },
+  {
+    "id": 849,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "Which food is an underground stem?",
+    "options": [
+      "spinach leaf",
+      "apple",
+      "potato"
+    ],
+    "correct_index": 2,
+    "hint": "Its eyes can grow into new shoots.",
+    "source": "generated"
+  },
+  {
+    "id": 850,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal eats mainly grass and other plants?",
+    "options": [
+      "goat",
+      "eagle",
+      "tiger"
+    ],
+    "correct_index": 0,
+    "hint": "Think of an animal grazing in a field.",
+    "source": "generated"
+  }
+]

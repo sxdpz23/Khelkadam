@@ -1,0 +1,747 @@
+[
+  {
+    "id": 601,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "The child sat __ her two friends.",
+    "options": [
+      "among many",
+      "across",
+      "between"
+    ],
+    "correct_index": 2,
+    "hint": "There is one friend on each side.",
+    "source": "generated"
+  },
+  {
+    "id": 602,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "We walked __ the bridge to the other bank.",
+    "options": [
+      "inside",
+      "across",
+      "beneath"
+    ],
+    "correct_index": 1,
+    "hint": "Think of moving from one side to the other.",
+    "source": "generated"
+  },
+  {
+    "id": 603,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Conjunctions",
+    "question": "Join: “I wanted to play. It was raining.” Which word shows the contrast?",
+    "options": [
+      "and",
+      "because",
+      "but"
+    ],
+    "correct_index": 2,
+    "hint": "The second idea prevents the first plan.",
+    "source": "generated"
+  },
+  {
+    "id": 604,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Conjunctions",
+    "question": "Complete: We stayed indoors __ it was stormy.",
+    "options": [
+      "because",
+      "but",
+      "or"
+    ],
+    "correct_index": 0,
+    "hint": "The missing word introduces a reason.",
+    "source": "generated"
+  },
+  {
+    "id": 605,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Conjunctions",
+    "question": "Complete: You may choose tea __ milk, but not both.",
+    "options": [
+      "and",
+      "or",
+      "because"
+    ],
+    "correct_index": 1,
+    "hint": "The sentence offers a choice.",
+    "source": "generated"
+  },
+  {
+    "id": 606,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Conjunctions",
+    "question": "Which word joins two similar actions: “We sang __ danced”?",
+    "options": [
+      "and",
+      "but",
+      "because"
+    ],
+    "correct_index": 0,
+    "hint": "Both actions happened together in the list.",
+    "source": "generated"
+  },
+  {
+    "id": 607,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Conjunctions",
+    "question": "Complete: I finished my work, __ I could play.",
+    "options": [
+      "so",
+      "or",
+      "because"
+    ],
+    "correct_index": 0,
+    "hint": "The second part is a result of the first.",
+    "source": "generated"
+  },
+  {
+    "id": 608,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which sentence uses a comma in a list correctly?",
+    "options": [
+      "I, bought rice dal and oil.",
+      "I bought, rice dal and oil.",
+      "I bought rice, dal and oil."
+    ],
+    "correct_index": 2,
+    "hint": "Separate the items rather than the subject and verb.",
+    "source": "generated"
+  },
+  {
+    "id": 609,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which mark best ends “What a beautiful rainbow”?",
+    "options": [
+      "!",
+      ",",
+      "?"
+    ],
+    "correct_index": 0,
+    "hint": "The sentence expresses strong feeling rather than asking something.",
+    "source": "generated"
+  },
+  {
+    "id": 610,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which shows someone's exact spoken words?",
+    "options": [
+      "Please wait said Asha.",
+      "Please, wait said Asha?",
+      "“Please wait,” said Asha."
+    ],
+    "correct_index": 2,
+    "hint": "Look for quotation marks around the speech.",
+    "source": "generated"
+  },
+  {
+    "id": 611,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which sentence uses a capital for a day correctly?",
+    "options": [
+      "We meet on Friday.",
+      "We meet on friday.",
+      "We Meet On friday."
+    ],
+    "correct_index": 0,
+    "hint": "Days of the week begin with capital letters.",
+    "source": "generated"
+  },
+  {
+    "id": 612,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which sentence has correct ending punctuation?",
+    "options": [
+      "Where did you put my bag.",
+      "Where did you put my bag,",
+      "Where did you put my bag?"
+    ],
+    "correct_index": 2,
+    "hint": "The speaker is asking for information.",
+    "source": "generated"
+  },
+  {
+    "id": 613,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Contractions",
+    "question": "What does don't mean?",
+    "options": [
+      "do not",
+      "does not",
+      "did not"
+    ],
+    "correct_index": 0,
+    "hint": "Expand the shortened form.",
+    "source": "generated"
+  },
+  {
+    "id": 614,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Contractions",
+    "question": "Which is the contraction of I am?",
+    "options": [
+      "Ive",
+      "Ill",
+      "I'm"
+    ],
+    "correct_index": 2,
+    "hint": "The apostrophe takes the place of a missing letter.",
+    "source": "generated"
+  },
+  {
+    "id": 615,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Contractions",
+    "question": "What does we're mean?",
+    "options": [
+      "we were",
+      "we will",
+      "we are"
+    ],
+    "correct_index": 2,
+    "hint": "Read the shortened form aloud.",
+    "source": "generated"
+  },
+  {
+    "id": 616,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Contractions",
+    "question": "Choose the correct word: __ going to rain.",
+    "options": [
+      "Its",
+      "It's"
+    ],
+    "correct_index": 1,
+    "hint": "Expand the choice to it is and test the sentence.",
+    "source": "generated"
+  },
+  {
+    "id": 617,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Word meanings",
+    "question": "Which word means courageous?",
+    "options": [
+      "brave",
+      "careless",
+      "sleepy"
+    ],
+    "correct_index": 0,
+    "hint": "Think of facing difficulty despite fear.",
+    "source": "generated"
+  },
+  {
+    "id": 618,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Word meanings",
+    "question": "What does observe mean?",
+    "options": [
+      "throw away",
+      "look at carefully",
+      "forget immediately"
+    ],
+    "correct_index": 1,
+    "hint": "Scientists do this to notice details.",
+    "source": "generated"
+  },
+  {
+    "id": 619,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Word meanings",
+    "question": "Which word means a trip from one place to another?",
+    "options": [
+      "cupboard",
+      "journey",
+      "whisper"
+    ],
+    "correct_index": 1,
+    "hint": "Think of travelling somewhere.",
+    "source": "generated"
+  },
+  {
+    "id": 620,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Word meanings",
+    "question": "In “Please protect the sapling,” protect means __.",
+    "options": [
+      "ignore",
+      "pull out",
+      "keep safe"
+    ],
+    "correct_index": 2,
+    "hint": "Think of helping the young plant survive.",
+    "source": "generated"
+  },
+  {
+    "id": 621,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Word meanings",
+    "question": "A person who is honest usually __.",
+    "options": [
+      "tells the truth",
+      "hides every fact",
+      "invents excuses"
+    ],
+    "correct_index": 0,
+    "hint": "Think about being trustworthy.",
+    "source": "generated"
+  },
+  {
+    "id": 622,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Synonyms",
+    "question": "Which word is closest in meaning to silent?",
+    "options": [
+      "quiet",
+      "bright",
+      "narrow"
+    ],
+    "correct_index": 0,
+    "hint": "Think about the absence of sound.",
+    "source": "generated"
+  },
+  {
+    "id": 623,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Synonyms",
+    "question": "Which word can replace begin without changing the meaning?",
+    "options": [
+      "start",
+      "finish",
+      "stop"
+    ],
+    "correct_index": 0,
+    "hint": "Both refer to the first part of an action.",
+    "source": "generated"
+  },
+  {
+    "id": 624,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Synonyms",
+    "question": "Which word means almost the same as repair?",
+    "options": [
+      "break",
+      "lose",
+      "mend"
+    ],
+    "correct_index": 2,
+    "hint": "Think about fixing a damaged object.",
+    "source": "generated"
+  },
+  {
+    "id": 625,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Synonyms",
+    "question": "Which word means almost the same as beautiful?",
+    "options": [
+      "weak",
+      "untidy",
+      "lovely"
+    ],
+    "correct_index": 2,
+    "hint": "Choose another positive word for appearance.",
+    "source": "generated"
+  },
+  {
+    "id": 626,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Antonyms",
+    "question": "What is the opposite of ancient?",
+    "options": [
+      "old",
+      "early",
+      "modern"
+    ],
+    "correct_index": 2,
+    "hint": "Think of something belonging to recent times.",
+    "source": "generated"
+  },
+  {
+    "id": 627,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Antonyms",
+    "question": "Choose the opposite of generous.",
+    "options": [
+      "helpful",
+      "kind",
+      "selfish"
+    ],
+    "correct_index": 2,
+    "hint": "Think of someone unwilling to share.",
+    "source": "generated"
+  },
+  {
+    "id": 628,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Antonyms",
+    "question": "What is the opposite of arrive?",
+    "options": [
+      "enter",
+      "reach",
+      "depart"
+    ],
+    "correct_index": 2,
+    "hint": "Think of leaving a place.",
+    "source": "generated"
+  },
+  {
+    "id": 629,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Antonyms",
+    "question": "Which word is the opposite of include?",
+    "options": [
+      "add",
+      "exclude",
+      "invite"
+    ],
+    "correct_index": 1,
+    "hint": "Think of leaving something out.",
+    "source": "generated"
+  },
+  {
+    "id": 630,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Prefixes",
+    "question": "What does unhappy mean?",
+    "options": [
+      "very happy",
+      "happy again",
+      "not happy"
+    ],
+    "correct_index": 2,
+    "hint": "The prefix un- often changes a word to its opposite.",
+    "source": "generated"
+  },
+  {
+    "id": 631,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Prefixes",
+    "question": "What does reread mean?",
+    "options": [
+      "never read",
+      "read incorrectly",
+      "read again"
+    ],
+    "correct_index": 2,
+    "hint": "The prefix re- tells you to repeat an action.",
+    "source": "generated"
+  },
+  {
+    "id": 632,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Suffixes",
+    "question": "Which word adds -er to run to name a person?",
+    "options": [
+      "runner",
+      "runless",
+      "runful"
+    ],
+    "correct_index": 0,
+    "hint": "The final consonant doubles before this suffix.",
+    "source": "generated"
+  },
+  {
+    "id": 633,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Suffixes",
+    "question": "What does careless mean?",
+    "options": [
+      "full of care",
+      "without enough care",
+      "caring again"
+    ],
+    "correct_index": 1,
+    "hint": "The ending -less means without.",
+    "source": "generated"
+  },
+  {
+    "id": 634,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Compound words",
+    "question": "Which word combines rain and bow?",
+    "options": [
+      "rainfall",
+      "raincoat",
+      "rainbow"
+    ],
+    "correct_index": 2,
+    "hint": "Keep both given words when joining them.",
+    "source": "generated"
+  },
+  {
+    "id": 635,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Compound words",
+    "question": "Which compound word names a place to play?",
+    "options": [
+      "playmate",
+      "playtime",
+      "playground"
+    ],
+    "correct_index": 2,
+    "hint": "The second part should name a place or surface.",
+    "source": "generated"
+  },
+  {
+    "id": 636,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Homophones",
+    "question": "Complete: I can __ the birds singing.",
+    "options": [
+      "hear",
+      "here"
+    ],
+    "correct_index": 0,
+    "hint": "One spelling is about sound; the other is about place.",
+    "source": "generated"
+  },
+  {
+    "id": 637,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Homophones",
+    "question": "Complete: Please put the books over __.",
+    "options": [
+      "there",
+      "their"
+    ],
+    "correct_index": 0,
+    "hint": "The sentence points to a place, not an owner.",
+    "source": "generated"
+  },
+  {
+    "id": 638,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Homophones",
+    "question": "Complete: The sun is bright, and the sky is __.",
+    "options": [
+      "blue",
+      "blew"
+    ],
+    "correct_index": 0,
+    "hint": "Choose the colour, not a past-tense verb.",
+    "source": "generated"
+  },
+  {
+    "id": 639,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Alphabetical order",
+    "question": "Which word comes first alphabetically: bat, bag, barn?",
+    "options": [
+      "bat",
+      "bag",
+      "barn"
+    ],
+    "correct_index": 1,
+    "hint": "The first two letters match; compare the next letter.",
+    "source": "generated"
+  },
+  {
+    "id": 640,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Alphabetical order",
+    "question": "Which list is in dictionary order?",
+    "options": [
+      "cap, car, cat",
+      "car, cat, cap",
+      "cat, cap, car"
+    ],
+    "correct_index": 0,
+    "hint": "Compare the third letters because the first two are the same.",
+    "source": "generated"
+  },
+  {
+    "id": 641,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Dictionary skills",
+    "question": "A dictionary entry can help you find a word's __.",
+    "options": [
+      "price in rupees",
+      "meaning",
+      "weight in grams"
+    ],
+    "correct_index": 1,
+    "hint": "Think of what you need when a word is unfamiliar.",
+    "source": "generated"
+  },
+  {
+    "id": 642,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Sentence types",
+    "question": "Which sentence is a statement?",
+    "options": [
+      "The Moon looks bright tonight.",
+      "Please look at the Moon.",
+      "Is the Moon bright?"
+    ],
+    "correct_index": 0,
+    "hint": "A statement tells something.",
+    "source": "generated"
+  },
+  {
+    "id": 643,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Sentence types",
+    "question": "Which sentence is a request rather than an order?",
+    "options": [
+      "Could you close the window, please?",
+      "Close the window now!",
+      "The window is closed."
+    ],
+    "correct_index": 0,
+    "hint": "Look for polite words asking someone to act.",
+    "source": "generated"
+  },
+  {
+    "id": 644,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Sentence structure",
+    "question": "In “The little dog chased a ball,” who did the chasing?",
+    "options": [
+      "the little dog",
+      "a ball",
+      "the reader"
+    ],
+    "correct_index": 0,
+    "hint": "Find the subject of the action.",
+    "source": "generated"
+  },
+  {
+    "id": 645,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Sentence structure",
+    "question": "In “Mira watered the plants,” what received the action?",
+    "options": [
+      "the plants",
+      "Mira",
+      "yesterday"
+    ],
+    "correct_index": 0,
+    "hint": "Ask what Mira watered.",
+    "source": "generated"
+  },
+  {
+    "id": 646,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Ravi packed two sandwiches, but gave one to a friend. Which describes Ravi's action?",
+    "options": [
+      "sharing",
+      "hiding"
+    ],
+    "correct_index": 0,
+    "hint": "Think about giving part of what you have to someone else.",
+    "source": "generated"
+  },
+  {
+    "id": 647,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A notice says “Library closes at 5 p.m.” When should you arrive to borrow a book?",
+    "options": [
+      "before 5 p.m.",
+      "at 7 p.m.",
+      "at 6 p.m."
+    ],
+    "correct_index": 0,
+    "hint": "You need time while the library is still open.",
+    "source": "generated"
+  },
+  {
+    "id": 648,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Aditi watered a plant each morning. When she went away, her brother did it. What job did he take over?",
+    "options": [
+      "painting its pot",
+      "watering the plant",
+      "selling its leaves"
+    ],
+    "correct_index": 1,
+    "hint": "Find the action Aditi had been doing.",
+    "source": "generated"
+  },
+  {
+    "id": 649,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“Although the path was steep, the hikers continued.” What did the hikers do?",
+    "options": [
+      "turned back at once",
+      "stopped forever",
+      "kept walking"
+    ],
+    "correct_index": 2,
+    "hint": "Although shows a difficulty that did not stop them.",
+    "source": "generated"
+  },
+  {
+    "id": 650,
+    "age_group": "8-9",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Sana found a wallet and handed it to the school office. Which quality did she show?",
+    "options": [
+      "honesty",
+      "greed",
+      "carelessness"
+    ],
+    "correct_index": 0,
+    "hint": "She tried to help return something that was not hers.",
+    "source": "generated"
+  }
+]

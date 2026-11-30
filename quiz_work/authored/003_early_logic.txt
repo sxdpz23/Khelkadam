@@ -1,0 +1,61 @@
+3-5 | Logic
+Matching | Which belongs with a toothbrush? | toothpaste | shoe polish ~ paint | Think of things used together to clean teeth.
+Matching | Which belongs with a padlock? | key | sock ~ leaf | One opens the other.
+Matching | Which goes with a paintbrush? | paint | rice ~ soap | Think about making a picture.
+Matching | Which goes with a cup at teatime? | saucer | shoe ~ pillow | It can sit underneath the cup.
+Matching | Which belongs with a cricket bat? | cricket ball | hair ribbon ~ spoon | Think of the game played with a bat.
+Matching | Which goes with a pillow? | bed | bicycle ~ sink | Think about bedtime.
+Matching | Which belongs with a pencil? | paper | soup ~ a puddle | Think of where you make marks.
+Matching | Which goes with a flowerpot? | a plant | a slipper ~ a sock | Think of what grows in soil.
+Sorting | Which group can all be worn? | cap, shirt, socks | cap, plate, cup ~ shirt, book, ball | Check every item, not just the first.
+Sorting | Which pair belongs in a toy box? | doll and blocks | soap and towel ~ pan and spoon | Find two playthings.
+Sorting | Which one belongs with spoon and bowl? | plate | sock ~ kite | Think about things used at a meal.
+Sorting | Which belongs with rose and sunflower? | lotus | carrot ~ potato | Find another flower.
+Sorting | Which belongs with sparrow and crow? | pigeon | tiger ~ goat | Find another animal with feathers.
+Sorting | Which belongs with bus and car? | scooter | banana ~ flower | Find another road vehicle.
+Sorting | Which belongs with circle and triangle? | square | seven ~ yellow | Find another shape name.
+Sorting | Which belongs with red and green? | yellow | oval ~ five | Find another colour name.
+Odd one out | Which item is not clothing? | kettle | shirt ~ shorts | Two can be worn on your body.
+Odd one out | Which animal does not usually walk on four legs? | hen | dog ~ goat | Think about how each animal moves.
+Odd one out | Which item is not used for cleaning? | drum | broom ~ mop | Two help remove dirt from a floor.
+Odd one out | Which is not a musical instrument? | bucket | flute ~ drum | Two are made for playing music.
+Odd one out | Which object is not usually found in a school bag? | saucepan | notebook ~ pencil | Think about what you take to class.
+Odd one out | Which one does not grow on a plant? | toy car | leaf ~ flower | Think about which one people make.
+Visual matching | Find the exact match for ★ ●. | ★ ● | ● ★ ~ ★ ★ | Check the shape and its order.
+Visual matching | Which pair has two matching shapes? | ▲ ▲ | ▲ ● ~ ▲ ■ | Both shapes must be the same.
+Visual matching | Find the group that matches ● ■ ▲. | ● ■ ▲ | ■ ● ▲ ~ ● ▲ ■ | Compare one place at a time.
+Visual matching | Which shape appears in both groups: ● ▲ and ■ ▲? | triangle | circle ~ square | Look for a shape repeated in the two groups.
+Visual matching | What changed: ★ ★ ★ became ★ ● ★? | the middle shape | the first shape ~ the last shape | Compare each place in the row.
+Visual matching | Which row starts and ends with the same shape? | ● ▲ ● | ● ▲ ■ ~ ■ ● ▲ | Look at both ends.
+Patterns | What follows: big, small, big, small, __? | big | tiny ~ tall | The sizes take turns.
+Patterns | What follows: up, down, up, down, __? | up | left ~ right | Repeat the two position words.
+Patterns | What follows: tap, tap, clap, tap, tap, __? | clap | jump ~ wave | Listen to the repeated group of three actions.
+Patterns | What follows: one star, two stars, one star, two stars, __? | one star | three stars ~ no stars | The two groups take turns.
+Patterns | What follows: red, red, blue, red, red, __? | blue | yellow ~ green | Look for the group that repeats.
+Patterns | What is missing: ●, ■, ●, __, ●? | square | circle ~ triangle | Two shapes take turns.
+Patterns | Which row follows “circle, triangle” over and over? | ● ▲ ● ▲ | ● ● ▲ ▲ ~ ▲ ▲ ● ● | Each circle should be followed by a triangle.
+Patterns | What comes before clap in this repeating pattern: stomp, clap, stomp, clap? | stomp | wave ~ jump | Look at the action just before each clap.
+Order of actions | You put water in a cup, then drink. What comes first? | put water in the cup | drink | An empty cup has nothing to drink.
+Order of actions | To plant a seed, first make a small hole. What comes next? | place the seed in the hole | pick a flower ~ eat a fruit | Think about where the seed will grow.
+Order of actions | You build a block tower. What goes down first? | the bottom block | the top block | The tower needs something to stand on.
+Order of actions | You open a lunchbox, eat, then close it. What happens in the middle? | eat | open it ~ close it | Listen to the order of the three actions.
+Order of actions | You draw a picture and then colour it. What do you do last? | colour it | draw it | Listen for the action after then.
+Order of actions | You wake up, get dressed, then go to school. What comes before school? | get dressed | come home ~ eat dinner | Listen to the step just before going out.
+Cause and effect | A full cup tips over. What might happen? | water spills | the cup grows ~ the water turns to a toy | Think about where water goes when a cup tilts.
+Cause and effect | You let go of a ball held above the floor. What happens? | it falls | it stays in your hand ~ it turns into a book | Think about dropping a toy.
+Cause and effect | You press a working doorbell. What do you expect? | a sound | a new window ~ a growing tree | Think about why people use a doorbell.
+Cause and effect | You blow gently at a light paper strip. What may it do? | move | turn to stone ~ become a spoon | Your breath can push a very light object.
+Cause and effect | A crayon's point wears down as you draw. What changes? | its tip becomes shorter | it becomes a cup ~ it grows leaves | Think of the marks left on the paper.
+Cause and effect | You put an ice cube in a warm room. After some time, what forms? | water | sand ~ wool | Think about ice getting warmer.
+Simple deduction | All toys in this basket are balls. You take one toy out. What is it? | a ball | a doll ~ a car | Use what is true of every toy in the basket.
+Simple deduction | A bag has only green blocks. What colour block can you take out? | green | red ~ blue | Remember the word only.
+Simple deduction | The red box is empty. The blue box has a toy. Which box should you open for the toy? | blue box | red box | Empty means there is nothing inside.
+Simple deduction | The cat is not under the bed. It is either under the bed or on the mat. Where is it? | on the mat | under the bed | Cross out the place that was ruled out.
+Simple deduction | A toy is too big for a tiny box. Which might hold it? | a larger box | an even smaller box | Think about the space the toy needs.
+Simple deduction | You have two mittens and two hands. Can each hand have one? | yes | no | Match one mitten to each hand.
+Position reasoning | A bear is between a doll and a ball. Which toy is in the middle? | bear | doll ~ ball | Between tells you the middle place.
+Position reasoning | In a row, the car is first and the bus is next. Which is second? | bus | car | Follow the row from the beginning.
+Position reasoning | A cup is on a plate. Which is underneath? | plate | cup | Think of the object supporting the other one.
+Part and whole | A wheel is part of which thing? | bicycle | blanket ~ spoon | Think of something that rolls along.
+Part and whole | A sleeve is part of which thing? | shirt | plate ~ book | It covers an arm.
+Part and whole | A handle and bristles belong to which item? | brush | ball ~ pillow | Think of something used for brushing.

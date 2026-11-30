@@ -1,0 +1,196 @@
+8-9 | Math
+# Place value: 15
+Place value | What is the value of 5 in 582? | 500 | 5 ~ 50 ~ 52 | Read the digit's place, not just its face value. | 5*100
+Place value | How many tens are in 430 when grouped completely into tens? | 43 | 4 ~ 3 ~ 430 | Each hundred can be exchanged for ten tens. | 430//10
+Place value | What number has 7 hundreds, 0 tens and 6 ones? | 706 | 760 ~ 76 ~ 670 | Keep a zero in the empty tens place. | 7*100+0*10+6
+Place value | Which expanded form represents 349? | 300 + 40 + 9 | 30 + 40 + 9 ~ 300 + 4 + 9 ~ 300 + 90 + 4 | Give each digit its full place value.
+Place value | What number is 600 + 80 + 2? | 682 | 628 ~ 862 ~ 680 | Combine the hundreds, tens and ones. | 600+80+2
+Place value | In 909, how much greater is the first 9's value than the last 9's value? | 891 | 0 ~ 81 ~ 900 | Compare nine hundreds with nine ones. | 900-9
+Place value | What is the smallest three-digit whole number? | 100 | 99 ~ 101 ~ 111 | Find the first number needing a hundreds place. | 100
+Place value | What is the largest three-digit whole number? | 999 | 900 ~ 990 ~ 1000 | Make every digit as large as possible. | 999
+Place value | Use 2, 5 and 8 once each. What is the greatest number you can form? | 852 | 825 ~ 582 ~ 258 | Put the largest digit in the highest place. | 852
+Place value | Use 3, 0 and 7 once each. What is the smallest three-digit number you can form? | 307 | 370 ~ 703 ~ 730 | Zero cannot be the first digit of a three-digit number. | 307
+Place value | What is 100 more than 468? | 568 | 478 ~ 469 ~ 668 | Increase the hundreds by one. | 468+100
+Place value | What is 100 less than 705? | 605 | 695 ~ 704 ~ 505 | Remove one hundred and keep the other places. | 705-100
+Place value | What is the face value of 8 in 381? | 8 | 80 ~ 800 ~ 381 | Face value means the digit itself. | 8
+Place value | Which number has the same hundreds and ones digits? | 454 | 445 ~ 544 ~ 450 | Compare the first and last positions. | 454
+Place value | What number is 12 tens and 5 ones? | 125 | 1205 ~ 152 ~ 75 | Exchange ten tens for one hundred. | 12*10+5
+# Order and estimation: 10
+Number order | Which is greatest: 609, 690, 600 or 619? | 690 | 609 ~ 600 ~ 619 | The hundreds match, so compare tens next. | max(609,690,600,619)
+Number order | Which is smallest: 408, 480, 804 or 840? | 408 | 480 ~ 804 ~ 840 | Compare hundreds before tens and ones. | min(408,480,804,840)
+Number order | Arrange 321, 312 and 231 in ascending order. | 231, 312, 321 | 321, 312, 231 ~ 312, 231, 321 | Begin with the least hundreds digit.
+Number order | What is the number just before 600? | 599 | 590 ~ 601 ~ 598 | Step back one across the hundreds boundary. | 600-1
+Number order | What is the number just after 799? | 800 | 790 ~ 801 ~ 899 | Add one and regroup the full tens and hundreds. | 799+1
+Number order | Which sign makes 506 __ 560 true? | < | > ~ = | Compare the tens after matching the hundreds.
+Rounding | Round 47 to the nearest ten. | 50 | 40 ~ 45 ~ 60 | Compare its distance from forty and fifty. | 50
+Rounding | Round 132 to the nearest ten. | 130 | 120 ~ 140 ~ 100 | The ones digit tells you which ten is nearer. | 130
+Estimation | About how much is 198 + 103, rounding each to the nearest hundred first? | 300 | 200 ~ 400 ~ 500 | Round both numbers, then add. | 200+100
+Number order | Which whole number is greater than 248 and less than 250? | 249 | 247 ~ 250 ~ 251 | Only one whole number fits both limits. | 249
+# Addition: 15
+Addition | Find 124 + 253. | 377 | 367 ~ 387 ~ 477 | Add each place-value column. | 124+253
+Addition | What is 268 + 147? | 415 | 305 ~ 405 ~ 425 | Regroup when a column reaches ten. | 268+147
+Addition | Add 356 + 89. | 445 | 435 ~ 455 ~ 545 | Line up the ones and tens correctly. | 356+89
+Addition | What is 407 + 186? | 593 | 583 ~ 603 ~ 693 | Keep the zero tens place while adding. | 407+186
+Addition | Find 599 + 1. | 600 | 590 ~ 601 ~ 699 | Adding one completes the next hundred. | 599+1
+Addition | What is 325 + 275? | 600 | 500 ~ 590 ~ 610 | The ones and tens will regroup. | 325+275
+Addition | Add 48 + 37 + 25. | 110 | 100 ~ 105 ~ 120 | Add two numbers first, then the third. | 48+37+25
+Addition | What is 206 + 0? | 206 | 0 ~ 205 ~ 207 | Zero does not change a total when added. | 206+0
+Addition | A library has 235 storybooks and 168 information books. How many books altogether? | 403 | 393 ~ 413 ~ 503 | Combine the two categories. | 235+168
+Addition | Two classes collect 176 and 149 seeds. What is the total? | 325 | 315 ~ 335 ~ 425 | Add the collections, carrying as needed. | 176+149
+Addition | A runner covers 250 m, then 175 m. How far in all? | 425 m | 325 m ~ 415 m ~ 435 m | Add both distances in the same unit. | 250+175
+Addition | Find the missing addend: 135 + __ = 200. | 65 | 55 ~ 75 ~ 85 | Find the gap from the known part to the total. | 200-135
+Addition | Which sum is equal to 184 + 27? | 184 + 20 + 7 | 184 + 2 + 7 ~ 184 + 70 + 2 | Split the second addend by place value.
+Addition | Which mental method correctly finds 299 + 45? | add 300 and 45, then subtract 1 | add 300 and 45, then add 1 ~ subtract 45 from 300 | The rounded first number is one too high.
+Addition | What is 125 + 125 + 50? | 300 | 250 ~ 275 ~ 350 | Combine the matching addends first. | 125+125+50
+# Subtraction: 15
+Subtraction | Find 486 − 253. | 233 | 223 ~ 243 ~ 333 | Subtract each place-value column. | 486-253
+Subtraction | What is 402 − 178? | 224 | 214 ~ 234 ~ 324 | Regroup across the zero tens place. | 402-178
+Subtraction | Subtract 700 − 265. | 435 | 425 ~ 445 ~ 535 | Exchange hundreds into tens and ones as needed. | 700-265
+Subtraction | What is 593 − 86? | 507 | 497 ~ 517 ~ 607 | Align the two-digit number under tens and ones. | 593-86
+Subtraction | Find 810 − 90. | 720 | 710 ~ 730 ~ 800 | Think in tens. | 810-90
+Subtraction | What is 305 − 305? | 0 | 1 ~ 300 ~ 305 | Removing a whole quantity leaves none. | 305-305
+Subtraction | Subtract 642 − 0. | 642 | 0 ~ 641 ~ 643 | Nothing is removed. | 642-0
+Subtraction | A shop has 320 notebooks and sells 145. How many remain? | 175 | 165 ~ 185 ~ 195 | Subtract sales from the starting stock. | 320-145
+Subtraction | A trip is 500 km long. A bus has travelled 285 km. How much farther must it go? | 215 km | 205 km ~ 225 km ~ 315 km | Find the untravelled part of the whole route. | 500-285
+Subtraction | A school has 248 boys and 263 girls. How many more girls than boys? | 15 | 5 ~ 25 ~ 35 | Find the difference, not the combined count. | 263-248
+Subtraction | Complete __ − 125 = 275. | 400 | 150 ~ 350 ~ 450 | Add the removed amount back to the remainder. | 275+125
+Subtraction | Complete 450 − __ = 280. | 170 | 160 ~ 180 ~ 730 | Find how much was taken away. | 450-280
+Subtraction | Which addition checks 512 − 198 = 314? | 314 + 198 = 512 | 512 + 198 = 314 ~ 314 + 512 = 198 | Remainder plus amount removed should rebuild the start.
+Subtraction | How much smaller is 99 than 150? | 51 | 49 ~ 50 ~ 61 | Subtract the smaller quantity from the larger. | 150-99
+Subtraction | A tank holds 600 litres. It contains 475 litres. How much more can it hold? | 125 litres | 115 litres ~ 135 litres ~ 175 litres | Find the empty part of its capacity. | 600-475
+# Multiplication: 20
+Multiplication | What is 7 × 8? | 56 | 48 ~ 54 ~ 64 | Use seven equal groups of eight. | 7*8
+Multiplication | Find 9 × 6. | 54 | 45 ~ 48 ~ 63 | Think of ten sixes, then remove one six. | 9*6
+Multiplication | What is 8 × 8? | 64 | 56 ~ 63 ~ 72 | Use eight groups, each with eight objects. | 8*8
+Multiplication | Find 7 × 7. | 49 | 42 ~ 48 ~ 56 | Count seven equal groups of seven. | 7*7
+Multiplication | What is 12 × 4? | 48 | 36 ~ 44 ~ 52 | Split twelve into ten and two. | 12*4
+Multiplication | Find 15 × 3. | 45 | 35 ~ 40 ~ 50 | Multiply ten and five separately, then combine. | 15*3
+Multiplication | What is 23 × 2? | 46 | 25 ~ 43 ~ 48 | Double the tens and the ones. | 23*2
+Multiplication | Find 32 × 3. | 96 | 86 ~ 93 ~ 99 | Use three lots of thirty and three lots of two. | 32*3
+Multiplication | What is 14 × 5? | 70 | 60 ~ 65 ~ 75 | Split fourteen into ten and four. | 14*5
+Multiplication | Find 25 × 4. | 100 | 75 ~ 90 ~ 125 | Four equal quarters of a hundred can help. | 25*4
+Multiplication | What is 36 × 10? | 360 | 46 ~ 306 ~ 3600 | Each digit moves one place in value. | 36*10
+Multiplication | Find 100 × 6. | 600 | 106 ~ 60 ~ 1006 | Count six hundreds. | 100*6
+Multiplication | What is 48 × 1? | 48 | 1 ~ 49 ~ 96 | One group contains the original quantity. | 48*1
+Multiplication | What is 27 × 0? | 0 | 27 ~ 1 ~ 270 | There are no groups to count. | 27*0
+Multiplication | Six boxes hold 8 pencils each. How many pencils? | 48 | 14 ~ 42 ~ 54 | Multiply the number of boxes by the pencils in each. | 6*8
+Multiplication | A hall has 9 rows of 7 seats. How many seats? | 63 | 16 ~ 56 ~ 72 | Count equal rows rather than adding the two numbers. | 9*7
+Multiplication | Four weeks have how many days? | 28 | 11 ~ 21 ~ 35 | Each week contributes seven days. | 4*7
+Multiplication | Which expression equals 6 × 9 by splitting nine into five and four? | 6 × 5 + 6 × 4 | 6 × 5 + 4 ~ 6 + 5 × 4 | Multiply both parts by the same number.
+Multiplication | Which statement about switching the two factors is always true? | the product stays the same | the product always doubles ~ the product always becomes zero | Compare a rectangular array counted by rows or by columns.
+Multiplication | How many corners are on 5 separate triangles? | 15 | 8 ~ 10 ~ 20 | Each triangle contributes three corners. | 5*3
+# Division: 20
+Division | Find 36 ÷ 4. | 9 | 6 ~ 8 ~ 12 | Which number multiplied by four makes thirty-six? | 36//4
+Division | What is 56 ÷ 7? | 8 | 7 ~ 9 ~ 6 | Use the related multiplication fact. | 56//7
+Division | Find 72 ÷ 8. | 9 | 8 ~ 7 ~ 6 | Count how many groups of eight fit. | 72//8
+Division | What is 45 ÷ 5? | 9 | 5 ~ 8 ~ 10 | Think of the five-times table. | 45//5
+Division | Find 63 ÷ 9. | 7 | 6 ~ 8 ~ 9 | Use equal groups of nine. | 63//9
+Division | What is 48 ÷ 6? | 8 | 6 ~ 7 ~ 9 | Share forty-eight into six equal groups. | 48//6
+Division | Find 81 ÷ 9. | 9 | 8 ~ 7 ~ 10 | Use a matching multiplication. | 81//9
+Division | What is 100 ÷ 10? | 10 | 1 ~ 20 ~ 100 | Count the tens in one hundred. | 100//10
+Division | Find 84 ÷ 2. | 42 | 41 ~ 43 ~ 44 | Halve the tens and the ones. | 84//2
+Division | What is 96 ÷ 3? | 32 | 31 ~ 33 ~ 36 | Share ninety and six separately into three groups. | 96//3
+Division | Find 75 ÷ 5. | 15 | 12 ~ 14 ~ 16 | Think how many fives make seventy-five. | 75//5
+Division | What is 66 ÷ 6? | 11 | 10 ~ 12 ~ 16 | Split sixty-six into sixty and six. | 66//6
+Division | Find 49 ÷ 1. | 49 | 1 ~ 0 ~ 48 | One group receives the whole amount. | 49//1
+Division | What is 0 ÷ 7? | 0 | 7 ~ 1 ~ 70 | Share no objects among seven groups. | 0//7
+Division | Share 27 oranges equally among 3 baskets. How many in each? | 9 | 8 ~ 10 ~ 12 | Make three equal shares. | 27//3
+Division | Forty-two children form teams of 6. How many teams? | 7 | 6 ~ 8 ~ 9 | Count the complete groups of six. | 42//6
+Division | A 60 cm ribbon is cut into 5 equal pieces. How long is each? | 12 cm | 10 cm ~ 11 cm ~ 15 cm | Divide the whole length by the number of pieces. | 60//5
+Remainders | Thirteen beads are put into groups of 4. How many beads are left after making full groups? | 1 | 2 ~ 3 ~ 4 | Make as many complete groups as possible. | 13%4
+Remainders | Twenty-three children travel in cars holding 5 children each. What is the fewest cars needed? | 5 | 4 ~ 6 ~ 3 | A partly filled final car is still needed. | (23+4)//5
+Inverse operations | Which division checks 8 × 5 = 40? | 40 ÷ 5 = 8 | 40 ÷ 8 = 5 + 1 ~ 8 ÷ 5 = 40 | Divide the product by one factor to recover the other.
+# Fractions: 20
+Fractions | A shape is split into 3 equal parts. One part is shaded. What fraction is shaded? | 1/3 | 1/2 ~ 2/3 ~ 3/3 | Use shaded parts over total equal parts. | '1/3'
+Fractions | Three of 4 equal parts are shaded. What fraction is shaded? | 3/4 | 1/4 ~ 1/3 ~ 4/3 | Count the selected parts above the total parts. | '3/4'
+Fractions | In 2/5, what does the 5 tell you? | the number of equal parts in the whole | only the selected parts ~ the number of whole objects | The lower number names how the whole is divided.
+Fractions | In 3/8, what does the 3 tell you? | the number of selected parts | the total equal parts ~ the number of separate wholes | The upper number counts the parts being considered.
+Fractions | Which fraction equals one whole? | 4/4 | 1/4 ~ 3/4 ~ 2/4 | All equal parts must be included. | '4/4'
+Fractions | Which is equivalent to 1/2? | 2/4 | 1/4 ~ 3/4 ~ 2/3 | Divide each half into two equal pieces. | '2/4'
+Fractions | Which is greater: 1/3 or 1/6 of the same whole? | 1/3 | 1/6 | More equal cuts make smaller individual pieces. | '1/3'
+Fractions | Which is greater: 3/8 or 5/8? | 5/8 | 3/8 | The parts are the same size, so compare how many. | '5/8'
+Fractions | Which is smaller: 2/7 or 6/7? | 2/7 | 6/7 | Both wholes are split the same way. | '2/7'
+Fractions | What is half of 18? | 9 | 6 ~ 8 ~ 10 | Share eighteen equally between two groups. | 18//2
+Fractions | What is one quarter of 20? | 5 | 4 ~ 10 ~ 15 | Divide the total into four equal groups. | 20//4
+Fractions | What is one third of 12? | 4 | 3 ~ 6 ~ 9 | Make three equal shares. | 12//3
+Fractions | What is three quarters of 16? | 12 | 4 ~ 8 ~ 14 | Find one quarter, then take three of those shares. | 16//4*3
+Fractions | What is two thirds of 15? | 10 | 5 ~ 12 ~ 13 | Find one third first and double it. | 15//3*2
+Fractions | What is 1/5 + 2/5? | 3/5 | 3/10 ~ 2/5 ~ 1/5 | Add counts of same-size fifths. | '3/5'
+Fractions | What is 4/6 − 1/6? | 3/6 | 3/0 ~ 5/6 ~ 4/5 | Remove one sixth from four sixths. | '3/6'
+Fractions | A cake is cut into 8 equal pieces. Five are eaten. What fraction remains? | 3/8 | 5/8 ~ 3/5 ~ 8/3 | Count the uneaten pieces out of the original total. | '3/8'
+Fractions | Can two unequal pieces both be called halves of the same whole? | no | yes | Halves must be equal shares.
+Fractions | Which pair adds to one whole? | 1/4 and 3/4 | 1/4 and 1/4 ~ 1/4 and 2/4 | Four quarters make the whole.
+Fractions | A rectangle is divided into 6 equal boxes; 2 are coloured. Which fraction describes the coloured boxes? | 2/6 | 2/4 ~ 4/6 ~ 6/2 | Use the number coloured and the total number. | '2/6'
+# Money: 10
+Money | A book costs ₹65 and a pen ₹18. What is the total? | ₹83 | ₹73 ~ ₹82 ~ ₹93 | Add the two prices. | 65+18
+Money | You pay ₹100 for a ₹76 item. What change is due? | ₹24 | ₹14 ~ ₹23 ~ ₹34 | Subtract the price from the payment. | 100-76
+Money | Four notebooks cost ₹12 each. How much do they cost altogether? | ₹48 | ₹16 ~ ₹36 ~ ₹52 | Multiply equal prices by the number bought. | 4*12
+Money | Three pencils cost ₹21 in total. If their prices are equal, what does one cost? | ₹7 | ₹6 ~ ₹8 ~ ₹9 | Share the total cost among three pencils. | 21//3
+Money | You have ₹50. You buy items costing ₹18 and ₹17. How much remains? | ₹15 | ₹14 ~ ₹16 ~ ₹25 | Add the spending before subtracting it. | 50-18-17
+Money | Which is worth more: two ₹20 notes or seven ₹5 coins? | two ₹20 notes | seven ₹5 coins | Find each set's total value before comparing.
+Money | How many ₹10 coins make ₹80? | 8 | 7 ~ 9 ~ 10 | Divide the total by each coin's value. | 80//10
+Money | You save ₹15 each week for 4 weeks. What is your total saving? | ₹60 | ₹45 ~ ₹55 ~ ₹75 | Count four equal weekly amounts. | 15*4
+Money | A toy costs ₹95. You have ₹68. How much more is needed? | ₹27 | ₹17 ~ ₹26 ~ ₹37 | Find the gap between the price and your money. | 95-68
+Money | A ticket costs ₹25. What is the cost of tickets for 2 adults and 2 children if everyone pays the same? | ₹100 | ₹50 ~ ₹75 ~ ₹125 | Count all four people before multiplying. | 25*(2+2)
+# Measurement: 10
+Measurement | How many centimetres are in 2 metres? | 200 | 20 ~ 100 ~ 2000 | One metre contains one hundred centimetres. | 2*100
+Measurement | Convert 150 cm into metres and centimetres. | 1 m 50 cm | 15 m ~ 1 m 5 cm ~ 50 m 1 cm | Group a hundred centimetres into one metre.
+Measurement | How many grams are in 1 kilogram? | 1000 | 10 ~ 100 ~ 500 | Kilo- means a thousand. | 1000
+Measurement | How many millilitres are in 1 litre? | 1000 | 10 ~ 100 ~ 500 | A litre is made of a thousand of these smaller units. | 1000
+Measurement | A jug holds 2 litres. How many 500 ml bottles fill it exactly? | 4 | 2 ~ 3 ~ 5 | Convert to the same unit before dividing. | 2000//500
+Measurement | A bag has 750 g of rice. Add 250 g. What is the new mass in grams? | 1000 g | 900 g ~ 950 g ~ 1100 g | Combine the two masses. | 750+250
+Measurement | A ribbon is 3 m long. You cut off 75 cm. How many centimetres remain? | 225 cm | 175 cm ~ 250 cm ~ 275 cm | Change metres to centimetres before subtracting. | 3*100-75
+Measurement | Which unit suits the distance between two cities? | kilometres | grams ~ millilitres ~ seconds | Choose a unit for a long distance.
+Measurement | A rope is 90 cm. Another is 1 m. Which is longer? | the 1 m rope | the 90 cm rope | Compare both in centimetres.
+Measurement | A bucket contains 5 litres. You use 2 litres 500 ml. How much remains? | 2 litres 500 ml | 3 litres 500 ml ~ 2 litres ~ 1 litre 500 ml | Write both amounts in millilitres first.
+# Time: 10
+Time | How many minutes are in 2 hours? | 120 | 60 ~ 100 ~ 200 | Each hour has sixty minutes. | 2*60
+Time | What time is 30 minutes after 10:15 a.m.? | 10:45 a.m. | 10:30 a.m. ~ 11:15 a.m. ~ 9:45 a.m. | Add the minutes while keeping track of the hour.
+Time | A class runs from 9:20 a.m. to 10:00 a.m. How long is it? | 40 minutes | 20 minutes ~ 30 minutes ~ 60 minutes | Count the minutes remaining until ten. | 60-20
+Time | A game starts at 4:45 p.m. and lasts 30 minutes. When does it end? | 5:15 p.m. | 4:75 p.m. ~ 5:45 p.m. ~ 4:15 p.m. | Use fifteen minutes to reach five, then add the rest.
+Time | What is 15 minutes before 8:00 a.m.? | 7:45 a.m. | 8:15 a.m. ~ 7:15 a.m. ~ 7:30 a.m. | Move back into the previous hour.
+Time | How many days are in 3 weeks? | 21 | 18 ~ 20 ~ 24 | Each week contributes seven days. | 3*7
+Time | Which month always has 30 days? | April | January ~ March ~ May | Check the usual month lengths.
+Time | How many days does February have in a leap year? | 29 | 28 ~ 30 ~ 31 | Leap years add one extra day to February. | 29
+Time | Which is longer: 90 minutes or 1 hour? | 90 minutes | 1 hour | Convert the hour to minutes.
+Time | A reading task takes 25 minutes and writing takes 20 minutes. What is their combined time? | 45 minutes | 35 minutes ~ 40 minutes ~ 50 minutes | Add the two durations. | 25+20
+# Geometry: 15
+Geometry | What is the perimeter of a rectangle 6 cm long and 4 cm wide? | 20 cm | 10 cm ~ 16 cm ~ 24 cm | Add two lengths and two widths. | 2*(6+4)
+Geometry | A square has a perimeter of 28 cm. How long is each side? | 7 cm | 6 cm ~ 8 cm ~ 14 cm | Its four sides have equal length. | 28//4
+Geometry | A triangle has sides 4 cm, 5 cm and 6 cm. What is its perimeter? | 15 cm | 9 cm ~ 11 cm ~ 20 cm | Add all its side lengths. | 4+5+6
+Geometry | How many sides does an octagon have? | 8 | 6 ~ 7 ~ 9 | Think of the prefix oct-, as in eight. | 8
+Geometry | What is the name of a corner where two sides meet? | vertex | face ~ centre ~ curve | It is the point at the meeting of edges.
+Geometry | How many edges does a cube have? | 12 | 6 ~ 8 ~ 10 | Count four on top, four below and four joining them. | 4+4+4
+Geometry | How many vertices does a cube have? | 8 | 6 ~ 10 ~ 12 | Count the corners on top and underneath. | 4+4
+Geometry | How many flat circular faces does a cylinder have? | 2 | 0 ~ 1 ~ 3 | Look at the two ends, not the curved side. | 2
+Geometry | Which shape has exactly one flat circular face and one pointed vertex? | cone | cylinder ~ sphere ~ cube | Think of a solid party-hat shape.
+Geometry | A right angle matches which part of a square? | a corner | the middle of a side ~ its centre point | Its sides turn through a quarter-turn.
+Geometry | Which lines stay the same distance apart and never meet on a flat page? | parallel lines | crossing lines ~ curved circles | Think of straight railway-track lines in a drawing.
+Geometry | How many lines of symmetry does a non-square rectangle have? | 2 | 1 ~ 3 ~ 4 | Fold through the centre in two directions; diagonals do not match. | 2
+Geometry | How many lines of symmetry does a square have? | 4 | 2 ~ 3 ~ 5 | Try both middle folds and both diagonal folds. | 4
+Geometry | A floor design has 3 rows of 4 equal square tiles. How many tiles cover it? | 12 | 7 ~ 10 ~ 14 | Count equal rows of squares. | 3*4
+Geometry | A rectangle is 5 squares long and 2 squares wide on a grid. What is its area? | 10 square units | 7 square units ~ 14 square units ~ 12 square units | Count the unit squares inside, not the boundary. | 5*2
+# Data: 10
+Data | A pictograph uses one star for 5 books. What do 4 stars represent? | 20 books | 4 books ~ 9 books ~ 25 books | Multiply the key by the number of symbols. | 5*4
+Data | A chart shows 18 votes for cricket and 12 for football. How many more votes for cricket? | 6 | 5 ~ 8 ~ 30 | Find the difference, not the total. | 18-12
+Data | A table lists 14 red, 9 blue and 7 green balls. How many balls altogether? | 30 | 23 ~ 29 ~ 31 | Add all three categories once. | 14+9+7
+Data | A graph shows buses 8, cars 15 and cycles 12. Which category is second largest? | cycles | cars ~ buses | Order the three counts from largest to smallest.
+Data | A tally shows three complete groups of five and four extra marks. What is the count? | 19 | 15 ~ 17 ~ 20 | Combine the full groups and the remaining marks. | 3*5+4
+Data | A chart key says one picture means 2 children. How many pictures represent 14 children? | 7 | 6 ~ 8 ~ 12 | Divide the total by the value of one picture. | 14//2
+Data | Rainfall was 10 mm Monday, 15 mm Tuesday and 5 mm Wednesday. Which day had least? | Wednesday | Monday ~ Tuesday | Compare the recorded amounts.
+Data | A class has 40 children. Twenty-five walk to school; all others ride a bus. How many ride the bus? | 15 | 10 ~ 20 ~ 25 | Remove the walkers from the class total. | 40-25
+Data | Four children read 3, 5, 2 and 6 books. How many did they read in all? | 16 | 14 ~ 15 ~ 18 | Add the four recorded counts. | 3+5+2+6
+Data | A shop sells 24 loaves on Monday and 31 Tuesday. How many more on Tuesday? | 7 | 5 ~ 6 ~ 8 | Compare Tuesday with Monday by subtraction. | 31-24
+# Multi-step: 12
+Two-step problems | A class has 4 boxes of 12 crayons. Eight crayons break. How many unbroken crayons remain? | 40 | 36 ~ 44 ~ 48 | Find the total in the boxes, then remove the broken ones. | 4*12-8
+Two-step problems | You buy 3 books at ₹20 each and pay ₹100. What change should you get? | ₹40 | ₹20 ~ ₹30 ~ ₹60 | Calculate the cost of all books before subtracting it. | 100-3*20
+Two-step problems | There are 18 red and 12 blue beads. They are shared equally among 5 children. How many beads each? | 6 | 5 ~ 7 ~ 8 | Combine the beads before making equal shares. | (18+12)//5
+Two-step problems | A bus starts with 32 passengers. Nine leave and 14 board. How many now? | 37 | 35 ~ 36 ~ 39 | Subtract those leaving, then add those boarding. | 32-9+14
+Two-step problems | A 100 cm ribbon is folded into two equal halves. One half is cut into five equal pieces. How long is each small piece? | 10 cm | 5 cm ~ 20 cm ~ 25 cm | Halve the whole length, then share that half into five parts. | (100//2)//5
+Two-step problems | A farmer packs 45 eggs in trays of 6. How many full trays and leftover eggs? | 7 trays and 3 eggs | 6 trays and 9 eggs ~ 8 trays and 3 eggs | Make the greatest possible number of complete trays.
+Two-step problems | A child reads 8 pages each day for 5 days, then 6 more pages. How many pages altogether? | 46 | 40 ~ 44 ~ 48 | Multiply the daily reading, then add the extra pages. | 8*5+6
+Two-step problems | Half of 24 mangoes are sold. The remaining mangoes are shared equally between 3 baskets. How many per basket? | 4 | 3 ~ 6 ~ 8 | Find what remains after selling half, then divide. | (24-24//2)//3
+Two-step problems | Three teams have 7 players each. Four extra players join the whole group. How many players now? | 25 | 21 ~ 24 ~ 28 | Count the teams before adding the extras. | 3*7+4
+Two-step problems | A shop had 80 bottles, sold 35, then received 20 more. How many bottles are there now? | 65 | 55 ~ 60 ~ 75 | Follow the stock changes in order. | 80-35+20
+Two-step problems | A square garden has side 5 m. A 2 m section of its boundary is a gate. How much fencing is needed for the rest? | 18 m | 15 m ~ 20 m ~ 22 m | Find the full perimeter and remove the gate's width. | 4*5-2
+Two-step problems | A child has ₹90, spends one third of it, then receives ₹15. How much money remains? | ₹75 | ₹60 ~ ₹65 ~ ₹85 | Find one third, subtract it, then add the gift. | 90-90//3+15

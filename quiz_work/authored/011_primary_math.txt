@@ -1,0 +1,172 @@
+6-7 | Math
+Place value | How many ones are in 58 after making five full tens? | 8 | 5 ~ 3 | Look at the right-hand digit. | 58%10
+Place value | In 72, what is the value of the digit 7? | 70 | 7 ~ 2 | Its place tells you how many tens. | 7*10
+Place value | Which number is 6 tens and 4 ones? | 64 | 46 ~ 10 | Write the tens before the ones. | 6*10+4
+Place value | Break 83 into tens and ones. | 80 + 3 | 8 + 3 ~ 30 + 8 | Keep the value of each digit.
+Place value | How many bundles of 10 can you make from 90 sticks? | 9 | 8 ~ 10 | Count in tens up to ninety. | 90//10
+Place value | Which digit is in the tens place in 26? | 2 | 6 ~ 8 | The tens digit is on the left in a two-digit number. | 26//10
+Place value | What is 40 + 7? | 47 | 74 ~ 11 | Combine four tens and seven ones. | 40+7
+Place value | What number is made by 9 tens and 9 ones? | 99 | 90 ~ 19 | Both place-value columns are filled. | 9*10+9
+Place value | Which number has zero ones? | 80 | 18 ~ 81 | Look at the right-hand digit. | 80
+Place value | In 66, are the two digits worth the same? | no; one means 60 and one means 6 | yes; both mean 6 | A digit's position changes its value.
+Place value | Swap the digits of 35. What number do you get? | 53 | 35 ~ 38 | Put the ones digit in the tens place. | 53
+Place value | What is the smallest two-digit counting number? | 10 | 9 ~ 11 | Find where a second digit is first needed. | 10
+Place value | Which number has 4 ones and is between 20 and 30? | 24 | 42 ~ 14 | Use the range to find the tens digit. | 24
+Place value | One bundle of 10 is untied. How many single sticks does it give? | 10 | 1 ~ 100 | The bundle represents one full ten. | 10
+Number names | Which numeral is forty-two? | 42 | 24 ~ 40 | Listen for the tens part first. | 42
+Number names | Which word names 15? | fifteen | fifty ~ five | Distinguish the teen number from five tens.
+Number names | Which numeral is seventy? | 70 | 17 ~ 7 | It is seven groups of ten. | 70
+Number order | What comes immediately after 59? | 60 | 58 ~ 61 | Move forward one counting step. | 59+1
+Number order | What comes immediately before 80? | 79 | 78 ~ 81 | Move back through the change of tens. | 80-1
+Number order | What is missing: 46, 47, __, 49? | 48 | 45 ~ 50 | Count by ones. | 48
+Number order | Which is greater: 68 or 86? | 86 | 68 | Compare the tens digits first. | max(68,86)
+Number order | Which is smaller: 52 or 57? | 52 | 57 | The tens match, so compare the ones. | min(52,57)
+Number order | Put 41, 14 and 44 in ascending order. | 14, 41, 44 | 44, 41, 14 ~ 41, 14, 44 | Ascending goes from the least to the greatest.
+Number order | Put 67, 76 and 60 in descending order. | 76, 67, 60 | 60, 67, 76 ~ 67, 76, 60 | Descending starts with the greatest.
+Number order | Which number lies between 38 and 40? | 39 | 37 ~ 41 | There is one whole-number step in the gap. | 39
+Number order | Which sign makes 25 __ 52 true? | < | > ~ = | The smaller number is on the left.
+Number order | Which sign makes 63 __ 63 true? | = | < ~ > | Both sides show exactly the same quantity.
+Number order | What is 1 less than 30? | 29 | 28 ~ 31 | Count backward across the tens boundary. | 30-1
+Number order | What is 10 less than 74? | 64 | 73 ~ 84 | Remove one ten, keeping the ones unchanged. | 74-10
+Number order | Which is nearest to 50: 49, 43 or 58? | 49 | 43 ~ 58 | Compare how many counting steps each is from fifty. | 49
+Addition | Add 12 + 6. | 18 | 16 ~ 17 ~ 19 | Keep the ten, then add the ones. | 12+6
+Addition | What is 9 + 8? | 17 | 16 ~ 18 ~ 19 | Make ten with one of the eight, then add the rest. | 9+8
+Addition | Add 14 + 5. | 19 | 18 ~ 20 ~ 21 | Count on five from fourteen. | 14+5
+Addition | What is 23 + 14? | 37 | 27 ~ 36 ~ 47 | Add tens to tens and ones to ones. | 23+14
+Addition | Find 32 + 25. | 57 | 47 ~ 55 ~ 67 | Combine the two place-value columns. | 32+25
+Addition | Add 41 + 8. | 49 | 48 ~ 51 ~ 59 | Only the ones column changes. | 41+8
+Addition | What is 27 + 6? | 33 | 32 ~ 34 ~ 43 | Make the next ten, then add the leftover ones. | 27+6
+Addition | Find 38 + 7. | 45 | 44 ~ 46 ~ 55 | Use two of the seven to reach forty. | 38+7
+Addition | Add 46 + 18. | 64 | 54 ~ 63 ~ 74 | Ten ones need to be exchanged for one ten. | 46+18
+Addition | What is 29 + 34? | 63 | 53 ~ 62 ~ 73 | Add the ones and regroup if needed. | 29+34
+Addition | Add 55 + 20. | 75 | 57 ~ 65 ~ 85 | Add two tens and keep the ones. | 55+20
+Addition | What is 61 + 9? | 70 | 69 ~ 71 ~ 79 | The ones make one complete ten. | 61+9
+Addition | Find 48 + 12. | 60 | 50 ~ 59 ~ 61 | Join the ones before combining the tens. | 48+12
+Addition | Add 19 + 0. | 19 | 0 ~ 18 ~ 20 | Zero adds nothing. | 19+0
+Addition | A shelf has 24 books. Twelve more are placed there. How many books now? | 36 | 34 ~ 35 ~ 38 | Combine the original books and the new books. | 24+12
+Addition | A child walks 15 steps, then 11 steps. How many steps altogether? | 26 | 24 ~ 25 ~ 27 | Add the lengths of the two parts. | 15+11
+Addition | There are 17 girls and 16 boys in a group. How many children? | 33 | 31 ~ 32 ~ 34 | Count both groups once. | 17+16
+Addition | A shop sells 28 kites in the morning and 15 later. How many kites sold? | 43 | 33 ~ 42 ~ 44 | Add both sales counts. | 28+15
+Addition | What is 5 + 6 + 4? | 15 | 14 ~ 16 ~ 17 | Make ten from two of the numbers first. | 5+6+4
+Addition | What is 20 + 10 + 7? | 37 | 27 ~ 30 ~ 47 | Combine the tens, then the ones. | 20+10+7
+Subtraction | Find 15 − 7. | 8 | 7 ~ 9 ~ 10 | Count back seven or use a related addition. | 15-7
+Subtraction | What is 17 − 9? | 8 | 6 ~ 7 ~ 9 | Think of what must be added to nine to make seventeen. | 17-9
+Subtraction | Subtract 12 − 4. | 8 | 6 ~ 7 ~ 9 | Cross back through ten carefully. | 12-4
+Subtraction | What is 29 − 6? | 23 | 22 ~ 24 ~ 25 | Subtract from the ones. | 29-6
+Subtraction | Find 47 − 15. | 32 | 22 ~ 31 ~ 33 | Subtract ones from ones and tens from tens. | 47-15
+Subtraction | What is 63 − 21? | 42 | 41 ~ 43 ~ 52 | Work one place-value column at a time. | 63-21
+Subtraction | Subtract 54 − 8. | 46 | 44 ~ 45 ~ 48 | Exchange a ten if you need more ones. | 54-8
+Subtraction | What is 72 − 9? | 63 | 61 ~ 62 ~ 64 | Count back through seventy. | 72-9
+Subtraction | Find 50 − 16. | 34 | 24 ~ 33 ~ 36 | A ten can be exchanged for ten ones. | 50-16
+Subtraction | What is 81 − 27? | 54 | 44 ~ 53 ~ 56 | Regroup before subtracting the ones. | 81-27
+Subtraction | Subtract 90 − 40. | 50 | 40 ~ 60 ~ 70 | Remove four tens from nine tens. | 90-40
+Subtraction | What is 68 − 30? | 38 | 35 ~ 48 ~ 65 | Remove three tens and keep the ones. | 68-30
+Subtraction | Find 46 − 46. | 0 | 1 ~ 46 | Taking away the whole group leaves nothing. | 46-46
+Subtraction | What is 75 − 0? | 75 | 0 ~ 74 ~ 76 | Taking away nothing leaves the number unchanged. | 75-0
+Subtraction | There are 35 paper flowers. Eleven are used. How many remain? | 24 | 23 ~ 25 ~ 26 | Remove the used flowers from the total. | 35-11
+Subtraction | A bus has 26 passengers. Nine get off and nobody boards. How many remain? | 17 | 15 ~ 16 ~ 18 | Subtract those who leave. | 26-9
+Subtraction | Riya has 32 stickers and gives away 14. How many are left? | 18 | 16 ~ 17 ~ 19 | Find the part remaining after the gift. | 32-14
+Subtraction | A rope is 40 cm long. A 12 cm piece is cut off. How long is the rest? | 28 cm | 26 cm ~ 27 cm ~ 29 cm | Remove the cut length from the whole length. | 40-12
+Subtraction | There are 23 children and 20 chairs. How many extra chairs are needed? | 3 | 2 ~ 4 ~ 5 | Find the difference between children and chairs. | 23-20
+Subtraction | Meera has 45 beads and Tara has 39. How many more does Meera have? | 6 | 4 ~ 5 ~ 7 | Compare the counts by subtraction. | 45-39
+Missing numbers | Find the missing number: 9 + __ = 16. | 7 | 6 ~ 8 ~ 9 | Count from nine up to sixteen. | 16-9
+Missing numbers | Complete 24 + __ = 30. | 6 | 4 ~ 5 ~ 7 | Find the distance to the next ten. | 30-24
+Missing numbers | What number makes __ − 5 = 12? | 17 | 7 ~ 16 ~ 18 | Undo the subtraction by adding. | 12+5
+Missing numbers | Complete 18 − __ = 10. | 8 | 6 ~ 7 ~ 9 | Find what was removed. | 18-10
+Inverse operations | Which addition checks 16 − 7 = 9? | 9 + 7 = 16 | 9 + 16 = 7 ~ 16 + 7 = 9 | Put the removed part back with the remainder.
+Inverse operations | If 13 + 8 = 21, what is 21 − 8? | 13 | 8 ~ 12 ~ 14 | Undo one part of the addition. | 21-8
+Number properties | Which pair gives the same total as 6 + 11? | 11 + 6 | 11 − 6 ~ 6 + 10 | Switching addends does not change the total.
+Number properties | Which number can be split into equal whole-number pairs with nothing left? | 18 | 15 ~ 17 ~ 19 | Pair objects two at a time. | 18
+Number properties | Which is the odd number? | 23 | 20 ~ 22 ~ 24 | An odd number leaves one unpaired. | 23
+Number properties | If an even group gains one object, is the new group odd or even? | odd | even | Pair the original group, then look at the new object.
+Equal groups | Four bags hold 3 marbles each. How many marbles? | 12 | 7 ~ 9 ~ 15 | Add four equal groups of three. | 4*3
+Equal groups | Five children each have 2 pencils. How many pencils? | 10 | 7 ~ 8 ~ 12 | Count by twos five times. | 5*2
+Equal groups | Two rows each have 7 seats. How many seats? | 14 | 9 ~ 12 ~ 16 | Add the two equal rows. | 2*7
+Equal groups | Three trays each hold 5 cups. How many cups? | 15 | 8 ~ 10 ~ 20 | Count by fives for each tray. | 3*5
+Equal groups | Four packets have 10 seeds each. How many seeds? | 40 | 14 ~ 30 ~ 50 | Count four tens. | 4*10
+Equal groups | Which expression means 3 groups of 4? | 4 + 4 + 4 | 3 + 4 ~ 3 + 3 + 3 + 3 + 3 | Count the number of groups and the size of each.
+Equal groups | What is 5 × 5? | 25 | 10 ~ 20 ~ 30 | Count five equal groups of five. | 5*5
+Equal groups | A drawing has 2 rows of 9 dots. How many dots? | 18 | 11 ~ 16 ~ 20 | Add the two rows. | 2*9
+Equal groups | What is 6 × 2? | 12 | 8 ~ 10 ~ 14 | Count in twos six times. | 6*2
+Equal groups | What is 7 × 5? | 35 | 12 ~ 30 ~ 40 | Use seven steps of five. | 7*5
+Equal groups | What is 8 × 10? | 80 | 18 ~ 70 ~ 90 | Eight groups of ten make eight tens. | 8*10
+Equal groups | What is 1 × 14? | 14 | 1 ~ 15 ~ 28 | One group keeps its original size. | 1*14
+Equal groups | Three empty bags each have 0 sweets. How many sweets altogether? | 0 | 3 ~ 1 | Empty groups add no sweets. | 3*0
+Equal groups | Which multiplication matches 5 + 5 + 5 + 5? | 4 × 5 | 5 × 5 ~ 4 + 5 | Count how many equal addends there are.
+Equal groups | Four bicycles each have 2 wheels. How many wheels in all? | 8 | 6 ~ 10 ~ 12 | Count a pair of wheels for each bicycle. | 4*2
+Sharing | Share 10 counters equally between 2 children. How many each? | 5 | 4 ~ 6 | Make two equal groups. | 10//2
+Sharing | Share 15 stickers equally among 3 children. How many each? | 5 | 3 ~ 4 ~ 6 | Give each child the same share. | 15//3
+Sharing | Put 20 beads into bags of 5. How many bags? | 4 | 3 ~ 5 ~ 6 | Count how many groups of five fit. | 20//5
+Sharing | Twelve biscuits are shared equally among 4 children. How many each? | 3 | 2 ~ 4 ~ 6 | Make four equal shares. | 12//4
+Sharing | Eighteen flowers are put into bunches of 2. How many bunches? | 9 | 8 ~ 10 ~ 16 | Pair the flowers and count the pairs. | 18//2
+Sharing | Thirty pencils are packed 10 per box. How many boxes? | 3 | 2 ~ 4 ~ 10 | Count groups of ten. | 30//10
+Sharing | Eight toy cars are parked equally in 4 rows. How many per row? | 2 | 3 ~ 4 | Share the total among four rows. | 8//4
+Sharing | Which division matches sharing 16 beads equally between 2 children? | 16 ÷ 2 | 16 + 2 ~ 16 × 2 | Division finds an equal share.
+Sharing | Ten balloons are given in pairs to children. How many children can get a pair? | 5 | 2 ~ 8 | Count how many groups of two can be made. | 10//2
+Sharing | A basket holds 11 apples. Give 2 apples to each of 5 children. How many are left? | 1 | 0 ~ 2 ~ 3 | Work out how many are given away first. | 11-2*5
+Geometry | Which flat shape has five straight sides? | pentagon | triangle ~ rectangle | The name refers to its number of sides.
+Geometry | Which flat shape has six straight sides? | hexagon | pentagon ~ square | Count one side for each of six edges.
+Geometry | How many corners does a triangle have compared with a rectangle? | one fewer | one more ~ the same number | Compare three with four.
+Geometry | Which object has a curved surface and two flat circular ends? | cylinder | cube ~ cone | Picture a closed tin.
+Geometry | Which object has six square faces? | cube | sphere ~ cone | Think of a dice-shaped block.
+Geometry | How many flat faces does a sphere have? | 0 | 1 ~ 6 | Its whole outside surface is curved. | 0
+Geometry | Which can roll on its curved side but also stand on a flat round end? | cylinder | cube ~ flat square | Think about using two different parts of its surface.
+Geometry | Two triangles cut by a diagonal across a rectangle join to remake what? | the rectangle | a circle ~ a sphere | Put the cut edges back together.
+Geometry | A square is folded exactly along a line through the middle to match both halves. What does this show? | symmetry | unequal parts ~ a curved edge | The two sides can lie on top of each other.
+Geometry | Which has only straight edges: a square or a circle? | square | circle | Trace each outline.
+Geometry | A line is drawn from one corner of a square to the opposite corner. What is it called? | diagonal | circle ~ centre dot | It crosses the inside between opposite corners.
+Measurement | Which unit is suitable for a child's height? | centimetres | litres ~ kilograms | Height measures length rather than liquid or mass.
+Measurement | Which unit is suitable for a bag of rice's mass? | kilograms | hours ~ centimetres | Think about weighing the bag.
+Measurement | Which unit is suitable for the water in a large bottle? | litres | metres ~ days | Think about liquid capacity.
+Measurement | A ribbon is 18 cm and another is 12 cm. What is their total length? | 30 cm | 28 cm ~ 29 cm ~ 32 cm | Add both lengths using the same unit. | 18+12
+Measurement | A pencil is 16 cm long and a crayon 9 cm. How much longer is the pencil? | 7 cm | 6 cm ~ 8 cm ~ 9 cm | Find the difference between the lengths. | 16-9
+Measurement | Why should equal-size blocks be used to compare two lengths? | the measuring units must be consistent | bigger blocks always give bigger counts ~ block colour decides length | Unequal units make the comparison unfair.
+Measurement | Which is longer: 1 metre or 1 centimetre? | 1 metre | 1 centimetre | A metre contains many centimetres.
+Measurement | A bottle holds 1 litre. Two full bottles hold how many litres? | 2 litres | 1 litre ~ 3 litres | Add the capacities of both bottles. | 1+1
+Measurement | A bag weighs 3 kg and another 2 kg. What is their combined mass? | 5 kg | 1 kg ~ 4 kg ~ 6 kg | Put the two masses together. | 3+2
+Measurement | A balance stays level with a 2 kg weight on one side and a bag on the other. What is the bag's mass? | 2 kg | 1 kg ~ 3 kg | A level balance shows equal mass. | 2
+Time | The hour hand points to 3 and the minute hand to 12. What time is it? | 3 o'clock | 12 o'clock ~ 6 o'clock | The long hand at twelve means a whole hour.
+Time | How many days are in one week? | 7 | 5 ~ 6 ~ 8 | Count from Monday through Sunday. | 7
+Time | How many months are in one year? | 12 | 7 ~ 10 ~ 14 | Count the named months from January to December. | 12
+Time | Which month follows March? | April | February ~ May | Move one month forward in calendar order.
+Time | Which month ends a calendar year? | December | January ~ November | Think of the month before a new year begins.
+Time | What is one hour after 4 o'clock? | 5 o'clock | 3 o'clock ~ 6 o'clock | Move the hour hand forward one number.
+Time | What is two hours after 7 o'clock? | 9 o'clock | 8 o'clock ~ 10 o'clock | Count forward two hours.
+Time | Which is earlier in the same morning: 8 o'clock or 10 o'clock? | 8 o'clock | 10 o'clock | Compare the hour numbers before noon.
+Time | Lunch begins at 12 noon and ends one hour later. When does it end? | 1 p.m. | 11 a.m. ~ 12 noon | Count forward past twelve on the clock.
+Time | A game lasts 10 minutes and a song 3 minutes. Which takes longer? | the game | the song | Compare both durations in the same unit.
+Time | How many hours are in one full day and night? | 24 | 12 ~ 20 ~ 30 | Think of the complete daily cycle. | 24
+Time | What do we use to look up the date of a birthday? | calendar | weighing scale ~ ruler | Choose the tool that arranges days and months.
+Money | How much are ₹10 and ₹5 together? | ₹15 | ₹12 ~ ₹14 ~ ₹20 | Add the two amounts. | 10+5
+Money | A toy costs ₹12. You pay ₹20. What change do you get? | ₹8 | ₹6 ~ ₹7 ~ ₹9 | Subtract the cost from the payment. | 20-12
+Money | Which set makes ₹10 exactly? | five ₹2 coins | three ₹2 coins ~ two ₹2 coins | Count the value of each coin in the set.
+Money | You have ₹7. A pencil costs ₹9. How much more do you need? | ₹2 | ₹1 ~ ₹3 ~ ₹4 | Find the gap between what you have and the price. | 9-7
+Money | A notebook costs ₹18 and an eraser ₹4. How much altogether? | ₹22 | ₹20 ~ ₹21 ~ ₹24 | Add both prices. | 18+4
+Money | Which is worth more: one ₹10 coin or three ₹2 coins? | one ₹10 coin | three ₹2 coins | Work out the total value of the three coins.
+Money | Four ₹1 coins and one ₹5 coin make how much? | ₹9 | ₹8 ~ ₹10 ~ ₹11 | Count the ones, then add five. | 4+5
+Money | You buy a ₹15 item with exactly ₹15. How much change should you receive? | ₹0 | ₹1 ~ ₹5 | The payment and price are equal. | 15-15
+Money | Three erasers cost ₹3 each. What is the total cost? | ₹9 | ₹6 ~ ₹8 ~ ₹12 | Add the same price three times. | 3*3
+Money | You save ₹5 on Monday and ₹10 on Tuesday. Then spend ₹6. How much remains? | ₹9 | ₹8 ~ ₹10 ~ ₹11 | Add the savings before subtracting the spending. | 5+10-6
+Data | A chart has 6 votes for mango and 4 for apple. How many votes in all? | 10 | 8 ~ 9 ~ 12 | Add the two categories. | 6+4
+Data | A chart shows cats 7, dogs 9, birds 5. Which has the largest count? | dogs | cats ~ birds | Compare all three values.
+Data | A chart shows red 8, blue 3, green 6. Which has the smallest count? | blue | red ~ green | Look for the least value.
+Data | A chart shows 12 walkers and 8 bus riders. How many more walkers? | 4 | 3 ~ 5 ~ 6 | Subtract the smaller count from the larger. | 12-8
+Data | Each star on a chart means 2 books. What do 3 stars mean? | 6 books | 3 books ~ 5 books ~ 8 books | Use the key for every star. | 2*3
+Data | A tally group of five plus two extra marks represents what number? | 7 | 5 ~ 6 ~ 8 | Add the extra marks to the full group. | 5+2
+Data | A class records 4 sunny days and 3 rainy days. How many days are recorded? | 7 | 5 ~ 6 ~ 8 | Combine both groups. | 4+3
+Data | A survey has 10 votes for chess and 10 for carrom. Which game has more votes? | neither; they are tied | chess ~ carrom | Compare the totals before choosing.
+Data | A child adds 2 votes to a chart that already has 13. What is the new total? | 15 | 14 ~ 16 ~ 17 | Increase the old count by the new votes. | 13+2
+Data | A table lists 11 apples and 6 oranges. How many fruits are listed? | 17 | 15 ~ 16 ~ 18 | Count both types, once each. | 11+6
+Regrouping | What number is 8 tens and 15 ones? | 95 | 85 ~ 815 ~ 93 | Exchange ten of the ones for another ten. | 8*10+15
+Number building | Use digits 4 and 7 once each. What is the smaller two-digit number? | 47 | 74 | Put the smaller digit in the tens place. | 47
+Counting in steps | Count in fives: 15, 20, 25, __. | 30 | 26 ~ 28 ~ 35 | Add the same step once more. | 25+5
+Counting in steps | Count in tens backward: 80, 70, 60, __. | 50 | 40 ~ 55 ~ 59 | Remove one ten each time. | 60-10
+Number lines | Start at 17 on a number line and jump forward 3, then back 2. Where do you land? | 18 | 16 ~ 19 ~ 20 | Follow both jumps in order. | 17+3-2
+Checking addition | A child says 28 + 11 = 49. What is the correct sum? | 39 | 38 ~ 40 ~ 49 | Add one ten and one one to twenty-eight. | 28+11
+Checking subtraction | Which answer makes 31 − 12 correct? | 19 | 18 ~ 20 ~ 21 | Check by adding twelve back to your answer. | 31-12
+Mental addition | Which method finds 39 + 9 correctly? | add 10, then subtract 1 | add 10, then add 1 ~ subtract 10, then add 1 | Nine is one less than ten.
+Choosing operations | To find what remains after 7 of 25 apples are sold, which calculation should you use? | 25 − 7 | 25 + 7 ~ 25 × 7 | Selling removes apples from the original group.
+Choosing operations | To find the total in 5 equal bags of 4 beads, which operation can you use? | multiplication | subtraction ~ comparing lengths | Equal groups can be counted with one repeated-group operation.
+Clock reading | The minute hand points to 6 and the hour hand is halfway from 3 to 4. What time is it? | half past 3 | 3 o'clock ~ half past 4 | A minute hand at six marks half an hour.
+Calendar | Which two days are usually called the weekend? | Saturday and Sunday | Monday and Tuesday ~ Wednesday and Thursday | They come at the end of the usual working week.
+Symmetry | A paper heart is folded down its centre so both sides match. What do the matching sides show? | line symmetry | unequal lengths ~ three different halves | One side fits exactly over the other.

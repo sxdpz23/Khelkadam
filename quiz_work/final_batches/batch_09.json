@@ -1,0 +1,758 @@
+[
+  {
+    "id": 401,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "People",
+    "question": "Who makes bread in a bakery?",
+    "options": [
+      "pilot",
+      "baker",
+      "gardener"
+    ],
+    "correct_index": 1,
+    "hint": "Think of dough and an oven.",
+    "source": "generated"
+  },
+  {
+    "id": 402,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "People",
+    "question": "Who drives a bus?",
+    "options": [
+      "painter",
+      "dentist",
+      "bus driver"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the person at its steering wheel.",
+    "source": "generated"
+  },
+  {
+    "id": 403,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "People",
+    "question": "Who cares for plants in a garden?",
+    "options": [
+      "gardener",
+      "singer",
+      "tailor"
+    ],
+    "correct_index": 0,
+    "hint": "Think of watering and planting.",
+    "source": "generated"
+  },
+  {
+    "id": 404,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "People",
+    "question": "Who helps us learn in school?",
+    "options": [
+      "pilot",
+      "teacher",
+      "plumber"
+    ],
+    "correct_index": 1,
+    "hint": "Think of the adult leading your class.",
+    "source": "generated"
+  },
+  {
+    "id": 405,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "School",
+    "question": "What can you do when you want a turn to speak in class?",
+    "options": [
+      "shout over everyone",
+      "push a friend",
+      "raise your hand"
+    ],
+    "correct_index": 2,
+    "hint": "Give others a chance to finish.",
+    "source": "generated"
+  },
+  {
+    "id": 406,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "School",
+    "question": "Where should you put toys when playtime ends?",
+    "options": [
+      "in their storage place",
+      "down the toilet",
+      "across the doorway"
+    ],
+    "correct_index": 0,
+    "hint": "Leave the room ready for the next activity.",
+    "source": "generated"
+  },
+  {
+    "id": 407,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "School",
+    "question": "Your friend drops crayons. How can you help?",
+    "options": [
+      "hide them",
+      "help pick them up",
+      "step on them"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a kind action.",
+    "source": "generated"
+  },
+  {
+    "id": 408,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which vehicle flies in the sky?",
+    "options": [
+      "bus",
+      "scooter",
+      "aeroplane"
+    ],
+    "correct_index": 2,
+    "hint": "It has wings and carries passengers.",
+    "source": "generated"
+  },
+  {
+    "id": 409,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which vehicle runs on rails?",
+    "options": [
+      "car",
+      "bicycle",
+      "train"
+    ],
+    "correct_index": 2,
+    "hint": "Look for wheels that follow a track.",
+    "source": "generated"
+  },
+  {
+    "id": 410,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which vehicle can have three wheels and carry passengers in town?",
+    "options": [
+      "auto-rickshaw",
+      "ship",
+      "aeroplane"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a small covered road vehicle.",
+    "source": "generated"
+  },
+  {
+    "id": 411,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Where should you wait for a bus?",
+    "options": [
+      "behind a moving bus",
+      "in the middle of the road",
+      "safely at the bus stop"
+    ],
+    "correct_index": 2,
+    "hint": "Stay away from moving traffic.",
+    "source": "generated"
+  },
+  {
+    "id": 412,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "What falls from clouds and makes puddles?",
+    "options": [
+      "stones",
+      "rain",
+      "leaves"
+    ],
+    "correct_index": 1,
+    "hint": "Think of drops of water.",
+    "source": "generated"
+  },
+  {
+    "id": 413,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "What can move leaves on a tree?",
+    "options": [
+      "moonlight",
+      "a rainbow",
+      "wind"
+    ],
+    "correct_index": 2,
+    "hint": "You can feel moving air on your face.",
+    "source": "generated"
+  },
+  {
+    "id": 414,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "Which sky often means rain may come?",
+    "options": [
+      "a completely clear sky",
+      "a sky with dark clouds"
+    ],
+    "correct_index": 1,
+    "hint": "Look for thick clouds.",
+    "source": "generated"
+  },
+  {
+    "id": 415,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "Which weather is good for wearing a raincoat?",
+    "options": [
+      "rainy",
+      "dry and sunny"
+    ],
+    "correct_index": 0,
+    "hint": "Think about staying dry outside.",
+    "source": "generated"
+  },
+  {
+    "id": 416,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "What may appear in the sky when sunshine meets raindrops?",
+    "options": [
+      "a kite made of stone",
+      "a rainbow",
+      "a staircase"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a band of many colours.",
+    "source": "generated"
+  },
+  {
+    "id": 417,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Nature",
+    "question": "Which thing is found on a beach?",
+    "options": [
+      "a classroom board",
+      "sand",
+      "a cupboard"
+    ],
+    "correct_index": 1,
+    "hint": "Think about the ground beside the sea.",
+    "source": "generated"
+  },
+  {
+    "id": 418,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Nature",
+    "question": "Which is natural?",
+    "options": [
+      "a plastic bottle",
+      "a stone",
+      "a toy car"
+    ],
+    "correct_index": 1,
+    "hint": "People make two of these objects.",
+    "source": "generated"
+  },
+  {
+    "id": 419,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Nature",
+    "question": "What do we call a large area of water with waves at the shore?",
+    "options": [
+      "sea",
+      "footpath",
+      "cupboard"
+    ],
+    "correct_index": 0,
+    "hint": "Think of visiting a beach.",
+    "source": "generated"
+  },
+  {
+    "id": 420,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Nature",
+    "question": "Which can grow by itself as a living thing?",
+    "options": [
+      "a brick",
+      "a chair",
+      "grass"
+    ],
+    "correct_index": 2,
+    "hint": "Living things need water and can grow.",
+    "source": "generated"
+  },
+  {
+    "id": 421,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Where should a sweet wrapper go?",
+    "options": [
+      "a pond",
+      "the footpath",
+      "a suitable litter bin"
+    ],
+    "correct_index": 2,
+    "hint": "Keep the place clean for everyone.",
+    "source": "generated"
+  },
+  {
+    "id": 422,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "What should you do with a tap after washing?",
+    "options": [
+      "leave it running",
+      "break its handle",
+      "turn it off"
+    ],
+    "correct_index": 2,
+    "hint": "Stop water flowing when you are done.",
+    "source": "generated"
+  },
+  {
+    "id": 423,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "What can you carry again instead of using a new bag each time?",
+    "options": [
+      "a cloth shopping bag",
+      "a torn wrapper",
+      "a broken cup"
+    ],
+    "correct_index": 0,
+    "hint": "Think of something made to be reused.",
+    "source": "generated"
+  },
+  {
+    "id": 424,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Feelings",
+    "question": "A friend is crying. What is a kind choice?",
+    "options": [
+      "take their toy",
+      "ask if they need help",
+      "laugh at them"
+    ],
+    "correct_index": 1,
+    "hint": "Think about how you would like to be treated.",
+    "source": "generated"
+  },
+  {
+    "id": 425,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Feelings",
+    "question": "You feel very angry. What can you do safely?",
+    "options": [
+      "tell a trusted adult how you feel",
+      "hit a friend",
+      "break a window"
+    ],
+    "correct_index": 0,
+    "hint": "Use words and ask for help.",
+    "source": "generated"
+  },
+  {
+    "id": 426,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "What should you do when another child is using the slide?",
+    "options": [
+      "climb over them",
+      "wait for your turn",
+      "push them"
+    ],
+    "correct_index": 1,
+    "hint": "Everyone needs space to play safely.",
+    "source": "generated"
+  },
+  {
+    "id": 427,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Clothing",
+    "question": "Which do you wear on your hands in cold weather?",
+    "options": [
+      "sandals",
+      "socks",
+      "gloves"
+    ],
+    "correct_index": 2,
+    "hint": "Think of keeping your fingers warm.",
+    "source": "generated"
+  },
+  {
+    "id": 428,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Clothing",
+    "question": "Which keeps your feet dry in puddles?",
+    "options": [
+      "cloth socks alone",
+      "slippers",
+      "waterproof boots"
+    ],
+    "correct_index": 2,
+    "hint": "Choose footwear that does not let water through.",
+    "source": "generated"
+  },
+  {
+    "id": 429,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Daily life",
+    "question": "What should you take when going out in bright sunshine?",
+    "options": [
+      "a sleeping pillow",
+      "a sun hat",
+      "a woollen blanket"
+    ],
+    "correct_index": 1,
+    "hint": "Shade can protect your head and face.",
+    "source": "generated"
+  },
+  {
+    "id": 430,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Daily life",
+    "question": "When should toys be kept off the stairs?",
+    "options": [
+      "only on birthdays",
+      "all the time",
+      "only at night"
+    ],
+    "correct_index": 1,
+    "hint": "People need a clear way to walk.",
+    "source": "generated"
+  },
+  {
+    "id": 431,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What comes next: red circle, blue square, red circle, ...?",
+    "options": [
+      "yellow circle",
+      "blue square",
+      "red circle",
+      "green square"
+    ],
+    "correct_index": 1,
+    "hint": "Follow the two shapes as they repeat.",
+    "source": "html_existing"
+  },
+  {
+    "id": 432,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which one does not match?",
+    "options": [
+      "banana",
+      "mango",
+      "turtle",
+      "apple"
+    ],
+    "correct_index": 2,
+    "hint": "Three are fruits and one is an animal.",
+    "source": "html_existing"
+  },
+  {
+    "id": 433,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Sorting",
+    "question": "Which one is a vegetable?",
+    "options": [
+      "ball",
+      "cup",
+      "carrot",
+      "shoe"
+    ],
+    "correct_index": 2,
+    "hint": "It grows in the ground and can be eaten.",
+    "source": "generated"
+  },
+  {
+    "id": 434,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What comes next: clap, tap, clap, tap, ...?",
+    "options": [
+      "sleep",
+      "jump",
+      "wave",
+      "clap"
+    ],
+    "correct_index": 3,
+    "hint": "The two actions repeat.",
+    "source": "generated"
+  },
+  {
+    "id": 435,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which two things go together?",
+    "options": [
+      "shoe and foot",
+      "shoe and spoon",
+      "shoe and leaf",
+      "shoe and cloud"
+    ],
+    "correct_index": 0,
+    "hint": "Think about where you wear a shoe.",
+    "source": "generated"
+  },
+  {
+    "id": 436,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Sequences",
+    "question": "You will wear socks under your shoes. What do you put on first?",
+    "options": [
+      "socks",
+      "shoes"
+    ],
+    "correct_index": 0,
+    "hint": "One goes inside the other.",
+    "source": "generated"
+  },
+  {
+    "id": 437,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Classification",
+    "question": "Which one has wings for flying?",
+    "options": [
+      "fish",
+      "butterfly",
+      "earthworm",
+      "snail"
+    ],
+    "correct_index": 1,
+    "hint": "It has colourful wings.",
+    "source": "generated"
+  },
+  {
+    "id": 438,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Everyday reasoning",
+    "question": "The floor is wet. What should you do?",
+    "options": [
+      "run fast",
+      "walk carefully",
+      "slide on it",
+      "jump on it"
+    ],
+    "correct_index": 1,
+    "hint": "Think about how to avoid slipping.",
+    "source": "generated"
+  },
+  {
+    "id": 439,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Size order",
+    "question": "Which is usually the smallest?",
+    "options": [
+      "a marble",
+      "a bus",
+      "a door",
+      "a chair"
+    ],
+    "correct_index": 0,
+    "hint": "Which can fit in your hand?",
+    "source": "generated"
+  },
+  {
+    "id": 440,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Sorting",
+    "question": "Which one is different?",
+    "options": [
+      "fork",
+      "plate",
+      "sock",
+      "spoon"
+    ],
+    "correct_index": 2,
+    "hint": "Three belong at a meal.",
+    "source": "generated"
+  },
+  {
+    "id": 441,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which belongs with a toothbrush?",
+    "options": [
+      "toothpaste",
+      "shoe polish",
+      "paint"
+    ],
+    "correct_index": 0,
+    "hint": "Think of things used together to clean teeth.",
+    "source": "generated"
+  },
+  {
+    "id": 442,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which belongs with a padlock?",
+    "options": [
+      "key",
+      "sock",
+      "leaf"
+    ],
+    "correct_index": 0,
+    "hint": "One opens the other.",
+    "source": "generated"
+  },
+  {
+    "id": 443,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which goes with a paintbrush?",
+    "options": [
+      "soap",
+      "rice",
+      "paint"
+    ],
+    "correct_index": 2,
+    "hint": "Think about making a picture.",
+    "source": "generated"
+  },
+  {
+    "id": 444,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which goes with a cup at teatime?",
+    "options": [
+      "saucer",
+      "shoe",
+      "pillow"
+    ],
+    "correct_index": 0,
+    "hint": "It can sit underneath the cup.",
+    "source": "generated"
+  },
+  {
+    "id": 445,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which belongs with a cricket bat?",
+    "options": [
+      "cricket ball",
+      "spoon",
+      "hair ribbon"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the game played with a bat.",
+    "source": "generated"
+  },
+  {
+    "id": 446,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which goes with a pillow?",
+    "options": [
+      "bed",
+      "sink",
+      "bicycle"
+    ],
+    "correct_index": 0,
+    "hint": "Think about bedtime.",
+    "source": "generated"
+  },
+  {
+    "id": 447,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which belongs with a pencil?",
+    "options": [
+      "soup",
+      "paper",
+      "a puddle"
+    ],
+    "correct_index": 1,
+    "hint": "Think of where you make marks.",
+    "source": "generated"
+  },
+  {
+    "id": 448,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which goes with a flowerpot?",
+    "options": [
+      "a slipper",
+      "a sock",
+      "a plant"
+    ],
+    "correct_index": 2,
+    "hint": "Think of what grows in soil.",
+    "source": "generated"
+  },
+  {
+    "id": 449,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Sorting",
+    "question": "Which group can all be worn?",
+    "options": [
+      "cap, shirt, socks",
+      "cap, plate, cup",
+      "shirt, book, ball"
+    ],
+    "correct_index": 0,
+    "hint": "Check every item, not just the first.",
+    "source": "generated"
+  },
+  {
+    "id": 450,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Sorting",
+    "question": "Which pair belongs in a toy box?",
+    "options": [
+      "soap and towel",
+      "doll and blocks",
+      "pan and spoon"
+    ],
+    "correct_index": 1,
+    "hint": "Find two playthings.",
+    "source": "generated"
+  }
+]

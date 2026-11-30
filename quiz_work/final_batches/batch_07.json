@@ -1,0 +1,761 @@
+[
+  {
+    "id": 301,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Polite speech",
+    "question": "Your friend says “Thank you.” What can you say back?",
+    "options": [
+      "Move away",
+      "Be quiet",
+      "You are welcome"
+    ],
+    "correct_index": 2,
+    "hint": "Choose a friendly reply.",
+    "source": "generated"
+  },
+  {
+    "id": 302,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Listening instructions",
+    "question": "“Touch your nose, then clap.” What do you do first?",
+    "options": [
+      "clap",
+      "touch your nose"
+    ],
+    "correct_index": 1,
+    "hint": "Listen to the order of the two actions.",
+    "source": "generated"
+  },
+  {
+    "id": 303,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Listening instructions",
+    "question": "“Put the red cup on the mat.” Which cup do you move?",
+    "options": [
+      "green cup",
+      "blue cup",
+      "red cup"
+    ],
+    "correct_index": 2,
+    "hint": "Listen for the colour word.",
+    "source": "generated"
+  },
+  {
+    "id": 304,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Listening instructions",
+    "question": "“Bring one book.” How many books should you bring?",
+    "options": [
+      "two",
+      "one",
+      "three"
+    ],
+    "correct_index": 1,
+    "hint": "Listen for the number in the instruction.",
+    "source": "generated"
+  },
+  {
+    "id": 305,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Listening instructions",
+    "question": "“Point to the door.” What should you point at?",
+    "options": [
+      "window",
+      "ceiling",
+      "door"
+    ],
+    "correct_index": 2,
+    "hint": "Listen for the name of the thing.",
+    "source": "generated"
+  },
+  {
+    "id": 306,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "Ravi has a red ball. What does Ravi have?",
+    "options": [
+      "a kite",
+      "a ball",
+      "a boat"
+    ],
+    "correct_index": 1,
+    "hint": "Listen to the thing named in the sentence.",
+    "source": "generated"
+  },
+  {
+    "id": 307,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "The cat is on the rug. Where is the cat?",
+    "options": [
+      "under a bed",
+      "on the rug",
+      "in a box"
+    ],
+    "correct_index": 1,
+    "hint": "Listen for the place in the sentence.",
+    "source": "generated"
+  },
+  {
+    "id": 308,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "Meena eats an apple. Who eats the apple?",
+    "options": [
+      "Meena",
+      "Ravi",
+      "the cat"
+    ],
+    "correct_index": 0,
+    "hint": "Listen for the person's name.",
+    "source": "generated"
+  },
+  {
+    "id": 309,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "The small dog barks. What sound does the dog make?",
+    "options": [
+      "a bark",
+      "a chirp",
+      "a meow"
+    ],
+    "correct_index": 0,
+    "hint": "The sentence tells you its action.",
+    "source": "generated"
+  },
+  {
+    "id": 310,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "A blue kite flies high. What colour is the kite?",
+    "options": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "correct_index": 2,
+    "hint": "Listen for the word that describes its colour.",
+    "source": "generated"
+  },
+  {
+    "id": 311,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "Dad puts a cup on a tray. What is on the tray?",
+    "options": [
+      "a shoe",
+      "a cup",
+      "a book"
+    ],
+    "correct_index": 1,
+    "hint": "Listen for the thing Dad moves.",
+    "source": "generated"
+  },
+  {
+    "id": 312,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "Anu sees two ducks. What animals does she see?",
+    "options": [
+      "cats",
+      "goats",
+      "ducks"
+    ],
+    "correct_index": 2,
+    "hint": "The animal name is in the sentence.",
+    "source": "generated"
+  },
+  {
+    "id": 313,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "The girl smiles at her friend. Who does she smile at?",
+    "options": [
+      "a tree",
+      "her friend",
+      "a bus"
+    ],
+    "correct_index": 1,
+    "hint": "Listen to the end of the sentence.",
+    "source": "generated"
+  },
+  {
+    "id": 314,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "A rabbit hides behind a tree. What is it behind?",
+    "options": [
+      "a tree",
+      "a wall",
+      "a chair"
+    ],
+    "correct_index": 0,
+    "hint": "Listen for the hiding place.",
+    "source": "generated"
+  },
+  {
+    "id": 315,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Short comprehension",
+    "question": "The boy has a green bag. What is green?",
+    "options": [
+      "his hat",
+      "his shoes",
+      "the bag"
+    ],
+    "correct_index": 2,
+    "hint": "Find the thing described by green.",
+    "source": "generated"
+  },
+  {
+    "id": 316,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Print awareness",
+    "question": "Which can you read as a word?",
+    "options": [
+      "sun",
+      "123",
+      "+"
+    ],
+    "correct_index": 0,
+    "hint": "A word is made from letters.",
+    "source": "generated"
+  },
+  {
+    "id": 317,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Print awareness",
+    "question": "Which mark ends this sentence: “I am Sam.”?",
+    "options": [
+      "a question mark",
+      "a full stop",
+      "a comma"
+    ],
+    "correct_index": 1,
+    "hint": "Look at the little dot at the end.",
+    "source": "generated"
+  },
+  {
+    "id": 318,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Print awareness",
+    "question": "Where do we begin reading a line of English?",
+    "options": [
+      "in the middle",
+      "at the left",
+      "at the right"
+    ],
+    "correct_index": 1,
+    "hint": "Think of the first word in a storybook line.",
+    "source": "generated"
+  },
+  {
+    "id": 319,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Book awareness",
+    "question": "What holds the pages of a book together on the outside?",
+    "options": [
+      "the cover and spine",
+      "a spoon",
+      "a shoelace"
+    ],
+    "correct_index": 0,
+    "hint": "Look at the outside and joined edge of a book.",
+    "source": "generated"
+  },
+  {
+    "id": 320,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Story awareness",
+    "question": "A story begins, then has a middle. What comes last?",
+    "options": [
+      "the title again",
+      "the end",
+      "the beginning"
+    ],
+    "correct_index": 1,
+    "hint": "Think of finishing a story.",
+    "source": "generated"
+  },
+  {
+    "id": 321,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal says meow?",
+    "options": [
+      "duck",
+      "cat",
+      "cow",
+      "dog"
+    ],
+    "correct_index": 1,
+    "hint": "It is a small animal that may purr.",
+    "source": "generated"
+  },
+  {
+    "id": 322,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a long trunk?",
+    "options": [
+      "hen",
+      "rabbit",
+      "goat",
+      "elephant"
+    ],
+    "correct_index": 3,
+    "hint": "It is a very large animal.",
+    "source": "generated"
+  },
+  {
+    "id": 323,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "What do you use to hear a song?",
+    "options": [
+      "eyes",
+      "hands",
+      "feet",
+      "ears"
+    ],
+    "correct_index": 3,
+    "hint": "They are on the sides of your head.",
+    "source": "generated"
+  },
+  {
+    "id": 324,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "What do you use to smell a flower?",
+    "options": [
+      "toe",
+      "knee",
+      "nose",
+      "elbow"
+    ],
+    "correct_index": 2,
+    "hint": "It is on your face.",
+    "source": "generated"
+  },
+  {
+    "id": 325,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What do plants need to drink?",
+    "options": [
+      "sand",
+      "water",
+      "paper",
+      "soap"
+    ],
+    "correct_index": 1,
+    "hint": "It comes from the tap.",
+    "source": "generated"
+  },
+  {
+    "id": 326,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which food is a fruit?",
+    "options": [
+      "banana",
+      "rice",
+      "bread",
+      "egg"
+    ],
+    "correct_index": 0,
+    "hint": "It has a yellow peel when ripe.",
+    "source": "generated"
+  },
+  {
+    "id": 327,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Hygiene",
+    "question": "What should you use to wash your hands?",
+    "options": [
+      "glue",
+      "soap and water",
+      "paint",
+      "sand"
+    ],
+    "correct_index": 1,
+    "hint": "They help clean away dirt.",
+    "source": "generated"
+  },
+  {
+    "id": 328,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "What can keep you dry in rain?",
+    "options": [
+      "plate",
+      "comb",
+      "umbrella",
+      "pillow"
+    ],
+    "correct_index": 2,
+    "hint": "You can hold it above your head.",
+    "source": "generated"
+  },
+  {
+    "id": 329,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which travels on water?",
+    "options": [
+      "train",
+      "bicycle",
+      "boat",
+      "bus"
+    ],
+    "correct_index": 2,
+    "hint": "It can float.",
+    "source": "generated"
+  },
+  {
+    "id": 330,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Daily routines",
+    "question": "When do we usually see stars?",
+    "options": [
+      "in the morning",
+      "at noon",
+      "at lunchtime",
+      "at night"
+    ],
+    "correct_index": 3,
+    "hint": "Look at the dark sky.",
+    "source": "generated"
+  },
+  {
+    "id": 331,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "Which part of your body helps you walk?",
+    "options": [
+      "ears",
+      "legs",
+      "nose"
+    ],
+    "correct_index": 1,
+    "hint": "Think about what moves when you take steps.",
+    "source": "generated"
+  },
+  {
+    "id": 332,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "What covers most of the outside of your body?",
+    "options": [
+      "skin",
+      "leaves",
+      "feathers"
+    ],
+    "correct_index": 0,
+    "hint": "Look at the surface of your arm.",
+    "source": "generated"
+  },
+  {
+    "id": 333,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "Which part bends in the middle of your arm?",
+    "options": [
+      "ankle",
+      "chin",
+      "elbow"
+    ],
+    "correct_index": 2,
+    "hint": "Slowly bend your arm and look.",
+    "source": "generated"
+  },
+  {
+    "id": 334,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "Which part is between your foot and your leg?",
+    "options": [
+      "wrist",
+      "ankle",
+      "neck"
+    ],
+    "correct_index": 1,
+    "hint": "Start at your toes and look upward.",
+    "source": "generated"
+  },
+  {
+    "id": 335,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "What do you use to hold a spoon?",
+    "options": [
+      "ear",
+      "knee",
+      "hand"
+    ],
+    "correct_index": 2,
+    "hint": "Think about eating with a spoon.",
+    "source": "generated"
+  },
+  {
+    "id": 336,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "What is inside your mouth for biting food?",
+    "options": [
+      "hair",
+      "teeth",
+      "nails"
+    ],
+    "correct_index": 1,
+    "hint": "Feel the hard parts gently with your tongue.",
+    "source": "generated"
+  },
+  {
+    "id": 337,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "Which body part joins your head to your body?",
+    "options": [
+      "wrist",
+      "neck",
+      "heel"
+    ],
+    "correct_index": 1,
+    "hint": "Think of where a scarf can go.",
+    "source": "generated"
+  },
+  {
+    "id": 338,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "Which part is at the front of your leg where it bends?",
+    "options": [
+      "elbow",
+      "shoulder",
+      "knee"
+    ],
+    "correct_index": 2,
+    "hint": "Bend your leg slowly.",
+    "source": "generated"
+  },
+  {
+    "id": 339,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "Which part helps you taste food?",
+    "options": [
+      "tongue",
+      "heel",
+      "forehead"
+    ],
+    "correct_index": 0,
+    "hint": "Think about what touches food in your mouth.",
+    "source": "generated"
+  },
+  {
+    "id": 340,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Senses",
+    "question": "Which sense tells you a drum is loud?",
+    "options": [
+      "smell",
+      "taste",
+      "hearing"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the sound coming from the drum.",
+    "source": "generated"
+  },
+  {
+    "id": 341,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Senses",
+    "question": "How can you notice that a towel feels soft?",
+    "options": [
+      "listen to it",
+      "touch it",
+      "smell it"
+    ],
+    "correct_index": 1,
+    "hint": "Think about the feeling on your fingers.",
+    "source": "generated"
+  },
+  {
+    "id": 342,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Senses",
+    "question": "Which sense helps you choose a red crayon?",
+    "options": [
+      "taste",
+      "sight",
+      "hearing"
+    ],
+    "correct_index": 1,
+    "hint": "You need to notice its colour.",
+    "source": "generated"
+  },
+  {
+    "id": 343,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal says moo?",
+    "options": [
+      "horse",
+      "cow",
+      "sheep"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a large farm animal that gives milk.",
+    "source": "generated"
+  },
+  {
+    "id": 344,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal says neigh?",
+    "options": [
+      "pig",
+      "horse",
+      "duck"
+    ],
+    "correct_index": 1,
+    "hint": "It can carry a rider on its back.",
+    "source": "generated"
+  },
+  {
+    "id": 345,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a shell on its back?",
+    "options": [
+      "rabbit",
+      "turtle",
+      "puppy"
+    ],
+    "correct_index": 1,
+    "hint": "Its hard covering helps protect it.",
+    "source": "generated"
+  },
+  {
+    "id": 346,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has very long ears?",
+    "options": [
+      "rabbit",
+      "cat",
+      "mouse"
+    ],
+    "correct_index": 0,
+    "hint": "Think of an animal that hops.",
+    "source": "generated"
+  },
+  {
+    "id": 347,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has black and white stripes?",
+    "options": [
+      "lion",
+      "zebra",
+      "giraffe"
+    ],
+    "correct_index": 1,
+    "hint": "Its coat has lines rather than spots.",
+    "source": "generated"
+  },
+  {
+    "id": 348,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a very long neck?",
+    "options": [
+      "giraffe",
+      "bear",
+      "tiger"
+    ],
+    "correct_index": 0,
+    "hint": "It can reach leaves high in trees.",
+    "source": "generated"
+  },
+  {
+    "id": 349,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a woolly coat?",
+    "options": [
+      "hen",
+      "sheep",
+      "fish"
+    ],
+    "correct_index": 1,
+    "hint": "Think about an animal whose wool can make a sweater.",
+    "source": "generated"
+  },
+  {
+    "id": 350,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a curly tail and says oink?",
+    "options": [
+      "cow",
+      "pig",
+      "goat"
+    ],
+    "correct_index": 1,
+    "hint": "Imagine the sound at a farm.",
+    "source": "generated"
+  }
+]

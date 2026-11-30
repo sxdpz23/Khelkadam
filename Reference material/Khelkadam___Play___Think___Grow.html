@@ -1,0 +1,2110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khelkadam — Play • Think • Grow</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    /* Kid-Friendly Tactile Styling & Animations */
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: #fffbf2;
+      background-image:
+        radial-gradient(circle at 12% 16%, rgba(251, 191, 36, 0.16) 0%, transparent 38%),
+        radial-gradient(circle at 88% 12%, rgba(139, 92, 246, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 82% 86%, rgba(16, 185, 129, 0.14) 0%, transparent 42%);
+      color: #1e293b;
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .font-display {
+      font-family: 'Fredoka', cursive, sans-serif;
+    }
+
+    .play-card {
+      box-shadow: 0 10px 0 rgba(180, 120, 40, 0.12), 0 16px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    .chunky-btn {
+      transition: transform 140ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 140ms ease, background-color 140ms ease;
+      box-shadow: 0 5px 0 rgba(15, 23, 42, 0.14);
+      touch-action: manipulation;
+    }
+
+    .chunky-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 7px 0 rgba(15, 23, 42, 0.16);
+    }
+
+    .chunky-btn:active:not(:disabled) {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 rgba(15, 23, 42, 0.14);
+    }
+
+    .chunky-emerald {
+      box-shadow: 0 5px 0 #047857;
+    }
+
+    .chunky-emerald:hover:not(:disabled) {
+      box-shadow: 0 7px 0 #047857;
+    }
+
+    .chunky-emerald:active:not(:disabled) {
+      box-shadow: 0 2px 0 #047857;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.95) translateY(8px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    @keyframes starPulse {
+      0%, 100% { transform: scale(1) rotate(0deg); }
+      50% { transform: scale(1.1) rotate(5deg); }
+    }
+
+    .animate-float {
+      animation: floatSlow 3.2s ease-in-out infinite;
+    }
+
+    .animate-pop-in {
+      animation: popIn 260ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    .animate-star-bounce {
+      animation: starPulse 1.8s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-amber-950">
+
+  <!-- Top Header Bar with Inline SVG Khelkadam Logo -->
+  <header class="w-full bg-white/95 backdrop-blur border-b-2 border-amber-200 sticky top-0 z-30">
+    <div class="max-w-4xl mx-auto px-3 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-2.5">
+      <!-- Brand Logo Artwork & Identity -->
+      <div class="flex items-center gap-3 min-w-0">
+        <div
+          id="topLogoContainer"
+          class="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border-2 border-indigo-300 bg-gradient-to-br from-indigo-700 via-purple-700 to-indigo-950 shadow-sm shrink-0 flex items-center justify-center"
+        >
+          <svg
+            id="khelkadamTopLogoSvg"
+            class="w-full h-full"
+            viewBox="0 0 120 120"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="Khelkadam — Play • Think • Grow Logo"
+          >
+            <defs>
+              <linearGradient id="kkBgGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4F46E5" />
+                <stop offset="55%" stop-color="#6D28D9" />
+                <stop offset="100%" stop-color="#2E1065" />
+              </linearGradient>
+              <linearGradient id="kkBulbGrad" x1="60" y1="14" x2="60" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FEF08A" />
+                <stop offset="100%" stop-color="#F59E0B" />
+              </linearGradient>
+              <linearGradient id="kkBannerGrad" x1="12" y1="74" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFBEB" />
+                <stop offset="100%" stop-color="#FEF3C7" />
+              </linearGradient>
+            </defs>
+
+            <!-- Rounded Backdrop -->
+            <rect width="120" height="120" rx="26" fill="url(#kkBgGrad)" />
+
+            <!-- Cyan Light Rays Behind Brain Mascot -->
+            <circle cx="60" cy="48" r="24" fill="#38BDF8" fill-opacity="0.22" />
+
+            <!-- Puzzle Piece Left -->
+            <path
+              d="M20 26H31C31 23.2 33.2 21 36 21C38.8 21 41 23.2 41 26H52V37C54.8 37 57 39.2 57 42C57 44.8 54.8 47 52 47V58H41C41 55.2 38.8 53 36 53C33.2 53 31 55.2 31 58H20V47C22.8 47 25 44.8 25 42C25 39.2 22.8 37 20 37V26Z"
+              fill="#FBBF24"
+              stroke="#B45309"
+              stroke-width="2"
+              transform="translate(-4, -4) scale(0.68)"
+            />
+
+            <!-- Lightbulb Right -->
+            <circle cx="93" cy="24" r="9" fill="url(#kkBulbGrad)" />
+            <rect x="90" y="32" width="6" height="4" rx="1.5" fill="#CBD5E1" />
+            <line x1="93" y1="10" x2="93" y2="13" stroke="#FDE047" stroke-width="2" stroke-linecap="round" />
+            <line x1="104" y1="15" x2="102" y2="17" stroke="#FDE047" stroke-width="2" stroke-linecap="round" />
+            <line x1="82" y1="15" x2="84" y2="17" stroke="#FDE047" stroke-width="2" stroke-linecap="round" />
+
+            <!-- Left Kid Character (Blue Hoodie) -->
+            <circle cx="29" cy="54" r="12" fill="#FDBA74" />
+            <path d="M17 51C18 42 25 39 33 41C38 42 40 46 40 50C35 48 25 48 17 51Z" fill="#3B2314" />
+            <circle cx="26" cy="54" r="1.6" fill="#1E293B" />
+            <circle cx="34" cy="54" r="1.6" fill="#1E293B" />
+            <path d="M27.5 59C29 61 31.5 61 33 59" stroke="#9A3412" stroke-width="2" stroke-linecap="round" />
+            <path d="M16 76C17 67 23 64 30 64C37 64 42 67 43 76Z" fill="#0284C7" />
+
+            <!-- Right Kid Character (Pink Top) -->
+            <circle cx="91" cy="54" r="12" fill="#FED7AA" />
+            <path d="M79 51C80 42 87 39 95 41C100 42 102 46 102 50C97 48 87 48 79 51Z" fill="#451A03" />
+            <circle cx="103" cy="43" r="4.5" fill="#F472B6" />
+            <circle cx="87" cy="54" r="1.6" fill="#1E293B" />
+            <circle cx="95" cy="54" r="1.6" fill="#1E293B" />
+            <path d="M88.5 59C90 61 92.5 61 94 59" stroke="#9A3412" stroke-width="2" stroke-linecap="round" />
+            <path d="M77 76C78 67 84 64 91 64C98 64 103 67 104 76Z" fill="#EC4899" />
+
+            <!-- Friendly Brain Mascot with Glasses in Center -->
+            <rect x="42" y="34" width="36" height="30" rx="14" fill="#F9A8D4" stroke="#DB2777" stroke-width="2" />
+            <circle cx="53" cy="48" r="6.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2" />
+            <circle cx="67" cy="48" r="6.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2" />
+            <line x1="59.5" y1="48" x2="60.5" y2="48" stroke="#0284C7" stroke-width="2.2" />
+            <circle cx="53" cy="48" r="2.2" fill="#0F172A" />
+            <circle cx="67" cy="48" r="2.2" fill="#0F172A" />
+            <path d="M55 56.5C57.5 59.5 62.5 59.5 65 56.5" stroke="#9D174D" stroke-width="2.2" stroke-linecap="round" />
+
+            <!-- Open Book Base -->
+            <path d="M36 72C44 68 54 68 60 71C66 68 76 68 84 72V82C76 79 66 79 60 82C54 79 44 79 36 82V72Z" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" />
+
+            <!-- Cloud Nameplate Banner -->
+            <rect x="8" y="76" width="104" height="36" rx="16" fill="url(#kkBannerGrad)" stroke="#FBBF24" stroke-width="2.5" />
+            <text
+              x="60"
+              y="93"
+              text-anchor="middle"
+              font-family="Fredoka, sans-serif"
+              font-size="15.5"
+              font-weight="700"
+              letter-spacing="0.2"
+            >
+              <tspan fill="#4C1D95">Khel</tspan><tspan fill="#EA580C">kadam</tspan>
+            </text>
+            <text
+              x="60"
+              y="105.5"
+              text-anchor="middle"
+              font-family="Nunito, sans-serif"
+              font-size="7.2"
+              font-weight="800"
+              fill="#1E1B4B"
+            >
+              Play • Think • Grow
+            </text>
+          </svg>
+        </div>
+
+        <div class="min-w-0">
+          <h1 class="font-display text-xl sm:text-2xl font-bold tracking-tight text-indigo-950 leading-none truncate">
+            Khelkadam
+          </h1>
+          <p class="text-xs sm:text-sm font-extrabold text-amber-600 mt-1 truncate">
+            Play • Think • Grow
+          </p>
+        </div>
+      </div>
+
+      <!-- Sound Toggle & Parents Monitoring Controls -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="soundToggleBtn"
+          type="button"
+          aria-pressed="false"
+          aria-label="Toggle bubble music and sound effects"
+          class="chunky-btn min-h-[44px] px-3 sm:px-3.5 py-2 rounded-2xl bg-amber-100 hover:bg-amber-200 border-2 border-amber-300 text-amber-950 font-bold text-xs sm:text-sm flex items-center gap-1.5 cursor-pointer"
+        >
+          <span id="soundIcon" aria-hidden="true">🫧</span>
+          <span id="soundLabel" class="hidden sm:inline">Sound On</span>
+        </button>
+
+        <button
+          id="openMonitoringBtn"
+          type="button"
+          class="chunky-btn min-h-[44px] px-3 sm:px-4 py-2 rounded-2xl bg-sky-100 hover:bg-sky-200 border-2 border-sky-300 text-sky-950 font-bold text-xs sm:text-sm flex items-center gap-1.5 cursor-pointer"
+        >
+          <span aria-hidden="true">🛡️</span>
+          <span>Parents Monitoring</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Play Area -->
+  <main class="w-full max-w-4xl mx-auto px-3 sm:px-6 py-4 flex-1 flex flex-col gap-4">
+
+    <!-- Age Limit Selector Strip -->
+    <section aria-label="Age Limit Selection" class="bg-white/95 rounded-3xl border-2 border-amber-200 p-3.5 sm:p-4 play-card">
+      <div class="flex flex-wrap items-center justify-between gap-2.5">
+        <div class="flex items-center gap-2">
+          <span class="font-display text-sm sm:text-base font-bold text-amber-950 bg-amber-100 px-3 py-1 rounded-full">
+            Age Limit
+          </span>
+          <span id="activeAgeBadge" class="text-xs sm:text-sm font-extrabold text-emerald-800 bg-emerald-100 px-3 py-1 rounded-full">
+            Ages 3–5
+          </span>
+        </div>
+
+        <div id="ageSelectorGroup" class="grid grid-cols-3 gap-2 w-full sm:w-auto">
+          <button
+            type="button"
+            data-age="3-5"
+            class="age-btn chunky-btn min-h-[44px] px-3.5 py-2 rounded-2xl border-2 font-display font-bold text-xs sm:text-sm cursor-pointer bg-emerald-600 border-emerald-700 text-white"
+          >
+            Ages 3–5
+          </button>
+          <button
+            type="button"
+            data-age="6-7"
+            class="age-btn chunky-btn min-h-[44px] px-3.5 py-2 rounded-2xl border-2 font-display font-bold text-xs sm:text-sm cursor-pointer bg-amber-50 border-amber-300 text-amber-950 hover:bg-amber-100"
+          >
+            Ages 6–7
+          </button>
+          <button
+            type="button"
+            data-age="8-9"
+            class="age-btn chunky-btn min-h-[44px] px-3.5 py-2 rounded-2xl border-2 font-display font-bold text-xs sm:text-sm cursor-pointer bg-sky-50 border-sky-300 text-sky-950 hover:bg-sky-100"
+          >
+            Ages 8–9
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single Big Focal Level Badge Card (One-by-One Progression + Strict Lock Status) -->
+    <section
+      aria-label="Current Level Badge"
+      class="bg-gradient-to-br from-emerald-50 via-white to-amber-50 rounded-3xl border-2 border-emerald-200 p-4 sm:p-6 play-card"
+    >
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <!-- Large Focal Level Medallion -->
+          <div
+            id="bigLevelLogo"
+            class="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-br from-emerald-500 via-teal-500 to-amber-400 border-4 border-white shadow-lg flex flex-col items-center justify-center text-white shrink-0 animate-float"
+          >
+            <span class="text-[11px] font-extrabold uppercase tracking-wider opacity-95">Level</span>
+            <span id="bigLevelNumber" class="font-display text-4xl sm:text-5xl font-bold leading-none mt-0.5">1</span>
+            <span id="bigLevelStar" class="text-xl sm:text-2xl mt-1 text-amber-200" aria-hidden="true">☆</span>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-1.5">
+              <span
+                id="activeStartBadge"
+                class="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-emerald-600 text-white font-display font-bold text-sm shadow-xs"
+              >
+                <span aria-hidden="true">▶</span>
+                <span>Start</span>
+              </span>
+              <span
+                id="levelStarStatusPill"
+                class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-950 font-display font-bold text-xs sm:text-sm"
+              >
+                <span id="levelStarStatusIcon">☆</span>
+                <span id="levelStarStatusText">Level 1</span>
+              </span>
+            </div>
+
+            <h2 id="currentLevelTitle" class="font-display text-2xl sm:text-3xl font-bold text-slate-800">
+              Level 1
+            </h2>
+            <p id="nextLevelLockNote" class="text-xs sm:text-sm font-bold text-slate-600 mt-1 flex items-center justify-center sm:justify-start gap-1.5">
+              <span aria-hidden="true">🔒</span>
+              <span>Level 2 is locked</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Strictly Locked Next Level Indicator & Replay Current -->
+        <div class="flex flex-col items-center sm:items-end gap-2 shrink-0">
+          <button
+            id="lockedNextStepBtn"
+            type="button"
+            disabled
+            aria-disabled="true"
+            class="min-h-[46px] px-4 py-2 rounded-2xl bg-slate-100 border-2 border-slate-200 text-slate-400 font-display font-bold text-sm flex items-center gap-2 cursor-not-allowed opacity-75"
+          >
+            <span aria-hidden="true">🔒</span>
+            <span id="lockedNextStepLabel">Level 2 Locked</span>
+          </button>
+          <button
+            id="replayCurrentLevelBtn"
+            type="button"
+            class="chunky-btn min-h-[40px] px-3.5 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 border border-amber-300 text-amber-950 font-bold text-xs cursor-pointer"
+          >
+            ↻ Replay Current
+          </button>
+        </div>
+      </div>
+
+      <!-- Visual Progress Bar (no question counts displayed) -->
+      <div class="mt-4 w-full h-4 bg-slate-100 rounded-full overflow-hidden border-2 border-slate-200/80">
+        <div
+          id="levelVisualProgressBar"
+          class="h-full bg-gradient-to-r from-emerald-500 via-teal-400 to-amber-400 rounded-full transition-all duration-300"
+          style="width: 0%;"
+        ></div>
+      </div>
+
+      <!-- Inline Lock Feedback Banner -->
+      <div
+        id="lockAlertBanner"
+        class="hidden mt-3 bg-rose-50 border-2 border-rose-200 text-rose-800 rounded-2xl px-4 py-2.5 text-xs sm:text-sm font-bold flex items-center gap-2"
+      >
+        <span aria-hidden="true">🔒</span>
+        <span id="lockAlertText">Next level is locked until this level is completed.</span>
+      </div>
+    </section>
+
+    <!-- Main Interactive Stage (Activity Card or Level Completed Card) -->
+    <section
+      id="interactiveStage"
+      aria-live="polite"
+      class="bg-white rounded-3xl border-2 border-amber-200 p-4 sm:p-7 play-card flex-1 flex flex-col justify-between min-h-[340px]"
+    >
+      <!-- Rendered dynamically by JavaScript -->
+    </section>
+
+  </main>
+
+  <!-- Parents Monitoring Modal (24-Hour Rolling Data Only — No Instructions) -->
+  <div
+    id="monitoringModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-xs p-3 sm:p-5"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="monitoringTitle"
+  >
+    <div class="bg-white rounded-3xl border-2 border-sky-200 max-w-xl w-full p-5 sm:p-7 play-card max-h-[90vh] overflow-y-auto animate-pop-in">
+      <div class="flex items-center justify-between gap-3 pb-3 border-b border-slate-200">
+        <div class="flex items-center gap-2.5">
+          <span class="w-10 h-10 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center text-xl font-bold" aria-hidden="true">
+            🛡️
+          </span>
+          <div>
+            <h3 id="monitoringTitle" class="font-display text-xl sm:text-2xl font-bold text-slate-800">
+              Parents Monitoring
+            </h3>
+            <p class="text-xs font-bold text-slate-500">Last 24 Hours</p>
+          </div>
+        </div>
+        <button
+          id="closeMonitoringBtn"
+          type="button"
+          aria-label="Close Parents Monitoring"
+          class="chunky-btn min-h-[42px] min-w-[42px] rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-lg flex items-center justify-center cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Parent PIN Gate -->
+      <div id="parentGateBox" class="py-5">
+        <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-4 sm:p-5">
+          <p class="text-xs font-extrabold uppercase tracking-wider text-sky-700 mb-1">
+            Parent PIN
+          </p>
+
+          <!-- First-Time 4-Digit PIN Setup -->
+          <div id="parentPinSetupView" class="hidden">
+            <p class="font-display text-lg sm:text-xl font-bold text-slate-800 mb-3">
+              Set 4-Digit PIN
+            </p>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <input
+                id="parentNewPinInput"
+                type="password"
+                inputmode="numeric"
+                maxlength="4"
+                pattern="[0-9]*"
+                placeholder="4 digits"
+                aria-label="Set new 4-digit parent PIN"
+                class="min-h-[46px] w-36 px-4 py-2 rounded-2xl border-2 border-sky-300 bg-white font-display font-bold text-lg tracking-widest text-slate-800 focus:outline-none focus:border-sky-600"
+              />
+              <button
+                id="parentSavePinBtn"
+                type="button"
+                class="chunky-btn chunky-emerald min-h-[46px] px-5 py-2 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-base cursor-pointer"
+              >
+                Save PIN
+              </button>
+            </div>
+            <p id="parentSetupPinError" class="hidden mt-2 text-xs sm:text-sm font-bold text-rose-600">
+              Enter 4 digits (0–9).
+            </p>
+          </div>
+
+          <!-- Existing 4-Digit PIN Unlock -->
+          <div id="parentPinUnlockView">
+            <p class="font-display text-lg sm:text-xl font-bold text-slate-800 mb-3">
+              Enter 4-Digit PIN
+            </p>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <input
+                id="parentGateInput"
+                type="password"
+                inputmode="numeric"
+                maxlength="4"
+                pattern="[0-9]*"
+                placeholder="••••"
+                aria-label="Enter 4-digit parent PIN"
+                class="min-h-[46px] w-36 px-4 py-2 rounded-2xl border-2 border-sky-300 bg-white font-display font-bold text-lg tracking-widest text-slate-800 focus:outline-none focus:border-sky-600"
+              />
+              <button
+                id="parentGateVerifyBtn"
+                type="button"
+                class="chunky-btn min-h-[46px] px-5 py-2 rounded-2xl bg-sky-600 hover:bg-sky-700 text-white font-display font-bold text-base cursor-pointer"
+              >
+                Unlock
+              </button>
+            </div>
+            <p id="parentGateError" class="hidden mt-2 text-xs sm:text-sm font-bold text-rose-600">
+              Incorrect PIN. Try again.
+            </p>
+            <div class="mt-3 pt-2.5 border-t border-sky-200/80 flex items-center justify-between gap-2">
+              <button
+                id="parentResetPinTriggerBtn"
+                type="button"
+                class="text-xs font-extrabold text-sky-700 hover:text-sky-900 underline cursor-pointer"
+              >
+                Clear PIN
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 24-Hour Monitoring Report (Metrics + 24h Log + PIN Controls + Reset 24h Data) -->
+      <div id="parentReportContent" class="hidden pt-4">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-5">
+          <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-3 text-center">
+            <div id="monitorLevelsCompleted" class="font-display text-xl sm:text-2xl font-bold text-emerald-700">0</div>
+            <div class="text-xs font-bold text-emerald-950 mt-0.5">Levels (24h)</div>
+          </div>
+          <div class="bg-amber-50 border-2 border-amber-200 rounded-2xl p-3 text-center">
+            <div id="monitorStarsEarned" class="font-display text-xl sm:text-2xl font-bold text-amber-600">0 ★</div>
+            <div class="text-xs font-bold text-amber-950 mt-0.5">Stars (24h)</div>
+          </div>
+          <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-3 text-center">
+            <div id="monitorAccuracy" class="font-display text-xl sm:text-2xl font-bold text-sky-700">100%</div>
+            <div class="text-xs font-bold text-sky-950 mt-0.5">Accuracy (24h)</div>
+          </div>
+          <div class="bg-violet-50 border-2 border-violet-200 rounded-2xl p-3 text-center">
+            <div id="monitorTimeSpent" class="font-display text-xl sm:text-2xl font-bold text-violet-700">0m 0s</div>
+            <div class="text-xs font-bold text-violet-950 mt-0.5">Time (24h)</div>
+          </div>
+        </div>
+
+        <div class="mb-5 space-y-2">
+          <div class="flex items-center justify-between bg-slate-50 border border-slate-200 rounded-2xl px-4 py-2.5 text-xs sm:text-sm">
+            <span class="font-bold text-slate-700">Age Group</span>
+            <span id="monitorSelectedAge" class="font-display font-bold text-emerald-700">Ages 3–5</span>
+          </div>
+          <div class="flex items-center justify-between bg-slate-50 border border-slate-200 rounded-2xl px-4 py-2.5 text-xs sm:text-sm">
+            <span class="font-bold text-slate-700">Active Level</span>
+            <span id="monitorCurrentLevel" class="font-display font-bold text-amber-700">Level 1</span>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <h4 class="font-display text-base sm:text-lg font-bold text-slate-800 mb-2">24h Activity</h4>
+          <div id="monitorActivityLog" class="space-y-2 text-xs sm:text-sm max-h-48 overflow-y-auto pr-1">
+            <!-- Populated dynamically from 24h events -->
+          </div>
+        </div>
+
+        <!-- Change / Set Custom 4-Digit PIN & Clear PIN Bar -->
+        <div class="mb-5 bg-sky-50 border-2 border-sky-200 rounded-2xl p-3.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-display text-sm sm:text-base font-bold text-slate-800">
+              Parent PIN
+            </span>
+            <div class="flex flex-wrap items-center gap-2">
+              <input
+                id="parentChangePinInput"
+                type="password"
+                inputmode="numeric"
+                maxlength="4"
+                pattern="[0-9]*"
+                placeholder="New 4-digit PIN"
+                aria-label="New 4-digit parent PIN"
+                class="min-h-[40px] w-32 px-3 py-1.5 rounded-xl border-2 border-sky-300 bg-white font-display font-bold text-sm tracking-widest text-slate-800 focus:outline-none focus:border-sky-600"
+              />
+              <button
+                id="parentUpdatePinBtn"
+                type="button"
+                class="chunky-btn min-h-[40px] px-3.5 py-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-display font-bold text-xs sm:text-sm cursor-pointer"
+              >
+                Change PIN
+              </button>
+              <button
+                id="parentClearPinBtn"
+                type="button"
+                class="chunky-btn min-h-[40px] px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 border-2 border-rose-200 text-rose-800 font-bold text-xs cursor-pointer"
+              >
+                Clear PIN
+              </button>
+              <button
+                id="parentLockNowBtn"
+                type="button"
+                class="chunky-btn min-h-[40px] px-3 py-1.5 rounded-xl bg-white hover:bg-sky-100 border-2 border-sky-300 text-sky-900 font-bold text-xs cursor-pointer"
+              >
+                Lock
+              </button>
+            </div>
+          </div>
+          <p id="parentPinStatusMsg" class="hidden mt-2 text-xs font-extrabold text-emerald-700"></p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <button
+            id="reset24hDataBtn"
+            type="button"
+            class="chunky-btn min-h-[44px] px-4 py-2 rounded-2xl bg-rose-100 hover:bg-rose-200 border-2 border-rose-300 text-rose-800 font-bold text-xs sm:text-sm cursor-pointer"
+          >
+            Reset 24h Data
+          </button>
+
+          <button
+            id="doneMonitoringBtn"
+            type="button"
+            class="chunky-btn chunky-emerald min-h-[44px] px-6 py-2 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-sm sm:text-base cursor-pointer"
+          >
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // WEB AUDIO BUBBLE POP / CHIME & FEEDBACK SOUNDS
+    // =========================================================================
+    const SoundEffects = (() => {
+      let ctx = null;
+      let muted = false;
+
+      function ensureContext() {
+        try {
+          if (!ctx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (AudioCtx) ctx = new AudioCtx();
+          }
+          if (ctx && ctx.state === 'suspended') {
+            ctx.resume().catch(() => {});
+          }
+        } catch (e) {
+          ctx = null;
+        }
+      }
+
+      function tone(freq, duration = 0.14, type = 'sine', delay = 0, gainPeak = 0.12, endFreq = null) {
+        if (muted) return;
+        ensureContext();
+        if (!ctx) return;
+
+        try {
+          const now = ctx.currentTime + delay;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, now);
+          if (typeof endFreq === 'number') {
+            osc.frequency.exponentialRampToValueAtTime(Math.max(40, endFreq), now + duration);
+          }
+
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(gainPeak, now + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+
+          osc.start(now);
+          osc.stop(now + duration + 0.02);
+        } catch (e) {
+          // Ignore audio context errors on restricted devices
+        }
+      }
+
+      return {
+        playBubbleOption(optionIndex = 0) {
+          if (muted) return;
+          const baseNotes = [392.0, 440.0, 493.88, 523.25];
+          const root = baseNotes[Math.abs(optionIndex) % baseNotes.length];
+          tone(root * 0.72, 0.095, 'sine', 0, 0.13, root * 1.48);
+          tone(root * 1.5, 0.14, 'triangle', 0.045, 0.08, root * 1.75);
+        },
+        playTap() {
+          tone(480, 0.08, 'sine', 0, 0.09, 640);
+        },
+        playCorrect() {
+          tone(523.25, 0.12, 'triangle', 0, 0.12);
+          tone(659.25, 0.16, 'triangle', 0.09, 0.12);
+        },
+        playGentleTry() {
+          tone(330, 0.12, 'sine', 0, 0.08, 280);
+          tone(293.66, 0.14, 'sine', 0.1, 0.07, 250);
+        },
+        playLevelStar() {
+          tone(523.25, 0.13, 'triangle', 0, 0.13);
+          tone(659.25, 0.13, 'triangle', 0.11, 0.13);
+          tone(783.99, 0.15, 'triangle', 0.22, 0.13);
+          tone(1046.5, 0.28, 'sine', 0.34, 0.14);
+        },
+        toggleMute() {
+          muted = !muted;
+          if (!muted) this.playBubbleOption(1);
+          return muted;
+        },
+      };
+    })();
+
+    // =========================================================================
+    // CONSTANTS, AGE GROUP DEFINITIONS & FAMILIAR CHILD OBJECTS
+    // =========================================================================
+    const TOTAL_LEVELS = 120;
+    const WINDOW_24H_MS = 24 * 60 * 60 * 1000;
+    const STORAGE_KEY = 'khelkadam_kid_quest_v6';
+    const AWAY_REFRESH_COOLDOWN_MS = 600;
+
+    const AGE_CONFIGS = {
+      '3-5': {
+        label: 'Ages 3–5',
+        baseQuestions: 3,
+        maxQuestions: 7,
+      },
+      '6-7': {
+        label: 'Ages 6–7',
+        baseQuestions: 4,
+        maxQuestions: 9,
+      },
+      '8-9': {
+        label: 'Ages 8–9',
+        baseQuestions: 5,
+        maxQuestions: 11,
+      },
+    };
+
+    const FAMILIAR_ITEMS = [
+      { emoji: '🥭', label: 'mangoes', singular: 'mango' },
+      { emoji: '🍎', label: 'apples', singular: 'apple' },
+      { emoji: '🍌', label: 'bananas', singular: 'banana' },
+      { emoji: '🐦', label: 'birds', singular: 'bird' },
+      { emoji: '🐢', label: 'turtles', singular: 'turtle' },
+      { emoji: '🌸', label: 'flowers', singular: 'flower' },
+      { emoji: '⭐', label: 'stars', singular: 'star' },
+      { emoji: '🎈', label: 'balloons', singular: 'balloon' },
+    ];
+
+    const COLOR_SHAPES = [
+      { emoji: '🔴', name: 'Red Circle' },
+      { emoji: '🔵', name: 'Blue Circle' },
+      { emoji: '🟡', name: 'Yellow Circle' },
+      { emoji: '🟢', name: 'Green Circle' },
+      { emoji: '🟦', name: 'Blue Square' },
+      { emoji: '🟨', name: 'Yellow Square' },
+    ];
+
+    function createEmptyAgeProgress() {
+      return {
+        currentLevelIndex: 0,      // 0..119 (Level 1..120)
+        highestUnlockedIndex: 0,   // Strict one-by-one unlock ceiling
+        completedMap: {},          // { [levelNumber]: true }
+        starsMap: {},              // { [levelNumber]: true }
+      };
+    }
+
+    // =========================================================================
+    // AGE-SPECIFIC QUESTION GENERATOR (UNIQUE OPTIONS, NO QUESTION COUNTS SHOWN)
+    // =========================================================================
+    function getLevelConfig(levelNum, ageGroup) {
+      const safeAge = AGE_CONFIGS[ageGroup] ? ageGroup : '3-5';
+      const lvl = Math.max(1, Math.min(TOTAL_LEVELS, Number(levelNum) || 1));
+      const ageCfg = AGE_CONFIGS[safeAge];
+      const questionCount = Math.min(
+        ageCfg.maxQuestions,
+        ageCfg.baseQuestions + Math.floor((lvl - 1) / 3)
+      );
+      return { level: lvl, ageGroup: safeAge, questionCount };
+    }
+
+    function randInt(min, max) {
+      const low = Math.ceil(min);
+      const high = Math.floor(max);
+      if (high <= low) return low;
+      return Math.floor(Math.random() * (high - low + 1)) + low;
+    }
+
+    function shuffleArray(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function buildDistinctNumberOptions(correct, minVal = 0, maxVal = 120) {
+      const safeMin = Math.min(minVal, correct);
+      const safeMax = Math.max(maxVal, correct + 4);
+      const chosen = new Set([correct]);
+
+      const offsets = [-3, -2, -1, 1, 2, 3, -4, 4, 5, -5];
+      for (const delta of shuffleArray(offsets)) {
+        if (chosen.size >= 4) break;
+        const cand = correct + delta;
+        if (cand >= safeMin && cand <= safeMax && !chosen.has(cand)) {
+          chosen.add(cand);
+        }
+      }
+
+      let guard = 0;
+      while (chosen.size < 4 && guard < 120) {
+        guard++;
+        const cand = randInt(safeMin, safeMax);
+        if (!chosen.has(cand)) {
+          chosen.add(cand);
+        }
+      }
+
+      let fallback = safeMin;
+      while (chosen.size < 4) {
+        if (fallback !== correct && !chosen.has(fallback)) {
+          chosen.add(fallback);
+        }
+        fallback++;
+      }
+
+      return shuffleArray(Array.from(chosen));
+    }
+
+    function generateQuestionsForLevel(cfg) {
+      const list = [];
+      const tier = Math.floor((cfg.level - 1) / 5);
+
+      for (let i = 0; i < cfg.questionCount; i++) {
+        if (cfg.ageGroup === '3-5') {
+          const mode = (i + cfg.level) % 3;
+
+          if (mode === 0) {
+            const item = FAMILIAR_ITEMS[randInt(0, FAMILIAR_ITEMS.length - 1)];
+            const maxCount = Math.min(8, 3 + Math.floor(tier / 2));
+            const count = randInt(1, maxCount);
+            list.push({
+              kind: 'count',
+              prompt: `Count the ${item.label}!`,
+              visualItems: Array.from({ length: count }, () => item.emoji),
+              options: buildDistinctNumberOptions(count, 1, 8),
+              answer: count,
+              hint: `Count each ${item.singular} one by one.`,
+            });
+          } else if (mode === 1) {
+            const pair = shuffleArray(FAMILIAR_ITEMS).slice(0, 2);
+            const valA = randInt(1, 6);
+            let valB = randInt(1, 6);
+            if (valB === valA) {
+              valB = valA < 6 ? valA + 1 : valA - 1;
+            }
+            const askBigger = (i + tier) % 2 === 0;
+            const ans = askBigger ? Math.max(valA, valB) : Math.min(valA, valB);
+
+            const opts = shuffleArray([
+              { value: valA, display: `${valA} ${pair[0].emoji}` },
+              { value: valB, display: `${valB} ${pair[1].emoji}` },
+            ]);
+
+            list.push({
+              kind: 'compare',
+              prompt: askBigger ? 'Which group has MORE?' : 'Which group has LESS?',
+              groups: [
+                { value: valA, emoji: pair[0].emoji, label: `${valA} ${pair[0].label}` },
+                { value: valB, emoji: pair[1].emoji, label: `${valB} ${pair[1].label}` },
+              ],
+              options: opts,
+              answer: ans,
+              hint: askBigger ? 'Look for the larger group.' : 'Look for the smaller group.',
+            });
+          } else {
+            const useOddOne = (i + cfg.level) % 2 === 1;
+            if (!useOddOne) {
+              const twoShapes = shuffleArray(COLOR_SHAPES).slice(0, 2);
+              const seq = [twoShapes[0].emoji, twoShapes[1].emoji, twoShapes[0].emoji];
+              const ans = twoShapes[1].emoji;
+              const distractors = shuffleArray(
+                COLOR_SHAPES.filter((s) => s.emoji !== ans)
+              )
+                .slice(0, 3)
+                .map((s) => s.emoji);
+
+              list.push({
+                kind: 'pattern',
+                prompt: 'Which color or shape comes next?',
+                sequence: seq,
+                options: shuffleArray([ans, ...distractors]),
+                answer: ans,
+                hint: `Follow ${twoShapes[0].name}, ${twoShapes[1].name}, ${twoShapes[0].name}...`,
+              });
+            } else {
+              const mainItem = FAMILIAR_ITEMS[randInt(0, FAMILIAR_ITEMS.length - 1)];
+              const oddItem = shuffleArray(
+                FAMILIAR_ITEMS.filter((x) => x.emoji !== mainItem.emoji)
+              )[0];
+              list.push({
+                kind: 'oddOne',
+                prompt: 'Which one does NOT match?',
+                subVisual: 'Spot the different one',
+                options: shuffleArray([
+                  mainItem.emoji,
+                  mainItem.emoji,
+                  mainItem.emoji,
+                  oddItem.emoji,
+                ]),
+                answer: oddItem.emoji,
+                hint: `Three are ${mainItem.label} and one is different.`,
+              });
+            }
+          }
+        } else if (cfg.ageGroup === '6-7') {
+          const mode = (i + cfg.level) % 3;
+
+          if (mode === 0) {
+            const isSub = (i + cfg.level) % 2 === 1;
+            if (!isSub) {
+              const maxSum = Math.min(20, 10 + tier);
+              const a = randInt(2, Math.max(3, maxSum - 2));
+              const b = randInt(2, Math.max(2, maxSum - a));
+              const sum = a + b;
+              const item = FAMILIAR_ITEMS[randInt(0, FAMILIAR_ITEMS.length - 1)];
+              list.push({
+                kind: 'math',
+                prompt: `Add: ${a} + ${b} = ?`,
+                subVisual: `${item.emoji}  ${a}  +  ${b}  =  ?`,
+                options: buildDistinctNumberOptions(sum, 1, 24),
+                answer: sum,
+                hint: `Count up ${b} from ${a}.`,
+              });
+            } else {
+              const total = randInt(6, Math.min(20, 11 + tier));
+              const take = randInt(1, total - 1);
+              const rem = total - take;
+              list.push({
+                kind: 'math',
+                prompt: `Subtract: ${total} − ${take} = ?`,
+                subVisual: `🧺  ${total}  −  ${take}  =  ?`,
+                options: buildDistinctNumberOptions(rem, 0, 20),
+                answer: rem,
+                hint: `Count back ${take} from ${total}.`,
+              });
+            }
+          } else if (mode === 1) {
+            const step = randInt(2, 4);
+            const start = randInt(1, 10);
+            const seq = [start, start + step, start + step * 2];
+            const ans = start + step * 3;
+            list.push({
+              kind: 'numberSeq',
+              prompt: 'What number comes next?',
+              sequence: seq,
+              options: buildDistinctNumberOptions(ans, 1, 50),
+              answer: ans,
+              hint: `Add ${step} each time.`,
+            });
+          } else {
+            const isEvenMode = (i + tier) % 2 === 0;
+            if (isEvenMode) {
+              const wantEven = (i + cfg.level) % 2 === 0;
+              const target = randInt(2, 10) * 2 + (wantEven ? 0 : 1);
+              const pool = [];
+              for (let n = 1; n <= 22; n++) {
+                const nEven = n % 2 === 0;
+                if (nEven !== wantEven && n !== target) pool.push(n);
+              }
+              const distractors = shuffleArray(pool).slice(0, 3);
+              list.push({
+                kind: 'math',
+                prompt: wantEven ? 'Pick the EVEN number!' : 'Pick the ODD number!',
+                subVisual: wantEven ? 'Even numbers pair up cleanly' : 'Odd numbers leave 1 extra',
+                options: shuffleArray([target, ...distractors]),
+                answer: target,
+                hint: wantEven ? 'Even numbers end in 0, 2, 4, 6, or 8.' : 'Odd numbers end in 1, 3, 5, 7, or 9.',
+              });
+            } else {
+              const baseA = randInt(5, 18);
+              let baseB = randInt(5, 18);
+              if (baseB === baseA) baseB = baseA < 18 ? baseA + 2 : baseA - 2;
+              const askGreater = (i + cfg.level) % 2 === 0;
+              const ans = askGreater ? Math.max(baseA, baseB) : Math.min(baseA, baseB);
+              list.push({
+                kind: 'math',
+                prompt: askGreater ? 'Which number is GREATER?' : 'Which number is SMALLER?',
+                subVisual: `${baseA}   and   ${baseB}`,
+                options: buildDistinctNumberOptions(ans, 1, 25),
+                answer: ans,
+                hint: askGreater ? 'Find the bigger number.' : 'Find the smaller number.',
+              });
+            }
+          }
+        } else {
+          // Ages 8–9: multiplication, division, arithmetic within 100, patterns & logic puzzles
+          const mode = (i + cfg.level) % 3;
+
+          if (mode === 0) {
+            const subMode = (i + tier) % 3;
+            if (subMode === 0) {
+              const doAdd = (i + cfg.level) % 2 === 0;
+              if (doAdd) {
+                const a = randInt(14, 58);
+                const b = randInt(11, Math.min(39, 95 - a));
+                const ans = a + b;
+                list.push({
+                  kind: 'math',
+                  prompt: `Solve: ${a} + ${b} = ?`,
+                  subVisual: `🔢  ${a}  +  ${b}`,
+                  options: buildDistinctNumberOptions(ans, 10, 100),
+                  answer: ans,
+                  hint: 'Add tens first, then ones.',
+                });
+              } else {
+                const a = randInt(35, 95);
+                const b = randInt(12, a - 8);
+                const ans = a - b;
+                list.push({
+                  kind: 'math',
+                  prompt: `Solve: ${a} − ${b} = ?`,
+                  subVisual: `🔢  ${a}  −  ${b}`,
+                  options: buildDistinctNumberOptions(ans, 2, 90),
+                  answer: ans,
+                  hint: `Take ${b} away from ${a}.`,
+                });
+              }
+            } else if (subMode === 1) {
+              const f1 = randInt(2, Math.min(10, 5 + Math.floor(tier / 2)));
+              const f2 = randInt(2, Math.min(10, 5 + Math.floor(tier / 2)));
+              const ans = f1 * f2;
+              list.push({
+                kind: 'math',
+                prompt: `Multiply: ${f1} × ${f2} = ?`,
+                subVisual: `✨  ${f1}  groups of  ${f2}`,
+                options: buildDistinctNumberOptions(ans, 4, 100),
+                answer: ans,
+                hint: `${f1} sets of ${f2}.`,
+              });
+            } else {
+              const divisor = randInt(2, 9);
+              const quotient = randInt(2, 10);
+              const dividend = divisor * quotient;
+              list.push({
+                kind: 'math',
+                prompt: `Divide: ${dividend} ÷ ${divisor} = ?`,
+                subVisual: `🧩  ${dividend}  ÷  ${divisor}`,
+                options: buildDistinctNumberOptions(quotient, 1, 15),
+                answer: quotient,
+                hint: `Which number times ${divisor} makes ${dividend}?`,
+              });
+            }
+          } else if (mode === 1) {
+            const start = randInt(2, 9);
+            const addVal = randInt(2, 6);
+            const s1 = start;
+            const s2 = s1 + addVal;
+            const s3 = s2 * 2;
+            const s4 = s3 + addVal;
+            const ans = s4 * 2;
+            list.push({
+              kind: 'numberSeq',
+              prompt: 'Complete the pattern:',
+              sequence: [s1, s2, s3, s4],
+              options: buildDistinctNumberOptions(ans, 4, 180),
+              answer: ans,
+              hint: `Look at how each step changes from ${s1} to ${s4}.`,
+            });
+          } else {
+            const puzzles = [
+              () => {
+                const startBoxes = randInt(12, 35);
+                const givenAway = randInt(4, 10);
+                const ans = startBoxes - givenAway;
+                return {
+                  prompt: `Rani had ${startBoxes} crayons and gave ${givenAway} away. How many remain?`,
+                  subVisual: `🖍️ ${startBoxes}  −  ${givenAway}`,
+                  options: buildDistinctNumberOptions(ans, 1, 50),
+                  answer: ans,
+                  hint: `Subtract ${givenAway} from ${startBoxes}.`,
+                };
+              },
+              () => {
+                const missing = randInt(6, 24);
+                const addend = randInt(5, 18);
+                const total = missing + addend;
+                return {
+                  prompt: `Find ?:  ?  +  ${addend}  =  ${total}`,
+                  subVisual: `🔎  ?  +  ${addend}  =  ${total}`,
+                  options: buildDistinctNumberOptions(missing, 1, 50),
+                  answer: missing,
+                  hint: `Subtract ${addend} from ${total}.`,
+                };
+              },
+            ];
+            const picked = puzzles[(i + tier) % puzzles.length]();
+            list.push({
+              kind: 'math',
+              ...picked,
+            });
+          }
+        }
+      }
+
+      return list;
+    }
+
+    // =========================================================================
+    // STATE MANAGEMENT, STRICT ONE-BY-ONE LOCK & 24-HOUR STORAGE
+    // =========================================================================
+    const appState = {
+      ageGroup: '3-5',
+      byAge: {
+        '3-5': createEmptyAgeProgress(),
+        '6-7': createEmptyAgeProgress(),
+        '8-9': createEmptyAgeProgress(),
+      },
+      questions: [],
+      qIndex: 0,
+      selectedOptionKey: null,
+      isCorrect: null,
+      showHint: false,
+      levelCompleted: false,
+      isAdvancing: false,
+      autoNextTimer: null,
+      autoNextSec: 3,
+      events24h: [],
+      secondTickCounter: 0,
+      parentUnlocked: false,
+      parentPinHash: null,
+      parentPinMode: 'unlock', // 'setup' | 'unlock'
+      lastAwayRefreshTs: 0,
+      leftAppFlag: false,
+    };
+
+    function hashPin(pinStr) {
+      const clean = String(pinStr || '').trim();
+      if (!/^\d{4}$/.test(clean)) return null;
+      let h1 = 0x811c9dc5;
+      let h2 = 0x01000193;
+      const salted = `khelkadam_pin_v1:${clean}`;
+      for (let i = 0; i < salted.length; i++) {
+        const ch = salted.charCodeAt(i);
+        h1 ^= ch;
+        h1 = Math.imul(h1, 0x01000193) >>> 0;
+        h2 = (Math.imul(h2, 31) + ch + i) >>> 0;
+      }
+      return `${h1.toString(16).padStart(8, '0')}:${h2.toString(16).padStart(8, '0')}`;
+    }
+
+    function verifyPinInput(pinStr) {
+      if (!appState.parentPinHash) return false;
+      const candidate = hashPin(pinStr);
+      return Boolean(candidate && candidate === appState.parentPinHash);
+    }
+
+    function getActiveAgeProgress() {
+      return appState.byAge[appState.ageGroup];
+    }
+
+    function computeHighestUnlockedIndex(ageProg) {
+      let unlocked = 0;
+      for (let i = 0; i < TOTAL_LEVELS - 1; i++) {
+        const lvlNum = i + 1;
+        if (ageProg.completedMap[lvlNum]) {
+          unlocked = i + 1;
+        } else {
+          break;
+        }
+      }
+      return unlocked;
+    }
+
+    function prune24hData(now = Date.now()) {
+      const cutoff = now - WINDOW_24H_MS;
+      appState.events24h = (appState.events24h || []).filter(
+        (ev) => ev && typeof ev.ts === 'number' && ev.ts >= cutoff
+      );
+    }
+
+    function recordEvent24h(type, payload = {}) {
+      const now = Date.now();
+      prune24hData(now);
+      appState.events24h.push({
+        ts: now,
+        type,
+        ageGroup: appState.ageGroup,
+        ...payload,
+      });
+    }
+
+    function saveProgress() {
+      try {
+        prune24hData();
+        localStorage.setItem(
+          STORAGE_KEY,
+          JSON.stringify({
+            ageGroup: appState.ageGroup,
+            byAge: appState.byAge,
+            events24h: appState.events24h,
+            parentPinHash: appState.parentPinHash || null,
+          })
+        );
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== 'object') return;
+
+        if (parsed.ageGroup && AGE_CONFIGS[parsed.ageGroup]) {
+          appState.ageGroup = parsed.ageGroup;
+        }
+
+        if (typeof parsed.parentPinHash === 'string' && parsed.parentPinHash.length > 0) {
+          appState.parentPinHash = parsed.parentPinHash;
+        }
+
+        if (parsed.byAge && typeof parsed.byAge === 'object') {
+          for (const ageKey of Object.keys(AGE_CONFIGS)) {
+            const savedAge = parsed.byAge[ageKey];
+            const fresh = createEmptyAgeProgress();
+            if (savedAge && typeof savedAge === 'object') {
+              fresh.completedMap = savedAge.completedMap && typeof savedAge.completedMap === 'object' ? savedAge.completedMap : {};
+              fresh.starsMap = savedAge.starsMap && typeof savedAge.starsMap === 'object' ? savedAge.starsMap : {};
+              fresh.highestUnlockedIndex = computeHighestUnlockedIndex(fresh);
+              const reqIdx = Math.max(0, Math.min(TOTAL_LEVELS - 1, Number(savedAge.currentLevelIndex) || 0));
+              fresh.currentLevelIndex = Math.min(reqIdx, fresh.highestUnlockedIndex);
+            }
+            appState.byAge[ageKey] = fresh;
+          }
+        }
+
+        appState.events24h = Array.isArray(parsed.events24h) ? parsed.events24h : [];
+        prune24hData();
+      } catch (e) {
+        // Fallback to clean defaults on corrupt storage
+      }
+    }
+
+    function clearAutoNext() {
+      if (appState.autoNextTimer !== null) {
+        clearInterval(appState.autoNextTimer);
+        appState.autoNextTimer = null;
+      }
+    }
+
+    function hideLockBanner() {
+      const banner = document.getElementById('lockAlertBanner');
+      if (banner) banner.classList.add('hidden');
+    }
+
+    function showLockBanner(attemptedLevelNum) {
+      const ageProg = getActiveAgeProgress();
+      const currentAllowedLevel = ageProg.highestUnlockedIndex + 1;
+      const banner = document.getElementById('lockAlertBanner');
+      const textEl = document.getElementById('lockAlertText');
+      if (banner && textEl) {
+        textEl.textContent = `Level ${attemptedLevelNum} is locked. Complete Level ${currentAllowedLevel} first.`;
+        banner.classList.remove('hidden');
+      }
+      SoundEffects.playGentleTry();
+    }
+
+    function loadLevel(targetIdx, { forceReplay = false } = {}) {
+      clearAutoNext();
+      appState.isAdvancing = false;
+      hideLockBanner();
+
+      const ageProg = getActiveAgeProgress();
+      ageProg.highestUnlockedIndex = computeHighestUnlockedIndex(ageProg);
+
+      const clampedIdx = Math.max(0, Math.min(TOTAL_LEVELS - 1, targetIdx));
+      if (!forceReplay && clampedIdx > ageProg.highestUnlockedIndex) {
+        showLockBanner(clampedIdx + 1);
+        renderUI();
+        return;
+      }
+
+      ageProg.currentLevelIndex = clampedIdx;
+      const cfg = getLevelConfig(clampedIdx + 1, appState.ageGroup);
+
+      appState.questions = generateQuestionsForLevel(cfg);
+      appState.qIndex = 0;
+      appState.selectedOptionKey = null;
+      appState.isCorrect = null;
+      appState.showHint = false;
+      appState.levelCompleted = false;
+      appState.autoNextSec = 3;
+
+      saveProgress();
+      renderUI();
+    }
+
+    function completeCurrentLevel() {
+      if (appState.levelCompleted || appState.isAdvancing) return;
+      clearAutoNext();
+
+      const ageProg = getActiveAgeProgress();
+      const lvlNum = ageProg.currentLevelIndex + 1;
+      const hadStarBefore = Boolean(ageProg.starsMap[lvlNum]);
+
+      ageProg.completedMap[lvlNum] = true;
+      ageProg.starsMap[lvlNum] = true;
+      ageProg.highestUnlockedIndex = computeHighestUnlockedIndex(ageProg);
+
+      appState.levelCompleted = true;
+      appState.selectedOptionKey = null;
+      appState.isCorrect = null;
+      appState.showHint = false;
+
+      recordEvent24h('level_complete', {
+        level: lvlNum,
+        earnedStar: !hadStarBefore,
+      });
+      saveProgress();
+
+      SoundEffects.playLevelStar();
+      renderUI();
+
+      if (ageProg.currentLevelIndex < TOTAL_LEVELS - 1) {
+        appState.autoNextSec = 3;
+        updateAutoNextCountdownLabel();
+        appState.autoNextTimer = setInterval(() => {
+          appState.autoNextSec -= 1;
+          updateAutoNextCountdownLabel();
+          if (appState.autoNextSec <= 0) {
+            advanceOneStep();
+          }
+        }, 1000);
+      }
+    }
+
+    function updateAutoNextCountdownLabel() {
+      const el = document.getElementById('autoNextCountdown');
+      const ageProg = getActiveAgeProgress();
+      if (el && ageProg.currentLevelIndex < TOTAL_LEVELS - 1) {
+        const nextLevelNum = ageProg.currentLevelIndex + 2;
+        el.textContent = `Level ${nextLevelNum} in ${Math.max(1, appState.autoNextSec)}s...`;
+      }
+    }
+
+    function advanceOneStep() {
+      if (appState.isAdvancing) return;
+      appState.isAdvancing = true;
+      clearAutoNext();
+      SoundEffects.playTap();
+
+      const ageProg = getActiveAgeProgress();
+      ageProg.highestUnlockedIndex = computeHighestUnlockedIndex(ageProg);
+
+      if (ageProg.currentLevelIndex < TOTAL_LEVELS - 1) {
+        const nextIdx = ageProg.currentLevelIndex + 1;
+        if (nextIdx <= ageProg.highestUnlockedIndex) {
+          loadLevel(nextIdx, { forceReplay: false });
+          return;
+        }
+      }
+
+      loadLevel(0, { forceReplay: true });
+    }
+
+    /**
+     * Refreshes only the active unanswered question when returning after leaving/minimizing
+     * or switching away from the app (never on scrolling).
+     */
+    function refreshActiveQuestionOnReturn() {
+      if (appState.levelCompleted || appState.isAdvancing) return;
+      if (appState.isCorrect === true) return;
+      const modal = document.getElementById('monitoringModal');
+      if (modal && !modal.classList.contains('hidden')) return;
+      if (!Array.isArray(appState.questions) || appState.questions.length === 0) return;
+
+      const now = Date.now();
+      if (now - appState.lastAwayRefreshTs < AWAY_REFRESH_COOLDOWN_MS) return;
+      appState.lastAwayRefreshTs = now;
+
+      const ageProg = getActiveAgeProgress();
+      const cfg = getLevelConfig(ageProg.currentLevelIndex + 1, appState.ageGroup);
+      const freshPool = generateQuestionsForLevel(cfg);
+      if (!freshPool.length) return;
+
+      const safeIdx = Math.max(0, Math.min(appState.questions.length - 1, appState.qIndex));
+      const currentQ = appState.questions[safeIdx];
+      const currentAns = currentQ ? currentQ.answer : null;
+
+      let replacement = freshPool[randInt(0, freshPool.length - 1)];
+      if (freshPool.length > 1 && replacement.answer === currentAns) {
+        const alt = freshPool.find((item) => item.answer !== currentAns);
+        if (alt) replacement = alt;
+      }
+
+      appState.questions[safeIdx] = replacement;
+      appState.selectedOptionKey = null;
+      appState.isCorrect = null;
+      appState.showHint = false;
+
+      renderStage();
+    }
+
+    function renderAgeSelector() {
+      const badge = document.getElementById('activeAgeBadge');
+      if (badge) {
+        badge.textContent = AGE_CONFIGS[appState.ageGroup].label;
+      }
+
+      document.querySelectorAll('.age-btn').forEach((btn) => {
+        const ageKey = btn.getAttribute('data-age');
+        const active = ageKey === appState.ageGroup;
+        btn.className = active
+          ? 'age-btn chunky-btn min-h-[44px] px-3.5 py-2 rounded-2xl border-2 font-display font-bold text-xs sm:text-sm cursor-pointer bg-emerald-600 border-emerald-700 text-white'
+          : 'age-btn chunky-btn min-h-[44px] px-3.5 py-2 rounded-2xl border-2 font-display font-bold text-xs sm:text-sm cursor-pointer bg-amber-50 hover:bg-amber-100 border-amber-300 text-amber-950';
+      });
+    }
+
+    function renderFocalLevelCard() {
+      const ageProg = getActiveAgeProgress();
+      ageProg.highestUnlockedIndex = computeHighestUnlockedIndex(ageProg);
+
+      const currentLvlNum = ageProg.currentLevelIndex + 1;
+      const hasStar = Boolean(ageProg.starsMap[currentLvlNum]);
+
+      document.getElementById('bigLevelNumber').textContent = String(currentLvlNum);
+      document.getElementById('bigLevelStar').textContent = hasStar ? '★' : '☆';
+      document.getElementById('currentLevelTitle').textContent = `Level ${currentLvlNum}`;
+      document.getElementById('levelStarStatusIcon').textContent = hasStar ? '★' : '☆';
+      document.getElementById('levelStarStatusText').textContent = `Level ${currentLvlNum}`;
+
+      const startBadge = document.getElementById('activeStartBadge');
+      if (!appState.levelCompleted) {
+        startBadge.classList.remove('hidden');
+        startBadge.classList.add('inline-flex');
+      } else {
+        startBadge.classList.add('hidden');
+        startBadge.classList.remove('inline-flex');
+      }
+
+      const nextLvlNum = Math.min(TOTAL_LEVELS, currentLvlNum + 1);
+      const nextIsUnlocked = ageProg.currentLevelIndex < ageProg.highestUnlockedIndex;
+      const lockedBtn = document.getElementById('lockedNextStepBtn');
+      const lockedLabel = document.getElementById('lockedNextStepLabel');
+      const lockNote = document.getElementById('nextLevelLockNote');
+
+      if (currentLvlNum >= TOTAL_LEVELS) {
+        lockedBtn.disabled = true;
+        lockedBtn.setAttribute('aria-disabled', 'true');
+        lockedLabel.textContent = 'Level 120';
+        lockNote.innerHTML = '<span>🌟</span><span>Level 120</span>';
+      } else if (nextIsUnlocked || appState.levelCompleted) {
+        lockedBtn.disabled = false;
+        lockedBtn.setAttribute('aria-disabled', 'false');
+        lockedBtn.className =
+          'chunky-btn chunky-emerald min-h-[46px] px-4 py-2 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-sm flex items-center gap-2 cursor-pointer';
+        lockedLabel.textContent = `Level ${nextLvlNum} →`;
+        lockNote.innerHTML = `<span>★</span><span>Level ${nextLvlNum} Unlocked</span>`;
+      } else {
+        lockedBtn.disabled = true;
+        lockedBtn.setAttribute('aria-disabled', 'true');
+        lockedBtn.className =
+          'min-h-[46px] px-4 py-2 rounded-2xl bg-slate-100 border-2 border-slate-200 text-slate-400 font-display font-bold text-sm flex items-center gap-2 cursor-not-allowed opacity-75';
+        lockedLabel.textContent = `Level ${nextLvlNum} Locked`;
+        lockNote.innerHTML = `<span aria-hidden="true">🔒</span><span>Level ${nextLvlNum} Locked</span>`;
+      }
+
+      const bar = document.getElementById('levelVisualProgressBar');
+      const totalQ = Math.max(1, appState.questions.length);
+      if (appState.levelCompleted) {
+        bar.style.width = '100%';
+      } else {
+        const pct = Math.min(100, Math.round((appState.qIndex / totalQ) * 100));
+        bar.style.width = `${pct}%`;
+      }
+    }
+
+    function renderStage() {
+      const stage = document.getElementById('interactiveStage');
+      stage.innerHTML = '';
+
+      if (appState.levelCompleted) {
+        renderCompletedView(stage);
+      } else {
+        renderQuestionView(stage);
+      }
+    }
+
+    function renderCompletedView(container) {
+      const ageProg = getActiveAgeProgress();
+      const currentLvlNum = ageProg.currentLevelIndex + 1;
+      const hasNext = ageProg.currentLevelIndex < TOTAL_LEVELS - 1;
+      const nextLvlNum = currentLvlNum + 1;
+
+      const box = document.createElement('div');
+      box.className = 'my-auto text-center py-4 sm:py-6 px-3 flex flex-col items-center animate-pop-in';
+
+      const starMedallion = document.createElement('div');
+      starMedallion.className =
+        'w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-br from-amber-300 via-amber-400 to-orange-400 border-4 border-amber-100 shadow-lg flex items-center justify-center mb-4 animate-star-bounce';
+      starMedallion.innerHTML = '<span class="text-5xl sm:text-6xl text-white drop-shadow" aria-hidden="true">★</span>';
+
+      const starPill = document.createElement('span');
+      starPill.className =
+        'inline-block px-4 py-1 rounded-full bg-emerald-100 text-emerald-800 font-display font-bold text-xs sm:text-sm uppercase tracking-wider mb-2';
+      starPill.textContent = `Level ${currentLvlNum} Star ★`;
+
+      const heading = document.createElement('h3');
+      heading.className = 'font-display text-3xl sm:text-4xl font-bold text-slate-800 mb-2';
+      heading.textContent = 'Level Completed!';
+
+      const sub = document.createElement('p');
+      sub.className = 'text-base sm:text-lg font-bold text-slate-600 mb-6';
+      sub.textContent = hasNext ? `Level ${nextLvlNum}` : 'Level 120 ★';
+
+      const btnGroup = document.createElement('div');
+      btnGroup.className = 'flex flex-wrap items-center justify-center gap-3';
+
+      const nextBtn = document.createElement('button');
+      nextBtn.type = 'button';
+      nextBtn.className =
+        'chunky-btn chunky-emerald min-h-[56px] px-7 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-lg sm:text-xl flex items-center gap-2 cursor-pointer';
+      nextBtn.textContent = hasNext ? `Level ${nextLvlNum} →` : 'Level 1 →';
+      nextBtn.addEventListener('click', advanceOneStep);
+
+      const replayBtn = document.createElement('button');
+      replayBtn.type = 'button';
+      replayBtn.className =
+        'chunky-btn min-h-[56px] px-5 py-3 rounded-2xl bg-amber-100 hover:bg-amber-200 border-2 border-amber-300 text-amber-950 font-display font-bold text-base sm:text-lg cursor-pointer';
+      replayBtn.textContent = `Replay Level ${currentLvlNum}`;
+      replayBtn.addEventListener('click', () => {
+        SoundEffects.playTap();
+        loadLevel(ageProg.currentLevelIndex, { forceReplay: true });
+      });
+
+      btnGroup.appendChild(nextBtn);
+      btnGroup.appendChild(replayBtn);
+
+      box.appendChild(starMedallion);
+      box.appendChild(starPill);
+      box.appendChild(heading);
+      box.appendChild(sub);
+      box.appendChild(btnGroup);
+
+      if (hasNext) {
+        const timerText = document.createElement('p');
+        timerText.id = 'autoNextCountdown';
+        timerText.className = 'mt-4 text-xs sm:text-sm font-bold text-emerald-700';
+        timerText.textContent = `Level ${nextLvlNum} in ${Math.max(1, appState.autoNextSec)}s...`;
+        box.appendChild(timerText);
+      }
+
+      container.appendChild(box);
+    }
+
+    function renderQuestionView(container) {
+      const q = appState.questions[appState.qIndex];
+      if (!q) return;
+
+      const wrapper = document.createElement('div');
+      wrapper.className = 'animate-pop-in flex flex-col justify-between h-full gap-5';
+
+      const topBar = document.createElement('div');
+      topBar.className = 'flex items-start justify-between gap-3';
+
+      const promptEl = document.createElement('h3');
+      promptEl.className = 'font-display text-xl sm:text-3xl font-bold text-slate-800 leading-snug';
+      promptEl.textContent = q.prompt;
+
+      const hintBtn = document.createElement('button');
+      hintBtn.type = 'button';
+      hintBtn.className =
+        'chunky-btn shrink-0 min-h-[44px] px-3.5 py-2 rounded-2xl bg-amber-100 hover:bg-amber-200 border-2 border-amber-300 text-amber-950 font-bold text-xs sm:text-sm cursor-pointer';
+      hintBtn.textContent = '💡 Clue';
+      hintBtn.addEventListener('click', () => {
+        SoundEffects.playTap();
+        appState.showHint = !appState.showHint;
+        renderStage();
+      });
+
+      topBar.appendChild(promptEl);
+      topBar.appendChild(hintBtn);
+      wrapper.appendChild(topBar);
+
+      if (appState.showHint) {
+        const hintBanner = document.createElement('div');
+        hintBanner.className = 'bg-amber-50 border-2 border-amber-200 rounded-2xl px-4 py-2.5 text-sm font-bold text-amber-950';
+        hintBanner.textContent = `💡 ${q.hint}`;
+        wrapper.appendChild(hintBanner);
+      }
+
+      const visualBox = document.createElement('div');
+      visualBox.className =
+        'bg-gradient-to-b from-amber-50/70 to-emerald-50/70 border-2 border-dashed border-amber-300 rounded-3xl p-4 sm:p-6 min-h-[120px] flex items-center justify-center';
+
+      if (q.kind === 'count') {
+        const row = document.createElement('div');
+        row.className = 'flex flex-wrap items-center justify-center gap-3 sm:gap-4';
+        q.visualItems.forEach((em) => {
+          const span = document.createElement('span');
+          span.className = 'text-4xl sm:text-5xl animate-float';
+          span.textContent = em;
+          row.appendChild(span);
+        });
+        visualBox.appendChild(row);
+      } else if (q.kind === 'compare') {
+        const cols = document.createElement('div');
+        cols.className = 'grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-xl';
+        q.groups.forEach((grp) => {
+          const card = document.createElement('div');
+          card.className = 'bg-white rounded-2xl border-2 border-amber-200 p-3.5 text-center shadow-xs';
+          const emRow = document.createElement('div');
+          emRow.className = 'text-2xl sm:text-3xl mb-1.5 tracking-wide';
+          emRow.textContent = grp.emoji.repeat(grp.value);
+          const cap = document.createElement('div');
+          cap.className = 'font-display font-bold text-slate-700 text-sm sm:text-base';
+          cap.textContent = grp.label;
+          card.appendChild(emRow);
+          card.appendChild(cap);
+          cols.appendChild(card);
+        });
+        visualBox.appendChild(cols);
+      } else if (q.kind === 'pattern' || q.kind === 'numberSeq') {
+        const seqRow = document.createElement('div');
+        seqRow.className = 'flex flex-wrap items-center justify-center gap-2.5 sm:gap-3';
+        q.sequence.forEach((entry) => {
+          const tile = document.createElement('div');
+          if (q.kind === 'pattern') {
+            tile.className =
+              'w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-white border-2 border-sky-200 flex items-center justify-center text-3xl sm:text-4xl shadow-xs';
+          } else {
+            tile.className =
+              'min-w-[56px] h-14 sm:h-16 px-3 rounded-2xl bg-white border-2 border-sky-300 flex items-center justify-center font-display font-bold text-2xl sm:text-3xl text-slate-800 shadow-xs';
+          }
+          tile.textContent = String(entry);
+          seqRow.appendChild(tile);
+        });
+
+        const mystery = document.createElement('div');
+        mystery.className =
+          q.kind === 'pattern'
+            ? 'w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-amber-200/80 border-2 border-amber-400 flex items-center justify-center font-display font-bold text-2xl sm:text-3xl text-amber-950'
+            : 'min-w-[56px] h-14 sm:h-16 px-3 rounded-2xl bg-amber-200/80 border-2 border-amber-400 flex items-center justify-center font-display font-bold text-2xl sm:text-3xl text-amber-950';
+        mystery.textContent = '?';
+        seqRow.appendChild(mystery);
+        visualBox.appendChild(seqRow);
+      } else {
+        const subEl = document.createElement('div');
+        subEl.className = 'text-lg sm:text-2xl text-center font-display font-bold text-slate-800';
+        subEl.textContent = q.subVisual || '';
+        visualBox.appendChild(subEl);
+      }
+
+      wrapper.appendChild(visualBox);
+
+      const gridCols = q.options.length === 2 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-2 sm:grid-cols-4';
+      const optionsGrid = document.createElement('div');
+      optionsGrid.className = `grid ${gridCols} gap-3`;
+
+      const palette = [
+        'bg-sky-50 hover:bg-sky-100 border-sky-300 text-sky-950',
+        'bg-emerald-50 hover:bg-emerald-100 border-emerald-300 text-emerald-950',
+        'bg-amber-50 hover:bg-amber-100 border-amber-300 text-amber-950',
+        'bg-rose-50 hover:bg-rose-100 border-rose-300 text-rose-950',
+      ];
+
+      q.options.forEach((opt, idx) => {
+        const optionKey = `opt_${idx}`;
+        const val = typeof opt === 'object' ? opt.value : opt;
+        const label = typeof opt === 'object' ? opt.display : String(opt);
+        const isPicked = appState.selectedOptionKey === optionKey;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+
+        let cls = `chunky-btn min-h-[62px] px-4 py-3 rounded-2xl border-2 font-display font-bold text-2xl sm:text-3xl flex items-center justify-center cursor-pointer ${palette[idx % palette.length]}`;
+        if (isPicked) {
+          cls = appState.isCorrect
+            ? 'chunky-btn min-h-[62px] px-4 py-3 rounded-2xl border-4 border-emerald-600 bg-emerald-200 text-emerald-950 font-display font-bold text-2xl sm:text-3xl flex items-center justify-center cursor-pointer'
+            : 'chunky-btn min-h-[62px] px-4 py-3 rounded-2xl border-4 border-rose-500 bg-rose-100 text-rose-950 font-display font-bold text-2xl sm:text-3xl flex items-center justify-center cursor-pointer';
+        }
+
+        btn.className = cls;
+        btn.textContent = label;
+        btn.addEventListener('click', () => handleOptionTap(optionKey, val, idx));
+        optionsGrid.appendChild(btn);
+      });
+
+      wrapper.appendChild(optionsGrid);
+
+      if (appState.selectedOptionKey !== null) {
+        const feedbackRow = document.createElement('div');
+        feedbackRow.className = 'flex flex-wrap items-center justify-between gap-3 pt-1';
+
+        const msg = document.createElement('p');
+        msg.className = appState.isCorrect
+          ? 'font-display font-bold text-lg sm:text-xl text-emerald-700'
+          : 'font-display font-bold text-base sm:text-lg text-rose-700';
+        msg.textContent = appState.isCorrect
+          ? '🌟 Great job!'
+          : '💛 Try another bubble!';
+
+        feedbackRow.appendChild(msg);
+
+        if (appState.isCorrect) {
+          const isLastQuestion = appState.qIndex >= appState.questions.length - 1;
+          const nextBtn = document.createElement('button');
+          nextBtn.type = 'button';
+          nextBtn.className =
+            'chunky-btn chunky-emerald min-h-[50px] px-6 py-2.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-lg cursor-pointer';
+          nextBtn.textContent = isLastQuestion ? 'Earn Star ★' : 'Next →';
+          nextBtn.addEventListener('click', () => {
+            if (appState.isAdvancing || !appState.isCorrect) return;
+            appState.isAdvancing = true;
+            SoundEffects.playTap();
+
+            if (isLastQuestion) {
+              appState.isAdvancing = false;
+              completeCurrentLevel();
+            } else {
+              appState.qIndex += 1;
+              appState.selectedOptionKey = null;
+              appState.isCorrect = null;
+              appState.showHint = false;
+              appState.isAdvancing = false;
+              renderUI();
+            }
+          });
+          feedbackRow.appendChild(nextBtn);
+        }
+
+        wrapper.appendChild(feedbackRow);
+      }
+
+      container.appendChild(wrapper);
+    }
+
+    function handleOptionTap(optionKey, val, optionIdx = 0) {
+      if (appState.levelCompleted || appState.isAdvancing) return;
+      const q = appState.questions[appState.qIndex];
+      if (!q) return;
+
+      if (appState.isCorrect === true && appState.selectedOptionKey === optionKey) {
+        return;
+      }
+
+      SoundEffects.playBubbleOption(optionIdx);
+
+      const correct = val === q.answer;
+      appState.selectedOptionKey = optionKey;
+      appState.isCorrect = correct;
+
+      recordEvent24h('answer', { correct });
+      saveProgress();
+
+      if (correct) {
+        setTimeout(() => {
+          if (!appState.levelCompleted && appState.isCorrect) {
+            SoundEffects.playCorrect();
+          }
+        }, 120);
+      } else {
+        setTimeout(() => {
+          if (!appState.levelCompleted && appState.isCorrect === false) {
+            SoundEffects.playGentleTry();
+          }
+        }, 130);
+      }
+
+      renderUI();
+    }
+
+    function renderUI() {
+      renderAgeSelector();
+      renderFocalLevelCard();
+      renderStage();
+    }
+
+    // =========================================================================
+    // 24-HOUR PARENTS MONITORING & CUSTOM 4-DIGIT PIN (NO INSTRUCTIONS)
+    // =========================================================================
+    function formatDuration(sec) {
+      const safeSec = Math.max(0, Math.floor(sec));
+      const m = Math.floor(safeSec / 60);
+      const s = safeSec % 60;
+      return `${m}m ${s}s`;
+    }
+
+    function formatTimestamp(ts) {
+      try {
+        return new Date(ts).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      } catch (e) {
+        return '';
+      }
+    }
+
+    function setupParentGateChallenge() {
+      const hasPin = Boolean(appState.parentPinHash);
+      if (!hasPin) {
+        appState.parentPinMode = 'setup';
+      } else if (appState.parentPinMode === 'setup') {
+        appState.parentPinMode = 'unlock';
+      }
+
+      const setupView = document.getElementById('parentPinSetupView');
+      const unlockView = document.getElementById('parentPinUnlockView');
+      const newPinInput = document.getElementById('parentNewPinInput');
+      const gateInput = document.getElementById('parentGateInput');
+      const setupErr = document.getElementById('parentSetupPinError');
+      const gateErr = document.getElementById('parentGateError');
+
+      if (newPinInput) newPinInput.value = '';
+      if (gateInput) gateInput.value = '';
+      if (setupErr) setupErr.classList.add('hidden');
+      if (gateErr) gateErr.classList.add('hidden');
+
+      if (appState.parentPinMode === 'setup') {
+        if (setupView) setupView.classList.remove('hidden');
+        if (unlockView) unlockView.classList.add('hidden');
+      } else {
+        if (setupView) setupView.classList.add('hidden');
+        if (unlockView) unlockView.classList.remove('hidden');
+      }
+    }
+
+    function syncParentGateVisibility() {
+      const gateBox = document.getElementById('parentGateBox');
+      const reportBox = document.getElementById('parentReportContent');
+      const statusMsg = document.getElementById('parentPinStatusMsg');
+      const changeInput = document.getElementById('parentChangePinInput');
+      if (!gateBox || !reportBox) return;
+
+      if (appState.parentUnlocked && appState.parentPinHash) {
+        gateBox.classList.add('hidden');
+        reportBox.classList.remove('hidden');
+        if (statusMsg) statusMsg.classList.add('hidden');
+        if (changeInput) changeInput.value = '';
+        renderMonitoringStats();
+      } else {
+        appState.parentUnlocked = false;
+        gateBox.classList.remove('hidden');
+        reportBox.classList.add('hidden');
+        setupParentGateChallenge();
+      }
+    }
+
+    function clearParentPin() {
+      SoundEffects.playTap();
+      appState.parentPinHash = null;
+      appState.parentUnlocked = false;
+      appState.parentPinMode = 'setup';
+      saveProgress();
+      syncParentGateVisibility();
+    }
+
+    function renderMonitoringStats() {
+      prune24hData();
+
+      let levels24h = 0;
+      let stars24h = 0;
+      let attempts24h = 0;
+      let correct24h = 0;
+      let activeSec24h = 0;
+
+      for (const ev of appState.events24h) {
+        if (ev.type === 'level_complete') {
+          levels24h += 1;
+          if (ev.earnedStar) stars24h += 1;
+        } else if (ev.type === 'answer') {
+          attempts24h += 1;
+          if (ev.correct) correct24h += 1;
+        } else if (ev.type === 'active_sec') {
+          activeSec24h += Number(ev.sec) || 0;
+        }
+      }
+
+      const accuracyPct = attempts24h > 0 ? Math.round((correct24h / attempts24h) * 100) : 100;
+      const ageProg = getActiveAgeProgress();
+
+      document.getElementById('monitorLevelsCompleted').textContent = String(levels24h);
+      document.getElementById('monitorStarsEarned').textContent = `${stars24h} ★`;
+      document.getElementById('monitorAccuracy').textContent = `${accuracyPct}%`;
+      document.getElementById('monitorTimeSpent').textContent = formatDuration(activeSec24h);
+      document.getElementById('monitorSelectedAge').textContent = AGE_CONFIGS[appState.ageGroup].label;
+      document.getElementById('monitorCurrentLevel').textContent = `Level ${ageProg.currentLevelIndex + 1}`;
+
+      const logEl = document.getElementById('monitorActivityLog');
+      logEl.innerHTML = '';
+
+      const entries = appState.events24h
+        .filter((ev) => ev.type === 'level_complete' || ev.type === 'age_change')
+        .slice()
+        .reverse();
+
+      if (entries.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-slate-500 font-bold';
+        empty.textContent = '0 entries in last 24h';
+        logEl.appendChild(empty);
+        return;
+      }
+
+      entries.forEach((ev) => {
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2';
+
+        const left = document.createElement('span');
+        left.className = 'font-bold text-slate-800';
+        const ageLbl = AGE_CONFIGS[ev.ageGroup]?.label || ev.ageGroup;
+        if (ev.type === 'level_complete') {
+          left.textContent = `Level ${ev.level} (${ageLbl})${ev.earnedStar ? ' • ★' : ''}`;
+        } else {
+          left.textContent = `${ageLbl}`;
+        }
+
+        const right = document.createElement('span');
+        right.className = 'text-xs font-extrabold text-sky-700 shrink-0';
+        right.textContent = formatTimestamp(ev.ts);
+
+        row.appendChild(left);
+        row.appendChild(right);
+        logEl.appendChild(row);
+      });
+    }
+
+    function openMonitoringModal() {
+      SoundEffects.playTap();
+      syncParentGateVisibility();
+      const modal = document.getElementById('monitoringModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeMonitoringModal() {
+      SoundEffects.playTap();
+      const modal = document.getElementById('monitoringModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // =========================================================================
+    // EVENT LISTENERS & LIFECYCLE
+    // =========================================================================
+    function initEventListeners() {
+      const soundBtn = document.getElementById('soundToggleBtn');
+      const soundIcon = document.getElementById('soundIcon');
+      const soundLabel = document.getElementById('soundLabel');
+      soundBtn.addEventListener('click', () => {
+        const isMuted = SoundEffects.toggleMute();
+        soundBtn.setAttribute('aria-pressed', String(isMuted));
+        soundIcon.textContent = isMuted ? '🔇' : '🫧';
+        soundLabel.textContent = isMuted ? 'Muted' : 'Sound On';
+      });
+
+      document.querySelectorAll('.age-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const nextAge = btn.getAttribute('data-age');
+          if (!nextAge || !AGE_CONFIGS[nextAge] || nextAge === appState.ageGroup) return;
+
+          clearAutoNext();
+          appState.isAdvancing = false;
+          SoundEffects.playTap();
+
+          appState.ageGroup = nextAge;
+          recordEvent24h('age_change', { ageGroup: nextAge });
+
+          const ageProg = getActiveAgeProgress();
+          ageProg.highestUnlockedIndex = computeHighestUnlockedIndex(ageProg);
+          const safeIdx = Math.min(ageProg.currentLevelIndex, ageProg.highestUnlockedIndex);
+          loadLevel(safeIdx, { forceReplay: true });
+        });
+      });
+
+      document.getElementById('lockedNextStepBtn').addEventListener('click', () => {
+        const ageProg = getActiveAgeProgress();
+        if (ageProg.currentLevelIndex < ageProg.highestUnlockedIndex && ageProg.currentLevelIndex < TOTAL_LEVELS - 1) {
+          advanceOneStep();
+        } else {
+          const nextNum = Math.min(TOTAL_LEVELS, ageProg.currentLevelIndex + 2);
+          showLockBanner(nextNum);
+        }
+      });
+
+      document.getElementById('replayCurrentLevelBtn').addEventListener('click', () => {
+        SoundEffects.playTap();
+        const ageProg = getActiveAgeProgress();
+        loadLevel(ageProg.currentLevelIndex, { forceReplay: true });
+      });
+
+      document.getElementById('openMonitoringBtn').addEventListener('click', openMonitoringModal);
+      document.getElementById('closeMonitoringBtn').addEventListener('click', closeMonitoringModal);
+      document.getElementById('doneMonitoringBtn').addEventListener('click', closeMonitoringModal);
+
+      document.getElementById('monitoringModal').addEventListener('click', (e) => {
+        if (e.target.id === 'monitoringModal') {
+          closeMonitoringModal();
+        }
+      });
+
+      document.getElementById('parentGateVerifyBtn').addEventListener('click', () => {
+        const inputEl = document.getElementById('parentGateInput');
+        const errEl = document.getElementById('parentGateError');
+        const pinVal = (inputEl.value || '').trim();
+        if (verifyPinInput(pinVal)) {
+          appState.parentUnlocked = true;
+          errEl.classList.add('hidden');
+          SoundEffects.playCorrect();
+          syncParentGateVisibility();
+        } else {
+          errEl.classList.remove('hidden');
+          SoundEffects.playGentleTry();
+        }
+      });
+
+      document.getElementById('parentGateInput').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          document.getElementById('parentGateVerifyBtn').click();
+        }
+      });
+
+      document.getElementById('parentSavePinBtn').addEventListener('click', () => {
+        const inputEl = document.getElementById('parentNewPinInput');
+        const errEl = document.getElementById('parentSetupPinError');
+        const pinVal = (inputEl.value || '').trim();
+        const hashed = hashPin(pinVal);
+        if (hashed) {
+          appState.parentPinHash = hashed;
+          appState.parentPinMode = 'unlock';
+          appState.parentUnlocked = true;
+          errEl.classList.add('hidden');
+          saveProgress();
+          SoundEffects.playCorrect();
+          syncParentGateVisibility();
+        } else {
+          errEl.classList.remove('hidden');
+          SoundEffects.playGentleTry();
+        }
+      });
+
+      document.getElementById('parentNewPinInput').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          document.getElementById('parentSavePinBtn').click();
+        }
+      });
+
+      document.getElementById('parentResetPinTriggerBtn').addEventListener('click', clearParentPin);
+      document.getElementById('parentClearPinBtn').addEventListener('click', clearParentPin);
+
+      document.getElementById('parentUpdatePinBtn').addEventListener('click', () => {
+        const inputEl = document.getElementById('parentChangePinInput');
+        const msgEl = document.getElementById('parentPinStatusMsg');
+        const pinVal = (inputEl.value || '').trim();
+        const hashed = hashPin(pinVal);
+        if (hashed) {
+          appState.parentPinHash = hashed;
+          inputEl.value = '';
+          saveProgress();
+          SoundEffects.playCorrect();
+          if (msgEl) {
+            msgEl.textContent = 'PIN updated';
+            msgEl.classList.remove('hidden');
+            msgEl.classList.remove('text-rose-600');
+            msgEl.classList.add('text-emerald-700');
+          }
+        } else if (msgEl) {
+          SoundEffects.playGentleTry();
+          msgEl.textContent = 'Enter 4 digits (0–9)';
+          msgEl.classList.remove('hidden');
+          msgEl.classList.remove('text-emerald-700');
+          msgEl.classList.add('text-rose-600');
+        }
+      });
+
+      document.getElementById('parentChangePinInput').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          document.getElementById('parentUpdatePinBtn').click();
+        }
+      });
+
+      document.getElementById('parentLockNowBtn').addEventListener('click', () => {
+        SoundEffects.playTap();
+        appState.parentUnlocked = false;
+        appState.parentPinMode = appState.parentPinHash ? 'unlock' : 'setup';
+        syncParentGateVisibility();
+      });
+
+      document.getElementById('reset24hDataBtn').addEventListener('click', () => {
+        appState.events24h = [];
+        saveProgress();
+        renderMonitoringStats();
+        SoundEffects.playTap();
+      });
+
+      // Refresh active question ONLY when leaving/switching away from the app and returning
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          appState.leftAppFlag = true;
+        } else if (appState.leftAppFlag) {
+          appState.leftAppFlag = false;
+          refreshActiveQuestionOnReturn();
+        }
+      });
+
+      window.addEventListener('blur', () => {
+        appState.leftAppFlag = true;
+      });
+
+      window.addEventListener('focus', () => {
+        if (appState.leftAppFlag) {
+          appState.leftAppFlag = false;
+          refreshActiveQuestionOnReturn();
+        }
+      });
+
+      setInterval(() => {
+        const modal = document.getElementById('monitoringModal');
+        const modalOpen = modal && !modal.classList.contains('hidden');
+        if (!document.hidden && !modalOpen) {
+          recordEvent24h('active_sec', { sec: 1 });
+          appState.secondTickCounter += 1;
+          if (appState.secondTickCounter % 10 === 0) {
+            saveProgress();
+          }
+        } else {
+          prune24hData();
+          if (modalOpen && appState.parentUnlocked) {
+            renderMonitoringStats();
+          }
+        }
+      }, 1000);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadProgress();
+      initEventListeners();
+      const ageProg = getActiveAgeProgress();
+      loadLevel(ageProg.currentLevelIndex, { forceReplay: true });
+    });
+  </script>
+</body>
+</html>

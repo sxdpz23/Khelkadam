@@ -1,0 +1,752 @@
+[
+  {
+    "id": 701,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "What collects on the ground after heavy rain?",
+    "options": [
+      "puddles",
+      "dry flour",
+      "wool"
+    ],
+    "correct_index": 0,
+    "hint": "Think of water gathering in low spots.",
+    "source": "generated"
+  },
+  {
+    "id": 702,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "Which activity needs water?",
+    "options": [
+      "washing clothes",
+      "reading a sign",
+      "folding a dry scarf"
+    ],
+    "correct_index": 0,
+    "hint": "Think of cleaning dirt from fabric.",
+    "source": "generated"
+  },
+  {
+    "id": 703,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Water",
+    "question": "A bottle is labelled “Not for drinking.” What should you do?",
+    "options": [
+      "share it as a drink",
+      "taste it to check",
+      "do not drink from it"
+    ],
+    "correct_index": 2,
+    "hint": "Follow the warning on the label.",
+    "source": "generated"
+  },
+  {
+    "id": 704,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "What fills a balloon when you blow into it?",
+    "options": [
+      "air",
+      "rice",
+      "soil"
+    ],
+    "correct_index": 0,
+    "hint": "Think of what leaves your mouth when you blow.",
+    "source": "generated"
+  },
+  {
+    "id": 705,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Air",
+    "question": "How can you tell that wind is blowing?",
+    "options": [
+      "stones grow",
+      "shadows become food",
+      "flags move"
+    ],
+    "correct_index": 2,
+    "hint": "Look for movement caused by air.",
+    "source": "generated"
+  },
+  {
+    "id": 706,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "What is a season with much rainfall often called in Maharashtra?",
+    "options": [
+      "monsoon",
+      "winter",
+      "summer"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the time when umbrellas are used often.",
+    "source": "generated"
+  },
+  {
+    "id": 707,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "Why do wet clothes often dry faster in sunshine?",
+    "options": [
+      "the clothes eat sunlight",
+      "sunshine adds more water",
+      "warmth helps water evaporate"
+    ],
+    "correct_index": 2,
+    "hint": "Think about water leaving the cloth.",
+    "source": "generated"
+  },
+  {
+    "id": 708,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "Which season is usually the hottest?",
+    "options": [
+      "summer",
+      "winter",
+      "monsoon"
+    ],
+    "correct_index": 0,
+    "hint": "Think of long, warm days.",
+    "source": "generated"
+  },
+  {
+    "id": 709,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "In cold weather, why do people wear extra layers?",
+    "options": [
+      "to help keep body warmth in",
+      "to stop needing sleep",
+      "to make the air colder"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a warm covering around the body.",
+    "source": "generated"
+  },
+  {
+    "id": 710,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky",
+    "question": "What is the Moon?",
+    "options": [
+      "a natural object that goes around Earth",
+      "a cloud made of cotton",
+      "a lamp hanging from a tree"
+    ],
+    "correct_index": 0,
+    "hint": "Think of Earth's natural companion in space.",
+    "source": "generated"
+  },
+  {
+    "id": 711,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Sky",
+    "question": "Which do we live on?",
+    "options": [
+      "Earth",
+      "the Moon",
+      "the Sun"
+    ],
+    "correct_index": 0,
+    "hint": "It is our home planet.",
+    "source": "generated"
+  },
+  {
+    "id": 712,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Your father's sister is your __.",
+    "options": [
+      "aunt",
+      "grandmother",
+      "daughter"
+    ],
+    "correct_index": 0,
+    "hint": "Think of a parent's sibling.",
+    "source": "generated"
+  },
+  {
+    "id": 713,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Your aunt's child is your __.",
+    "options": [
+      "cousin",
+      "grandparent",
+      "parent"
+    ],
+    "correct_index": 0,
+    "hint": "You share a connection through your parents' families.",
+    "source": "generated"
+  },
+  {
+    "id": 714,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Which is a helpful way to share chores at home?",
+    "options": [
+      "everyone helps in an age-appropriate way",
+      "only one person must do everything",
+      "children should break things"
+    ],
+    "correct_index": 0,
+    "hint": "Think of teamwork and safe tasks.",
+    "source": "generated"
+  },
+  {
+    "id": 715,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Family",
+    "question": "Which task can a child usually help with safely?",
+    "options": [
+      "putting toys away",
+      "handling boiling oil",
+      "repairing electric wires"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a simple task without dangerous equipment.",
+    "source": "generated"
+  },
+  {
+    "id": 716,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "School",
+    "question": "Why do we keep bags out of classroom walkways?",
+    "options": [
+      "to hide the floor",
+      "to prevent trips and falls",
+      "to make walking harder"
+    ],
+    "correct_index": 1,
+    "hint": "People need a clear path.",
+    "source": "generated"
+  },
+  {
+    "id": 717,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "School",
+    "question": "What should you do with a borrowed library book?",
+    "options": [
+      "return it carefully and on time",
+      "tear out pictures",
+      "keep it forever"
+    ],
+    "correct_index": 0,
+    "hint": "Others need a chance to read it too.",
+    "source": "generated"
+  },
+  {
+    "id": 718,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "School",
+    "question": "Why should we listen when someone else is speaking?",
+    "options": [
+      "to make more noise",
+      "to understand their ideas",
+      "to stop them thinking"
+    ],
+    "correct_index": 1,
+    "hint": "Listening helps people communicate.",
+    "source": "generated"
+  },
+  {
+    "id": 719,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who repairs leaking water pipes?",
+    "options": [
+      "tailor",
+      "plumber",
+      "baker"
+    ],
+    "correct_index": 1,
+    "hint": "Think of taps, pipes and drains.",
+    "source": "generated"
+  },
+  {
+    "id": 720,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who repairs shoes?",
+    "options": [
+      "farmer",
+      "cobbler",
+      "pilot"
+    ],
+    "correct_index": 1,
+    "hint": "This worker uses tools for footwear.",
+    "source": "generated"
+  },
+  {
+    "id": 721,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who cares for sick animals?",
+    "options": [
+      "veterinarian",
+      "carpenter",
+      "potter"
+    ],
+    "correct_index": 0,
+    "hint": "Animals need their own kind of health professional.",
+    "source": "generated"
+  },
+  {
+    "id": 722,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who makes wooden tables and chairs?",
+    "options": [
+      "sailor",
+      "dentist",
+      "carpenter"
+    ],
+    "correct_index": 2,
+    "hint": "Think of working with wood.",
+    "source": "generated"
+  },
+  {
+    "id": 723,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Who makes clay pots?",
+    "options": [
+      "electrician",
+      "potter",
+      "tailor"
+    ],
+    "correct_index": 1,
+    "hint": "This person shapes wet clay.",
+    "source": "generated"
+  },
+  {
+    "id": 724,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Where can people buy vegetables?",
+    "options": [
+      "market",
+      "railway track",
+      "swimming pool"
+    ],
+    "correct_index": 0,
+    "hint": "Think of stalls displaying produce.",
+    "source": "generated"
+  },
+  {
+    "id": 725,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Community",
+    "question": "Why do people form a queue?",
+    "options": [
+      "to wait fairly for their turns",
+      "to push others away",
+      "to block every exit"
+    ],
+    "correct_index": 0,
+    "hint": "A line helps everyone know whose turn comes next.",
+    "source": "generated"
+  },
+  {
+    "id": 726,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which carries many passengers along a road?",
+    "options": [
+      "canoe",
+      "helicopter",
+      "bus"
+    ],
+    "correct_index": 2,
+    "hint": "It stops at places where people board and leave.",
+    "source": "generated"
+  },
+  {
+    "id": 727,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which vehicle can take sick or injured people for urgent medical help?",
+    "options": [
+      "cargo ship",
+      "tractor",
+      "ambulance"
+    ],
+    "correct_index": 2,
+    "hint": "It is equipped for emergency care during travel.",
+    "source": "generated"
+  },
+  {
+    "id": 728,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which vehicle is often used to pull farm equipment?",
+    "options": [
+      "scooter",
+      "glider",
+      "tractor"
+    ],
+    "correct_index": 2,
+    "hint": "Think of work in a field.",
+    "source": "generated"
+  },
+  {
+    "id": 729,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which place is used for aeroplanes to take off and land?",
+    "options": [
+      "airport",
+      "railway station",
+      "bus stop"
+    ],
+    "correct_index": 0,
+    "hint": "Aeroplanes need runways.",
+    "source": "generated"
+  },
+  {
+    "id": 730,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which place is used to board a train?",
+    "options": [
+      "railway station",
+      "harbour",
+      "airport"
+    ],
+    "correct_index": 0,
+    "hint": "Look for platforms beside tracks.",
+    "source": "generated"
+  },
+  {
+    "id": 731,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Road safety",
+    "question": "What does a red traffic light tell road vehicles to do?",
+    "options": [
+      "stop",
+      "turn any way",
+      "go faster"
+    ],
+    "correct_index": 0,
+    "hint": "Drivers must wait for the appropriate signal.",
+    "source": "generated"
+  },
+  {
+    "id": 732,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Road safety",
+    "question": "Where should pedestrians walk when one is available?",
+    "options": [
+      "footpath",
+      "between moving cars",
+      "middle of the road"
+    ],
+    "correct_index": 0,
+    "hint": "Choose the part set aside for people on foot.",
+    "source": "generated"
+  },
+  {
+    "id": 733,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Road safety",
+    "question": "Why should children cross a busy road with a trusted adult?",
+    "options": [
+      "roads have no risks",
+      "cars always stop for children",
+      "an adult can help judge traffic safely"
+    ],
+    "correct_index": 2,
+    "hint": "Traffic can be hard to judge alone.",
+    "source": "generated"
+  },
+  {
+    "id": 734,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Road safety",
+    "question": "What should you do when a school bus is moving?",
+    "options": [
+      "lean far out",
+      "stand by the open door",
+      "remain seated safely"
+    ],
+    "correct_index": 2,
+    "hint": "Think about sudden turns or stops.",
+    "source": "generated"
+  },
+  {
+    "id": 735,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Why should rubbish not be thrown into rivers?",
+    "options": [
+      "rivers need plastic",
+      "it can harm water and living things",
+      "litter makes all water safe"
+    ],
+    "correct_index": 1,
+    "hint": "Think about plants, animals and people using the water.",
+    "source": "generated"
+  },
+  {
+    "id": 736,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Which can usually be used many times?",
+    "options": [
+      "a sturdy steel lunchbox",
+      "a broken disposable plate",
+      "a torn paper wrapper"
+    ],
+    "correct_index": 0,
+    "hint": "Look for something durable and washable.",
+    "source": "generated"
+  },
+  {
+    "id": 737,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "What can you do with paper that is blank on one side?",
+    "options": [
+      "use the blank side",
+      "throw it away immediately",
+      "soak every sheet in oil"
+    ],
+    "correct_index": 0,
+    "hint": "Think of another useful job for it.",
+    "source": "generated"
+  },
+  {
+    "id": 738,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Environment",
+    "question": "Why should we switch off an unused light?",
+    "options": [
+      "to save electricity",
+      "to grow a tree instantly",
+      "to make more daylight"
+    ],
+    "correct_index": 0,
+    "hint": "The light needs energy while it is on.",
+    "source": "generated"
+  },
+  {
+    "id": 739,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which material is used in many transparent windows?",
+    "options": [
+      "glass",
+      "cardboard",
+      "wool"
+    ],
+    "correct_index": 0,
+    "hint": "You can see through it.",
+    "source": "generated"
+  },
+  {
+    "id": 740,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which object is usually made mainly of rubber?",
+    "options": [
+      "a steel spoon",
+      "an eraser",
+      "a clay pot"
+    ],
+    "correct_index": 1,
+    "hint": "Think of the flexible object used to remove pencil marks.",
+    "source": "generated"
+  },
+  {
+    "id": 741,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which material soaks up spilled water well?",
+    "options": [
+      "metal sheet",
+      "cotton cloth",
+      "plastic ruler"
+    ],
+    "correct_index": 1,
+    "hint": "Choose a material that absorbs water.",
+    "source": "generated"
+  },
+  {
+    "id": 742,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Materials",
+    "question": "Which item is likely to break if dropped on a hard floor?",
+    "options": [
+      "glass tumbler",
+      "cloth bag",
+      "soft ball"
+    ],
+    "correct_index": 0,
+    "hint": "Think about a hard but brittle material.",
+    "source": "generated"
+  },
+  {
+    "id": 743,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "Which greeting can show respect when meeting someone?",
+    "options": [
+      "Namaste",
+      "Be quiet",
+      "Go away"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a welcoming word.",
+    "source": "generated"
+  },
+  {
+    "id": 744,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "Why should we respect festivals celebrated by other families?",
+    "options": [
+      "everyone must celebrate the same way",
+      "only one family matters",
+      "people have different traditions"
+    ],
+    "correct_index": 2,
+    "hint": "Think about kindness toward differences.",
+    "source": "generated"
+  },
+  {
+    "id": 745,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Culture",
+    "question": "What is a traditional rangoli made to decorate?",
+    "options": [
+      "a moving bus wheel",
+      "the floor or entrance",
+      "the inside of a drinking bottle"
+    ],
+    "correct_index": 1,
+    "hint": "Think of patterns placed near a doorway.",
+    "source": "generated"
+  },
+  {
+    "id": 746,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Cooperation",
+    "question": "Two children want the same swing. What is a fair solution?",
+    "options": [
+      "push each other",
+      "agree to take turns",
+      "let one keep it forever"
+    ],
+    "correct_index": 1,
+    "hint": "Both children should get a chance.",
+    "source": "generated"
+  },
+  {
+    "id": 747,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Cooperation",
+    "question": "A new child does not know the classroom. How can you help?",
+    "options": [
+      "show them useful places",
+      "hide their bag",
+      "refuse to speak"
+    ],
+    "correct_index": 0,
+    "hint": "Think of what would make someone feel welcome.",
+    "source": "generated"
+  },
+  {
+    "id": 748,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "Someone asks you to keep an uncomfortable secret from your family. What should you do?",
+    "options": [
+      "keep it even if you feel unsafe",
+      "tell a trusted adult",
+      "go away alone with them"
+    ],
+    "correct_index": 1,
+    "hint": "You can always ask for help when something feels wrong.",
+    "source": "generated"
+  },
+  {
+    "id": 749,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "What should you do during a school safety drill?",
+    "options": [
+      "push to get ahead",
+      "follow the teacher's instructions calmly",
+      "hide and stay silent"
+    ],
+    "correct_index": 1,
+    "hint": "Practising calmly helps everyone stay organized.",
+    "source": "generated"
+  },
+  {
+    "id": 750,
+    "age_group": "6-7",
+    "subject": "EVS/General Awareness",
+    "topic": "Safety",
+    "question": "You smell smoke indoors. What is a sensible first response for a child?",
+    "options": [
+      "alert an adult and follow safety instructions",
+      "search alone for the fire",
+      "hide under a bed"
+    ],
+    "correct_index": 0,
+    "hint": "Get responsible help promptly.",
+    "source": "generated"
+  }
+]

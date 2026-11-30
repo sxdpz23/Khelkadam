@@ -1,0 +1,776 @@
+[
+  {
+    "id": 601,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Missing numbers",
+    "question": "Complete 24 + __ = 30.",
+    "options": [
+      "5",
+      "7",
+      "4",
+      "6"
+    ],
+    "correct_index": 3,
+    "hint": "Find the distance to the next ten.",
+    "source": "generated"
+  },
+  {
+    "id": 602,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Missing numbers",
+    "question": "What number makes __ − 5 = 12?",
+    "options": [
+      "7",
+      "16",
+      "17",
+      "18"
+    ],
+    "correct_index": 2,
+    "hint": "Undo the subtraction by adding.",
+    "source": "generated"
+  },
+  {
+    "id": 603,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Missing numbers",
+    "question": "Complete 18 − __ = 10.",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "correct_index": 1,
+    "hint": "Find what was removed.",
+    "source": "generated"
+  },
+  {
+    "id": 604,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Inverse operations",
+    "question": "Which addition checks 16 − 7 = 9?",
+    "options": [
+      "9 + 7 = 16",
+      "16 + 7 = 9",
+      "9 + 16 = 7"
+    ],
+    "correct_index": 0,
+    "hint": "Put the removed part back with the remainder.",
+    "source": "generated"
+  },
+  {
+    "id": 605,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Inverse operations",
+    "question": "If 13 + 8 = 21, what is 21 − 8?",
+    "options": [
+      "14",
+      "12",
+      "8",
+      "13"
+    ],
+    "correct_index": 3,
+    "hint": "Undo one part of the addition.",
+    "source": "generated"
+  },
+  {
+    "id": 606,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number properties",
+    "question": "Which pair gives the same total as 6 + 11?",
+    "options": [
+      "11 − 6",
+      "11 + 6",
+      "6 + 10"
+    ],
+    "correct_index": 1,
+    "hint": "Switching addends does not change the total.",
+    "source": "generated"
+  },
+  {
+    "id": 607,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number properties",
+    "question": "Which number can be split into equal whole-number pairs with nothing left?",
+    "options": [
+      "15",
+      "19",
+      "17",
+      "18"
+    ],
+    "correct_index": 3,
+    "hint": "Pair objects two at a time.",
+    "source": "generated"
+  },
+  {
+    "id": 608,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number properties",
+    "question": "Which is the odd number?",
+    "options": [
+      "23",
+      "20",
+      "24",
+      "22"
+    ],
+    "correct_index": 0,
+    "hint": "An odd number leaves one unpaired.",
+    "source": "generated"
+  },
+  {
+    "id": 609,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Number properties",
+    "question": "If an even group gains one object, is the new group odd or even?",
+    "options": [
+      "odd",
+      "even"
+    ],
+    "correct_index": 0,
+    "hint": "Pair the original group, then look at the new object.",
+    "source": "generated"
+  },
+  {
+    "id": 610,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "Four bags hold 3 marbles each. How many marbles?",
+    "options": [
+      "12",
+      "7",
+      "15",
+      "9"
+    ],
+    "correct_index": 0,
+    "hint": "Add four equal groups of three.",
+    "source": "generated"
+  },
+  {
+    "id": 611,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "Five children each have 2 pencils. How many pencils?",
+    "options": [
+      "7",
+      "10",
+      "8",
+      "12"
+    ],
+    "correct_index": 1,
+    "hint": "Count by twos five times.",
+    "source": "generated"
+  },
+  {
+    "id": 612,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "Two rows each have 7 seats. How many seats?",
+    "options": [
+      "16",
+      "9",
+      "14",
+      "12"
+    ],
+    "correct_index": 2,
+    "hint": "Add the two equal rows.",
+    "source": "generated"
+  },
+  {
+    "id": 613,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "Three trays each hold 5 cups. How many cups?",
+    "options": [
+      "10",
+      "8",
+      "20",
+      "15"
+    ],
+    "correct_index": 3,
+    "hint": "Count by fives for each tray.",
+    "source": "generated"
+  },
+  {
+    "id": 614,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "Four packets have 10 seeds each. How many seeds?",
+    "options": [
+      "50",
+      "30",
+      "14",
+      "40"
+    ],
+    "correct_index": 3,
+    "hint": "Count four tens.",
+    "source": "generated"
+  },
+  {
+    "id": 615,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "Which expression means 3 groups of 4?",
+    "options": [
+      "3 + 4",
+      "4 + 4 + 4",
+      "3 + 3 + 3 + 3 + 3"
+    ],
+    "correct_index": 1,
+    "hint": "Count the number of groups and the size of each.",
+    "source": "generated"
+  },
+  {
+    "id": 616,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "What is 5 × 5?",
+    "options": [
+      "25",
+      "20",
+      "30",
+      "10"
+    ],
+    "correct_index": 0,
+    "hint": "Count five equal groups of five.",
+    "source": "generated"
+  },
+  {
+    "id": 617,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "A drawing has 2 rows of 9 dots. How many dots?",
+    "options": [
+      "16",
+      "11",
+      "18",
+      "20"
+    ],
+    "correct_index": 2,
+    "hint": "Add the two rows.",
+    "source": "generated"
+  },
+  {
+    "id": 618,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "What is 6 × 2?",
+    "options": [
+      "14",
+      "12",
+      "10",
+      "8"
+    ],
+    "correct_index": 1,
+    "hint": "Count in twos six times.",
+    "source": "generated"
+  },
+  {
+    "id": 619,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "What is 7 × 5?",
+    "options": [
+      "40",
+      "30",
+      "12",
+      "35"
+    ],
+    "correct_index": 3,
+    "hint": "Use seven steps of five.",
+    "source": "generated"
+  },
+  {
+    "id": 620,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "What is 8 × 10?",
+    "options": [
+      "90",
+      "70",
+      "18",
+      "80"
+    ],
+    "correct_index": 3,
+    "hint": "Eight groups of ten make eight tens.",
+    "source": "generated"
+  },
+  {
+    "id": 621,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "What is 1 × 14?",
+    "options": [
+      "14",
+      "1",
+      "15",
+      "28"
+    ],
+    "correct_index": 0,
+    "hint": "One group keeps its original size.",
+    "source": "generated"
+  },
+  {
+    "id": 622,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "Three empty bags each have 0 sweets. How many sweets altogether?",
+    "options": [
+      "3",
+      "1",
+      "0"
+    ],
+    "correct_index": 2,
+    "hint": "Empty groups add no sweets.",
+    "source": "generated"
+  },
+  {
+    "id": 623,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "Which multiplication matches 5 + 5 + 5 + 5?",
+    "options": [
+      "4 + 5",
+      "4 × 5",
+      "5 × 5"
+    ],
+    "correct_index": 1,
+    "hint": "Count how many equal addends there are.",
+    "source": "generated"
+  },
+  {
+    "id": 624,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Equal groups",
+    "question": "Four bicycles each have 2 wheels. How many wheels in all?",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "10"
+    ],
+    "correct_index": 0,
+    "hint": "Count a pair of wheels for each bicycle.",
+    "source": "generated"
+  },
+  {
+    "id": 625,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Share 10 counters equally between 2 children. How many each?",
+    "options": [
+      "5",
+      "6",
+      "4"
+    ],
+    "correct_index": 0,
+    "hint": "Make two equal groups.",
+    "source": "generated"
+  },
+  {
+    "id": 626,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Share 15 stickers equally among 3 children. How many each?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correct_index": 0,
+    "hint": "Give each child the same share.",
+    "source": "generated"
+  },
+  {
+    "id": 627,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Put 20 beads into bags of 5. How many bags?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "correct_index": 1,
+    "hint": "Count how many groups of five fit.",
+    "source": "generated"
+  },
+  {
+    "id": 628,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Twelve biscuits are shared equally among 4 children. How many each?",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "3"
+    ],
+    "correct_index": 3,
+    "hint": "Make four equal shares.",
+    "source": "generated"
+  },
+  {
+    "id": 629,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Eighteen flowers are put into bunches of 2. How many bunches?",
+    "options": [
+      "16",
+      "8",
+      "10",
+      "9"
+    ],
+    "correct_index": 3,
+    "hint": "Pair the flowers and count the pairs.",
+    "source": "generated"
+  },
+  {
+    "id": 630,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Thirty pencils are packed 10 per box. How many boxes?",
+    "options": [
+      "3",
+      "4",
+      "10",
+      "2"
+    ],
+    "correct_index": 0,
+    "hint": "Count groups of ten.",
+    "source": "generated"
+  },
+  {
+    "id": 631,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Eight toy cars are parked equally in 4 rows. How many per row?",
+    "options": [
+      "3",
+      "2",
+      "4"
+    ],
+    "correct_index": 1,
+    "hint": "Share the total among four rows.",
+    "source": "generated"
+  },
+  {
+    "id": 632,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Which division matches sharing 16 beads equally between 2 children?",
+    "options": [
+      "16 × 2",
+      "16 ÷ 2",
+      "16 + 2"
+    ],
+    "correct_index": 1,
+    "hint": "Division finds an equal share.",
+    "source": "generated"
+  },
+  {
+    "id": 633,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "Ten balloons are given in pairs to children. How many children can get a pair?",
+    "options": [
+      "5",
+      "2",
+      "8"
+    ],
+    "correct_index": 0,
+    "hint": "Count how many groups of two can be made.",
+    "source": "generated"
+  },
+  {
+    "id": 634,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Sharing",
+    "question": "A basket holds 11 apples. Give 2 apples to each of 5 children. How many are left?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "correct_index": 2,
+    "hint": "Work out how many are given away first.",
+    "source": "generated"
+  },
+  {
+    "id": 635,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which flat shape has five straight sides?",
+    "options": [
+      "pentagon",
+      "triangle",
+      "rectangle"
+    ],
+    "correct_index": 0,
+    "hint": "The name refers to its number of sides.",
+    "source": "generated"
+  },
+  {
+    "id": 636,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which flat shape has six straight sides?",
+    "options": [
+      "square",
+      "hexagon",
+      "pentagon"
+    ],
+    "correct_index": 1,
+    "hint": "Count one side for each of six edges.",
+    "source": "generated"
+  },
+  {
+    "id": 637,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many corners does a triangle have compared with a rectangle?",
+    "options": [
+      "one fewer",
+      "one more",
+      "the same number"
+    ],
+    "correct_index": 0,
+    "hint": "Compare three with four.",
+    "source": "generated"
+  },
+  {
+    "id": 638,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which object has a curved surface and two flat circular ends?",
+    "options": [
+      "cylinder",
+      "cone",
+      "cube"
+    ],
+    "correct_index": 0,
+    "hint": "Picture a closed tin.",
+    "source": "generated"
+  },
+  {
+    "id": 639,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which object has six square faces?",
+    "options": [
+      "sphere",
+      "cube",
+      "cone"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a dice-shaped block.",
+    "source": "generated"
+  },
+  {
+    "id": 640,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "How many flat faces does a sphere have?",
+    "options": [
+      "1",
+      "0",
+      "6"
+    ],
+    "correct_index": 1,
+    "hint": "Its whole outside surface is curved.",
+    "source": "generated"
+  },
+  {
+    "id": 641,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which can roll on its curved side but also stand on a flat round end?",
+    "options": [
+      "cylinder",
+      "flat square",
+      "cube"
+    ],
+    "correct_index": 0,
+    "hint": "Think about using two different parts of its surface.",
+    "source": "generated"
+  },
+  {
+    "id": 642,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Two triangles cut by a diagonal across a rectangle join to remake what?",
+    "options": [
+      "the rectangle",
+      "a sphere",
+      "a circle"
+    ],
+    "correct_index": 0,
+    "hint": "Put the cut edges back together.",
+    "source": "generated"
+  },
+  {
+    "id": 643,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "A square is folded exactly along a line through the middle to match both halves. What does this show?",
+    "options": [
+      "unequal parts",
+      "a curved edge",
+      "symmetry"
+    ],
+    "correct_index": 2,
+    "hint": "The two sides can lie on top of each other.",
+    "source": "generated"
+  },
+  {
+    "id": 644,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "Which has only straight edges: a square or a circle?",
+    "options": [
+      "circle",
+      "square"
+    ],
+    "correct_index": 1,
+    "hint": "Trace each outline.",
+    "source": "generated"
+  },
+  {
+    "id": 645,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Geometry",
+    "question": "A line is drawn from one corner of a square to the opposite corner. What is it called?",
+    "options": [
+      "circle",
+      "centre dot",
+      "diagonal"
+    ],
+    "correct_index": 2,
+    "hint": "It crosses the inside between opposite corners.",
+    "source": "generated"
+  },
+  {
+    "id": 646,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which unit is suitable for a child's height?",
+    "options": [
+      "litres",
+      "kilograms",
+      "centimetres"
+    ],
+    "correct_index": 2,
+    "hint": "Height measures length rather than liquid or mass.",
+    "source": "generated"
+  },
+  {
+    "id": 647,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which unit is suitable for a bag of rice's mass?",
+    "options": [
+      "centimetres",
+      "kilograms",
+      "hours"
+    ],
+    "correct_index": 1,
+    "hint": "Think about weighing the bag.",
+    "source": "generated"
+  },
+  {
+    "id": 648,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "Which unit is suitable for the water in a large bottle?",
+    "options": [
+      "metres",
+      "days",
+      "litres"
+    ],
+    "correct_index": 2,
+    "hint": "Think about liquid capacity.",
+    "source": "generated"
+  },
+  {
+    "id": 649,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A ribbon is 18 cm and another is 12 cm. What is their total length?",
+    "options": [
+      "28 cm",
+      "32 cm",
+      "29 cm",
+      "30 cm"
+    ],
+    "correct_index": 3,
+    "hint": "Add both lengths using the same unit.",
+    "source": "generated"
+  },
+  {
+    "id": 650,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Measurement",
+    "question": "A pencil is 16 cm long and a crayon 9 cm. How much longer is the pencil?",
+    "options": [
+      "6 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 3,
+    "hint": "Find the difference between the lengths.",
+    "source": "generated"
+  }
+]

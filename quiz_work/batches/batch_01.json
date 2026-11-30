@@ -1,0 +1,790 @@
+[
+  {
+    "id": 1,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Counting",
+    "question": "Count the stars: ★ ★ ★",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "correct_index": 2,
+    "hint": "Count each star one by one.",
+    "source": "html_existing"
+  },
+  {
+    "id": 2,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Comparing groups",
+    "question": "Which group has more: 2 apples or 4 bananas?",
+    "options": [
+      "4 bananas",
+      "2 apples"
+    ],
+    "correct_index": 0,
+    "hint": "Look for the larger group.",
+    "source": "html_existing"
+  },
+  {
+    "id": 3,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What comes next: red circle, blue square, red circle, ...?",
+    "options": [
+      "yellow circle",
+      "blue square",
+      "red circle",
+      "green square"
+    ],
+    "correct_index": 1,
+    "hint": "Follow the two shapes as they repeat.",
+    "source": "html_existing"
+  },
+  {
+    "id": 4,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which one does not match?",
+    "options": [
+      "banana",
+      "mango",
+      "turtle",
+      "apple"
+    ],
+    "correct_index": 2,
+    "hint": "Three are fruits and one is an animal.",
+    "source": "html_existing"
+  },
+  {
+    "id": 5,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Add: 7 + 5 = ?",
+    "options": [
+      "11",
+      "14",
+      "13",
+      "12"
+    ],
+    "correct_index": 3,
+    "hint": "Count up 5 from 7.",
+    "source": "html_existing"
+  },
+  {
+    "id": 6,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Subtract: 13 − 6 = ?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "correct_index": 1,
+    "hint": "Count back 6 from 13.",
+    "source": "html_existing"
+  },
+  {
+    "id": 7,
+    "age_group": "6-7",
+    "subject": "Logic",
+    "topic": "Number patterns",
+    "question": "What number comes next: 3, 6, 9, ...?",
+    "options": [
+      "13",
+      "10",
+      "12",
+      "11"
+    ],
+    "correct_index": 2,
+    "hint": "Add 3 each time.",
+    "source": "html_existing"
+  },
+  {
+    "id": 8,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Even and odd",
+    "question": "Pick the even number.",
+    "options": [
+      "11",
+      "19",
+      "7",
+      "14"
+    ],
+    "correct_index": 3,
+    "hint": "Even numbers can be split into pairs.",
+    "source": "html_existing"
+  },
+  {
+    "id": 9,
+    "age_group": "6-7",
+    "subject": "Math",
+    "topic": "Comparing numbers",
+    "question": "Which number is greater: 12 or 17?",
+    "options": [
+      "17",
+      "12"
+    ],
+    "correct_index": 0,
+    "hint": "Find the bigger number of the two.",
+    "source": "html_existing"
+  },
+  {
+    "id": 10,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Addition",
+    "question": "Solve: 36 + 28 = ?",
+    "options": [
+      "66",
+      "62",
+      "64",
+      "54"
+    ],
+    "correct_index": 2,
+    "hint": "Add tens first, then ones.",
+    "source": "html_existing"
+  },
+  {
+    "id": 11,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction",
+    "question": "Solve: 73 − 26 = ?",
+    "options": [
+      "47",
+      "49",
+      "43",
+      "53"
+    ],
+    "correct_index": 0,
+    "hint": "Take 26 away from 73.",
+    "source": "html_existing"
+  },
+  {
+    "id": 12,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Multiplication",
+    "question": "Multiply: 6 × 4 = ?",
+    "options": [
+      "24",
+      "22",
+      "20",
+      "28"
+    ],
+    "correct_index": 0,
+    "hint": "Think of 6 sets of 4.",
+    "source": "html_existing"
+  },
+  {
+    "id": 13,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Division",
+    "question": "Divide: 35 ÷ 5 = ?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correct_index": 0,
+    "hint": "Which number times 5 makes 35?",
+    "source": "html_existing"
+  },
+  {
+    "id": 14,
+    "age_group": "8-9",
+    "subject": "Logic",
+    "topic": "Number patterns",
+    "question": "Follow the rule: add 2, then double, and repeat. Complete 3, 5, 10, 12, ...",
+    "options": [
+      "24",
+      "14",
+      "22",
+      "17"
+    ],
+    "correct_index": 0,
+    "hint": "The two operations take turns.",
+    "source": "html_existing"
+  },
+  {
+    "id": 15,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Subtraction word problems",
+    "question": "Rani had 23 crayons and gave 8 away. How many remain?",
+    "options": [
+      "13",
+      "17",
+      "31",
+      "15"
+    ],
+    "correct_index": 3,
+    "hint": "Subtract 8 from 23.",
+    "source": "html_existing"
+  },
+  {
+    "id": 16,
+    "age_group": "8-9",
+    "subject": "Math",
+    "topic": "Missing numbers",
+    "question": "Find the missing number: ? + 9 = 24",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "13"
+    ],
+    "correct_index": 1,
+    "hint": "Subtract 9 from 24.",
+    "source": "html_existing"
+  },
+  {
+    "id": 17,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Counting",
+    "question": "How many wheels does a bicycle have?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_index": 2,
+    "hint": "Look at the front and back.",
+    "source": "generated"
+  },
+  {
+    "id": 18,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Counting",
+    "question": "How many sides does a triangle have?",
+    "options": [
+      "4",
+      "5",
+      "2",
+      "3"
+    ],
+    "correct_index": 3,
+    "hint": "Count its straight sides.",
+    "source": "generated"
+  },
+  {
+    "id": 19,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Shapes",
+    "question": "Which shape is round like a ball?",
+    "options": [
+      "rectangle",
+      "circle",
+      "square",
+      "triangle"
+    ],
+    "correct_index": 1,
+    "hint": "It has no corners.",
+    "source": "generated"
+  },
+  {
+    "id": 20,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Shapes",
+    "question": "Which shape has four equal sides?",
+    "options": [
+      "square",
+      "oval",
+      "triangle",
+      "circle"
+    ],
+    "correct_index": 0,
+    "hint": "Count the sides and look at their lengths.",
+    "source": "generated"
+  },
+  {
+    "id": 21,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Numbers",
+    "question": "Which number comes after 4?",
+    "options": [
+      "5",
+      "2",
+      "3",
+      "6"
+    ],
+    "correct_index": 0,
+    "hint": "Count up from 1.",
+    "source": "generated"
+  },
+  {
+    "id": 22,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Numbers",
+    "question": "Which number comes before 7?",
+    "options": [
+      "6",
+      "9",
+      "8",
+      "5"
+    ],
+    "correct_index": 0,
+    "hint": "Say the numbers in order.",
+    "source": "generated"
+  },
+  {
+    "id": 23,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Comparing quantities",
+    "question": "Which is fewer: 1 cup or 3 cups?",
+    "options": [
+      "3 cups",
+      "1 cup"
+    ],
+    "correct_index": 1,
+    "hint": "Look for the smaller group.",
+    "source": "generated"
+  },
+  {
+    "id": 24,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Position",
+    "question": "A toy is under a table. Is the table above or below the toy?",
+    "options": [
+      "above the toy",
+      "below the toy"
+    ],
+    "correct_index": 0,
+    "hint": "Think about which thing is higher.",
+    "source": "generated"
+  },
+  {
+    "id": 25,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Size",
+    "question": "Which is usually bigger?",
+    "options": [
+      "an elephant",
+      "an ant"
+    ],
+    "correct_index": 0,
+    "hint": "Picture the two animals standing side by side.",
+    "source": "generated"
+  },
+  {
+    "id": 26,
+    "age_group": "3-5",
+    "subject": "Math",
+    "topic": "Counting",
+    "question": "How many fingers, including the thumb, are on one hand?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 1,
+    "hint": "Count each finger and your thumb.",
+    "source": "generated"
+  },
+  {
+    "id": 27,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Letters",
+    "question": "Which letter starts the word cat?",
+    "options": [
+      "B",
+      "D",
+      "M",
+      "C"
+    ],
+    "correct_index": 3,
+    "hint": "Listen to the first sound in cat.",
+    "source": "generated"
+  },
+  {
+    "id": 28,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Letters",
+    "question": "Which letter starts the word sun?",
+    "options": [
+      "S",
+      "P",
+      "T",
+      "L"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the first sound in sun.",
+    "source": "generated"
+  },
+  {
+    "id": 29,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Letters",
+    "question": "Which is the small letter for A?",
+    "options": [
+      "b",
+      "d",
+      "e",
+      "a"
+    ],
+    "correct_index": 3,
+    "hint": "Find the matching little letter.",
+    "source": "generated"
+  },
+  {
+    "id": 30,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Letters",
+    "question": "Which letter comes after B?",
+    "options": [
+      "D",
+      "E",
+      "A",
+      "C"
+    ],
+    "correct_index": 3,
+    "hint": "Say A, B, and the next letter.",
+    "source": "generated"
+  },
+  {
+    "id": 31,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Rhyming words",
+    "question": "Which word rhymes with hat?",
+    "options": [
+      "dog",
+      "cat",
+      "pig",
+      "sun"
+    ],
+    "correct_index": 1,
+    "hint": "Listen for the same ending sound.",
+    "source": "generated"
+  },
+  {
+    "id": 32,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Rhyming words",
+    "question": "Which word rhymes with tree?",
+    "options": [
+      "bee",
+      "fox",
+      "cup",
+      "hat"
+    ],
+    "correct_index": 0,
+    "hint": "Listen for the long ee sound.",
+    "source": "generated"
+  },
+  {
+    "id": 33,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Vocabulary",
+    "question": "What do we use to read a story?",
+    "options": [
+      "shoe",
+      "ball",
+      "book",
+      "spoon"
+    ],
+    "correct_index": 2,
+    "hint": "It has pages.",
+    "source": "generated"
+  },
+  {
+    "id": 34,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of hot?",
+    "options": [
+      "big",
+      "wet",
+      "cold",
+      "fast"
+    ],
+    "correct_index": 2,
+    "hint": "Think of ice.",
+    "source": "generated"
+  },
+  {
+    "id": 35,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of up?",
+    "options": [
+      "open",
+      "down",
+      "near",
+      "in"
+    ],
+    "correct_index": 1,
+    "hint": "Think of where a falling leaf goes.",
+    "source": "generated"
+  },
+  {
+    "id": 36,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Everyday words",
+    "question": "What do you say when someone helps you?",
+    "options": [
+      "Good night",
+      "Thank you",
+      "Sorry",
+      "Goodbye"
+    ],
+    "correct_index": 1,
+    "hint": "Use kind words to show you are glad.",
+    "source": "generated"
+  },
+  {
+    "id": 37,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal says meow?",
+    "options": [
+      "duck",
+      "cat",
+      "cow",
+      "dog"
+    ],
+    "correct_index": 1,
+    "hint": "It is a small animal that may purr.",
+    "source": "generated"
+  },
+  {
+    "id": 38,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Animals",
+    "question": "Which animal has a long trunk?",
+    "options": [
+      "hen",
+      "rabbit",
+      "goat",
+      "elephant"
+    ],
+    "correct_index": 3,
+    "hint": "It is a very large animal.",
+    "source": "generated"
+  },
+  {
+    "id": 39,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "What do you use to hear a song?",
+    "options": [
+      "eyes",
+      "hands",
+      "feet",
+      "ears"
+    ],
+    "correct_index": 3,
+    "hint": "They are on the sides of your head.",
+    "source": "generated"
+  },
+  {
+    "id": 40,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Body parts",
+    "question": "What do you use to smell a flower?",
+    "options": [
+      "toe",
+      "knee",
+      "nose",
+      "elbow"
+    ],
+    "correct_index": 2,
+    "hint": "It is on your face.",
+    "source": "generated"
+  },
+  {
+    "id": 41,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Plants",
+    "question": "What do plants need to drink?",
+    "options": [
+      "sand",
+      "water",
+      "paper",
+      "soap"
+    ],
+    "correct_index": 1,
+    "hint": "It comes from the tap.",
+    "source": "generated"
+  },
+  {
+    "id": 42,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Food",
+    "question": "Which food is a fruit?",
+    "options": [
+      "banana",
+      "rice",
+      "bread",
+      "egg"
+    ],
+    "correct_index": 0,
+    "hint": "It has a yellow peel when ripe.",
+    "source": "generated"
+  },
+  {
+    "id": 43,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Hygiene",
+    "question": "What should you use to wash your hands?",
+    "options": [
+      "glue",
+      "soap and water",
+      "paint",
+      "sand"
+    ],
+    "correct_index": 1,
+    "hint": "They help clean away dirt.",
+    "source": "generated"
+  },
+  {
+    "id": 44,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Weather",
+    "question": "What can keep you dry in rain?",
+    "options": [
+      "plate",
+      "comb",
+      "umbrella",
+      "pillow"
+    ],
+    "correct_index": 2,
+    "hint": "You can hold it above your head.",
+    "source": "generated"
+  },
+  {
+    "id": 45,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Transport",
+    "question": "Which travels on water?",
+    "options": [
+      "train",
+      "bicycle",
+      "boat",
+      "bus"
+    ],
+    "correct_index": 2,
+    "hint": "It can float.",
+    "source": "generated"
+  },
+  {
+    "id": 46,
+    "age_group": "3-5",
+    "subject": "EVS/General Awareness",
+    "topic": "Daily routines",
+    "question": "When do we usually see stars?",
+    "options": [
+      "in the morning",
+      "at noon",
+      "at lunchtime",
+      "at night"
+    ],
+    "correct_index": 3,
+    "hint": "Look at the dark sky.",
+    "source": "generated"
+  },
+  {
+    "id": 47,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Sorting",
+    "question": "Which one is a vegetable?",
+    "options": [
+      "ball",
+      "cup",
+      "carrot",
+      "shoe"
+    ],
+    "correct_index": 2,
+    "hint": "It grows in the ground and can be eaten.",
+    "source": "generated"
+  },
+  {
+    "id": 48,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Patterns",
+    "question": "What comes next: clap, tap, clap, tap, ...?",
+    "options": [
+      "sleep",
+      "jump",
+      "wave",
+      "clap"
+    ],
+    "correct_index": 3,
+    "hint": "The two actions repeat.",
+    "source": "generated"
+  },
+  {
+    "id": 49,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Matching",
+    "question": "Which two things go together?",
+    "options": [
+      "shoe and foot",
+      "shoe and spoon",
+      "shoe and leaf",
+      "shoe and cloud"
+    ],
+    "correct_index": 0,
+    "hint": "Think about where you wear a shoe.",
+    "source": "generated"
+  },
+  {
+    "id": 50,
+    "age_group": "3-5",
+    "subject": "Logic",
+    "topic": "Sequences",
+    "question": "You will wear socks under your shoes. What do you put on first?",
+    "options": [
+      "socks",
+      "shoes"
+    ],
+    "correct_index": 0,
+    "hint": "One goes inside the other.",
+    "source": "generated"
+  }
+]

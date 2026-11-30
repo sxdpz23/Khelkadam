@@ -1,0 +1,751 @@
+[
+  {
+    "id": 251,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Word length",
+    "question": "Which written word has more letters?",
+    "options": [
+      "ant",
+      "elephant"
+    ],
+    "correct_index": 1,
+    "hint": "Point to each letter and count.",
+    "source": "generated"
+  },
+  {
+    "id": 252,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Word awareness",
+    "question": "How many words are in “I can hop”?",
+    "options": [
+      "3",
+      "4",
+      "2"
+    ],
+    "correct_index": 0,
+    "hint": "Tap once for each whole word.",
+    "source": "generated"
+  },
+  {
+    "id": 253,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Syllables",
+    "question": "Clap the parts in ba-na-na. How many claps?",
+    "options": [
+      "3",
+      "1",
+      "2"
+    ],
+    "correct_index": 0,
+    "hint": "Clap once for each part between the dashes.",
+    "source": "generated"
+  },
+  {
+    "id": 254,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Syllables",
+    "question": "Which word has one spoken beat?",
+    "options": [
+      "dog",
+      "rabbit",
+      "banana"
+    ],
+    "correct_index": 0,
+    "hint": "Clap while you say each word.",
+    "source": "generated"
+  },
+  {
+    "id": 255,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Listening",
+    "question": "Which word did you hear twice: cup, hat, cup?",
+    "options": [
+      "bag",
+      "hat",
+      "cup"
+    ],
+    "correct_index": 2,
+    "hint": "Listen for the word that comes back.",
+    "source": "generated"
+  },
+  {
+    "id": 256,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of big?",
+    "options": [
+      "tall",
+      "small",
+      "round"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a tiny toy beside a giant one.",
+    "source": "generated"
+  },
+  {
+    "id": 257,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "A bag is full. What is the opposite of full?",
+    "options": [
+      "blue",
+      "heavy",
+      "empty"
+    ],
+    "correct_index": 2,
+    "hint": "Imagine taking everything out.",
+    "source": "generated"
+  },
+  {
+    "id": 258,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of wet?",
+    "options": [
+      "deep",
+      "dry",
+      "soft"
+    ],
+    "correct_index": 1,
+    "hint": "Think of clothes after drying in the sun.",
+    "source": "generated"
+  },
+  {
+    "id": 259,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "Which word means the opposite of fast?",
+    "options": [
+      "wide",
+      "slow",
+      "loud"
+    ],
+    "correct_index": 1,
+    "hint": "Think of a snail moving along.",
+    "source": "generated"
+  },
+  {
+    "id": 260,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of day?",
+    "options": [
+      "rain",
+      "sky",
+      "night"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the time when the sky gets dark.",
+    "source": "generated"
+  },
+  {
+    "id": 261,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of happy?",
+    "options": [
+      "sad",
+      "hot",
+      "short"
+    ],
+    "correct_index": 0,
+    "hint": "Think of how you may feel when a toy breaks.",
+    "source": "generated"
+  },
+  {
+    "id": 262,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "Which is the opposite of long?",
+    "options": [
+      "tall",
+      "thin",
+      "short"
+    ],
+    "correct_index": 2,
+    "hint": "Think of two ribbons with different lengths.",
+    "source": "generated"
+  },
+  {
+    "id": 263,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "What is the opposite of in?",
+    "options": [
+      "up",
+      "out",
+      "on"
+    ],
+    "correct_index": 1,
+    "hint": "Think about leaving a room.",
+    "source": "generated"
+  },
+  {
+    "id": 264,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "A voice is loud. What is its opposite?",
+    "options": [
+      "soft",
+      "round",
+      "tall"
+    ],
+    "correct_index": 0,
+    "hint": "Think about a whisper.",
+    "source": "generated"
+  },
+  {
+    "id": 265,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Opposites",
+    "question": "Which is the opposite of clean?",
+    "options": [
+      "dirty",
+      "bright",
+      "empty"
+    ],
+    "correct_index": 0,
+    "hint": "Think of shoes after walking in mud.",
+    "source": "generated"
+  },
+  {
+    "id": 266,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word means to move on your feet very fast?",
+    "options": [
+      "rest",
+      "run",
+      "sit"
+    ],
+    "correct_index": 1,
+    "hint": "Think of how you move in a race.",
+    "source": "generated"
+  },
+  {
+    "id": 267,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "What do you do with a crayon?",
+    "options": [
+      "draw",
+      "drink",
+      "wash"
+    ],
+    "correct_index": 0,
+    "hint": "It leaves a coloured mark on paper.",
+    "source": "generated"
+  },
+  {
+    "id": 268,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "What do your hands do when you clap?",
+    "options": [
+      "cover your feet",
+      "stay in pockets",
+      "come together"
+    ],
+    "correct_index": 2,
+    "hint": "Try the action slowly.",
+    "source": "generated"
+  },
+  {
+    "id": 269,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word tells what your feet do to a ball?",
+    "options": [
+      "kick",
+      "smell",
+      "taste"
+    ],
+    "correct_index": 0,
+    "hint": "Think of football.",
+    "source": "generated"
+  },
+  {
+    "id": 270,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word means to rest on a chair?",
+    "options": [
+      "sit",
+      "swim",
+      "fly"
+    ],
+    "correct_index": 0,
+    "hint": "Bend your knees and settle down.",
+    "source": "generated"
+  },
+  {
+    "id": 271,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "A bird uses its wings to __.",
+    "options": [
+      "fly",
+      "read",
+      "cook"
+    ],
+    "correct_index": 0,
+    "hint": "Think about moving through the air.",
+    "source": "generated"
+  },
+  {
+    "id": 272,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word means to make music with your voice?",
+    "options": [
+      "dig",
+      "sing",
+      "paint"
+    ],
+    "correct_index": 1,
+    "hint": "You do this with songs.",
+    "source": "generated"
+  },
+  {
+    "id": 273,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word goes with scissors?",
+    "options": [
+      "sip",
+      "ring",
+      "cut"
+    ],
+    "correct_index": 2,
+    "hint": "Think about making paper into pieces.",
+    "source": "generated"
+  },
+  {
+    "id": 274,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "What do you do to a door to let someone in?",
+    "options": [
+      "open",
+      "eat",
+      "fold"
+    ],
+    "correct_index": 0,
+    "hint": "Make a space for the person to enter.",
+    "source": "generated"
+  },
+  {
+    "id": 275,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word tells what you do with your teeth at a meal?",
+    "options": [
+      "chew",
+      "wave",
+      "skip"
+    ],
+    "correct_index": 0,
+    "hint": "Think about breaking food into small pieces.",
+    "source": "generated"
+  },
+  {
+    "id": 276,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "What do we call the place where we sleep?",
+    "options": [
+      "sink",
+      "bed",
+      "shelf"
+    ],
+    "correct_index": 1,
+    "hint": "It may have a pillow and blanket.",
+    "source": "generated"
+  },
+  {
+    "id": 277,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names something you wear on your feet?",
+    "options": [
+      "gloves",
+      "shoes",
+      "scarf"
+    ],
+    "correct_index": 1,
+    "hint": "Think about getting ready to walk outside.",
+    "source": "generated"
+  },
+  {
+    "id": 278,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "What do we call a baby dog?",
+    "options": [
+      "kitten",
+      "puppy",
+      "calf"
+    ],
+    "correct_index": 1,
+    "hint": "It grows into a dog.",
+    "source": "generated"
+  },
+  {
+    "id": 279,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "What is a baby duck called?",
+    "options": [
+      "chick",
+      "lamb",
+      "duckling"
+    ],
+    "correct_index": 2,
+    "hint": "Its name starts like its parent's name.",
+    "source": "generated"
+  },
+  {
+    "id": 280,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names something used to comb hair?",
+    "options": [
+      "comb",
+      "bell",
+      "bowl"
+    ],
+    "correct_index": 0,
+    "hint": "It has many small teeth in a row.",
+    "source": "generated"
+  },
+  {
+    "id": 281,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "What do we call a toy that floats on a string?",
+    "options": [
+      "drum",
+      "balloon",
+      "block"
+    ],
+    "correct_index": 1,
+    "hint": "Air can make it bigger.",
+    "source": "generated"
+  },
+  {
+    "id": 282,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names a thing we unlock?",
+    "options": [
+      "sock",
+      "lock",
+      "rock"
+    ],
+    "correct_index": 1,
+    "hint": "A key can fit into it.",
+    "source": "generated"
+  },
+  {
+    "id": 283,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names the thing you drink from?",
+    "options": [
+      "cot",
+      "cap",
+      "cup"
+    ],
+    "correct_index": 2,
+    "hint": "It can hold a small drink.",
+    "source": "generated"
+  },
+  {
+    "id": 284,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "What do we call a thing used to tell time?",
+    "options": [
+      "clock",
+      "broom",
+      "plate"
+    ],
+    "correct_index": 0,
+    "hint": "It may have numbers and moving hands.",
+    "source": "generated"
+  },
+  {
+    "id": 285,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Naming words",
+    "question": "Which word names something you sit on?",
+    "options": [
+      "spoon",
+      "sock",
+      "chair"
+    ],
+    "correct_index": 2,
+    "hint": "It usually has a seat and a back.",
+    "source": "generated"
+  },
+  {
+    "id": 286,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes a pillow?",
+    "options": [
+      "sharp",
+      "crunchy",
+      "soft"
+    ],
+    "correct_index": 2,
+    "hint": "Think about how it feels against your cheek.",
+    "source": "generated"
+  },
+  {
+    "id": 287,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes ice?",
+    "options": [
+      "cold",
+      "hot",
+      "furry"
+    ],
+    "correct_index": 0,
+    "hint": "Think about touching an ice cube briefly.",
+    "source": "generated"
+  },
+  {
+    "id": 288,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word tells a colour?",
+    "options": [
+      "jump",
+      "spoon",
+      "purple"
+    ],
+    "correct_index": 2,
+    "hint": "Two choices are not colour names.",
+    "source": "generated"
+  },
+  {
+    "id": 289,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes a lemon's taste?",
+    "options": [
+      "sour",
+      "loud",
+      "furry"
+    ],
+    "correct_index": 0,
+    "hint": "Think about what your tongue notices.",
+    "source": "generated"
+  },
+  {
+    "id": 290,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "A feather feels __.",
+    "options": [
+      "light",
+      "square",
+      "noisy"
+    ],
+    "correct_index": 0,
+    "hint": "It is easy to lift.",
+    "source": "generated"
+  },
+  {
+    "id": 291,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes a straight road with lots of space across it?",
+    "options": [
+      "wide",
+      "sleepy",
+      "hungry"
+    ],
+    "correct_index": 0,
+    "hint": "Think about the distance from one side to the other.",
+    "source": "generated"
+  },
+  {
+    "id": 292,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Sentence meaning",
+    "question": "Finish: I put my hat on my __.",
+    "options": [
+      "knee",
+      "head",
+      "elbow"
+    ],
+    "correct_index": 1,
+    "hint": "Think of where a hat fits.",
+    "source": "generated"
+  },
+  {
+    "id": 293,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Sentence meaning",
+    "question": "Finish: We sleep when we feel __.",
+    "options": [
+      "tired",
+      "purple",
+      "round"
+    ],
+    "correct_index": 0,
+    "hint": "Think of how you feel at bedtime.",
+    "source": "generated"
+  },
+  {
+    "id": 294,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Sentence meaning",
+    "question": "Finish: The bell goes __.",
+    "options": [
+      "splash",
+      "moo",
+      "ding"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the sound a bell makes.",
+    "source": "generated"
+  },
+  {
+    "id": 295,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Sentence meaning",
+    "question": "Finish: A duck says __.",
+    "options": [
+      "woof",
+      "hiss",
+      "quack"
+    ],
+    "correct_index": 2,
+    "hint": "Imagine hearing ducks at a pond.",
+    "source": "generated"
+  },
+  {
+    "id": 296,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Sentence meaning",
+    "question": "Finish: I carry my books in a __.",
+    "options": [
+      "pan",
+      "bag",
+      "sock"
+    ],
+    "correct_index": 1,
+    "hint": "It has room for books and may have straps.",
+    "source": "generated"
+  },
+  {
+    "id": 297,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Sentence meaning",
+    "question": "Finish: The light is off. The room is __.",
+    "options": [
+      "sweet",
+      "loud",
+      "dark"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what your eyes notice.",
+    "source": "generated"
+  },
+  {
+    "id": 298,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Polite speech",
+    "question": "You want a toy. Which words ask kindly?",
+    "options": [
+      "Give it now!",
+      "May I have it, please?",
+      "Go away!"
+    ],
+    "correct_index": 1,
+    "hint": "Choose words that show respect.",
+    "source": "generated"
+  },
+  {
+    "id": 299,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Greetings",
+    "question": "What can you say when you meet a friend?",
+    "options": [
+      "Hello",
+      "Sorry",
+      "Good night"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a friendly greeting.",
+    "source": "generated"
+  },
+  {
+    "id": 300,
+    "age_group": "3-5",
+    "subject": "Language/English",
+    "topic": "Greetings",
+    "question": "What can you say as you leave?",
+    "options": [
+      "Well done",
+      "Goodbye",
+      "Please pass it"
+    ],
+    "correct_index": 1,
+    "hint": "Think of waving at the door.",
+    "source": "generated"
+  }
+]

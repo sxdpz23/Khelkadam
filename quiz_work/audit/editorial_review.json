@@ -1,0 +1,28 @@
+{
+  "scope": "All 1500 items were reviewed while authored and standardized, followed by targeted second-pass checks for ambiguity, duplicate facts, repeated exercises, hints and presentation.",
+  "uniqueness_criterion": "Reject identical prompts and equivalent rewrites of the same complete task. Reuse of a broad skill is not a duplicate: distinct vocabulary targets, number facts, mathematical operations, representations, science facts and reasoning constraints are distinct items. Shared calculations in visual counting, measurement, fractions and partitive versus quotitive division were examined in context rather than rejected solely for sharing a numerical result.",
+  "checks": [
+    "Exact normalized prompt comparison across all 1500 records.",
+    "149 text-similarity candidate pairs examined; remaining candidates target different stimuli, facts, operations or directions.",
+    "Additional same-answer overlap search across subjects examined for disguised repetition.",
+    "Repeated calculation expressions reviewed separately; direct duplicate multiplication exercise replaced by a property question, and duplicate two-step arithmetic changed to a halving-and-sharing task.",
+    "Source seed questions standardized to 2-4 distinct choices; no child-facing question depends on hidden HTML visual fields.",
+    "Ambiguous article, pronoun, adjective/noun and preposition prompts corrected.",
+    "Selected repeated plant, transport, sun-protection and shape items replaced with distinct learning targets.",
+    "Hints reviewed to retain procedural or descriptive nudges rather than simply naming the correct answer.",
+    "Preschool tasks use read-aloud support; older bands progress toward regrouping, multi-step problems, grammar and inference."
+  ],
+  "selected_corrections": [
+    "The source alternating-operation pattern now states the operations, eliminating competing number-pattern interpretations.",
+    "The Riya pronoun item gives the referent explicitly instead of relying on a name-based gender assumption.",
+    "Kindness is classified as a quality, not a feeling.",
+    "The tunnel preposition question supplies entry and exit information so only through fits the stated route.",
+    "The preschool timer item uses an explicit sand-timer completion rule.",
+    "Sun and root questions were differentiated into observation, process, function and causal reasoning instead of reworded fact recall."
+  ],
+  "visual_review": {
+    "representative_pages_inspected": [1,2,24,42,65,103,104,145,151,180,211,212,245,265,273,280,300,323,324,325],
+    "findings": "Readable typography, no clipped question blocks, distinct green answer bands, legible rupee and geometric symbols, correct age transitions and clean source appendix. All-page text extraction verifies every exported field; all-page text-bound checks verify no characters extend off the page."
+  },
+  "limitations_of_automation": "Text matching alone cannot prove semantic uniqueness or factual correctness. The calculation and structural scripts complement editorial review; they are not represented as automated proof of every conceptual answer."
+}

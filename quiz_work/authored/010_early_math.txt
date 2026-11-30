@@ -1,0 +1,189 @@
+3-5 | Math
+Counting | Count the dot: ● | 1 | 0 ~ 2 | Touch each dot once. | 1
+Counting | How many squares are here: ■ ■? | 2 | 1 ~ 3 | Point to each square as you count. | 2
+Counting | Count the triangles: ▲ ▲ ▲ ▲ | 4 | 3 ~ 5 | Give each triangle one number. | 4
+Counting | How many dots are in two rows: ● ● ● / ● ● ●? | 6 | 5 ~ 7 | Count both rows without starting over. | 3+3
+Counting | Count all the stars: ★ ★ ★ ★ ★ ★ ★ | 7 | 6 ~ 8 | Move your finger along the row. | 7
+Counting | How many squares are in these rows: ■ ■ ■ ■ / ■ ■ ■ ■? | 8 | 6 ~ 7 | Count one row, then keep counting the next. | 4+4
+Counting | Count the dots: ● ● ● / ● ● ● / ● ● ● | 9 | 8 ~ 10 | Count all three rows once. | 3*3
+Counting | How many marks are here: + + + + + / + + + + +? | 10 | 8 ~ 9 | Keep counting after the first row. | 5+5
+Counting | An empty plate has no biscuits. How many biscuits are on it? | 0 | 1 ~ 2 | Think of the number for none. | 0
+Counting | Count only the stars: ★ ● ★ ▲ ★ ■ ★ ★. | 5 | 4 ~ 8 | Skip every shape that is not a star. | 5
+Number words | Which number means one? | 1 | 4 ~ 7 | Think of a single toy. | 1
+Number words | Which numeral matches the word two? | 2 | 5 ~ 8 | Think of one pair. | 2
+Number words | Which number is three? | 3 | 6 ~ 9 | Say the numbers up to three. | 3
+Number words | Match four to its numeral. | 4 | 2 ~ 5 | Count one more after three. | 4
+Number words | Which word names 5? | five | four ~ six | Count up to the written numeral.
+Number words | Which word names 6? | six | seven ~ nine | Say the numbers in order until you reach it.
+Number words | Find the numeral for seven. | 7 | 1 ~ 4 | Think of the number after six. | 7
+Number words | Which word names 8? | eight | three ~ ten | Say the number after seven.
+Number words | Which numeral means nine? | 9 | 6 ~ 0 | It comes just before ten. | 9
+Number words | Which written number means ten? | 10 | 1 ~ 0 | Ten needs two digits together. | 10
+Number order | What comes after 8 when you count? | 9 | 7 ~ 10 | Move one step forward in the counting sequence. | 8+1
+Number order | What comes just before 3? | 2 | 1 ~ 4 | Count up to three and listen to the number before it. | 3-1
+Number order | What is missing: 1, 2, __, 4? | 3 | 5 ~ 6 | Say each counting number in order. | 3
+Number order | What fits between 5 and 7? | 6 | 4 ~ 8 | There is one counting number in the gap. | 6
+Number order | What comes after 9? | 10 | 8 ~ 7 | Keep counting one more step. | 9+1
+Number order | What comes before 10? | 9 | 8 ~ 6 | Count toward ten and stop one number earlier. | 10-1
+Number order | Which row counts forward correctly? | 1, 2, 3 | 1, 3, 2 ~ 3, 1, 2 | Each number should be one more than the last.
+Number order | Which row counts backward correctly? | 5, 4, 3 | 3, 4, 5 ~ 5, 3, 4 | Each number should be one less than the last.
+Number order | Start at 4 and count two steps forward. Where do you stop? | 6 | 5 ~ 7 | Say the next two numbers. | 4+2
+Number order | Start at 6 and count two steps back. Where do you stop? | 4 | 3 ~ 5 | Count down one number for each step. | 6-2
+Number order | Which is the smallest in 2, 6, 9? | 2 | 6 ~ 9 | Think of which number you say first when counting. | min(2,6,9)
+Number order | Which is the largest in 3, 5, 8? | 8 | 3 ~ 5 | Think of which number you reach last. | max(3,5,8)
+Number order | Put 2, 1 and 3 in order from small to big. | 1, 2, 3 | 3, 2, 1 ~ 2, 3, 1 | Start with the smallest quantity.
+Number order | Which number is between 2 and 4 on a counting line? | 3 | 1 ~ 5 | Move one step after two. | 3
+Number order | What is missing when counting back: 4, __, 2, 1? | 3 | 5 ~ 0 | Take away one counting step each time. | 4-1
+Number order | Which comes sooner when counting: 7 or 4? | 4 | 7 | Say the counting numbers from one. | min(7,4)
+Number order | A number path says 6 → 7 → __ → 9. What is missing? | 8 | 5 ~ 10 | Follow the path one step at a time. | 8
+Number order | Which number comes right after zero? | 1 | 2 ~ 3 | Begin counting from none. | 0+1
+Comparing quantities | Which group has fewer: ● ● or ● ● ● ● ●? | the group of 2 | the group of 5 | Match one dot from each group.
+Comparing quantities | Which group has more: 6 blocks or 3 blocks? | 6 blocks | 3 blocks | Count and compare the two groups.
+Comparing quantities | Two bowls each have 4 berries. Do they have the same number? | yes | no | Compare their counts, not their bowl sizes.
+Comparing quantities | One plate has 3 pieces, another has 5. How many more pieces are on the second plate? | 2 | 1 ~ 3 | Match three pieces, then count what is left over. | 5-3
+Comparing quantities | Are 5 dots spread out more dots than 5 dots close together? | no, the numbers are equal | yes, spread-out dots are more | Moving dots does not add any new ones.
+Comparing quantities | Which number is greater: 8 or 6? | 8 | 6 | Think of the larger group. | max(8,6)
+Comparing quantities | Which number is smaller: 7 or 9? | 7 | 9 | Think of the number nearer the start of counting. | min(7,9)
+Comparing quantities | A box has 0 balls. Another has 1 ball. Which has more? | the box with 1 ball | the box with 0 balls | Compare one with none.
+Comparing quantities | Which pair has equal amounts? | 3 dots and 3 dots | 3 dots and 2 dots ~ 3 dots and 4 dots | Equal means neither has extra.
+Comparing quantities | There are 4 cups and 4 children. Can every child get one cup? | yes | no | Pair one cup with one child.
+Comparing quantities | There are 5 children and 3 hats. Are there enough hats for one each? | no | yes | Match the hats to children and check for anyone left.
+Comparing quantities | There are 2 dogs and 3 bowls. Will one bowl be left if each dog gets one? | yes | no | Use one bowl for each dog and look at what remains.
+Comparing quantities | Which box has the most: A has 1, B has 4, C has 2? | B | A ~ C | Compare all three counts.
+Comparing quantities | Which basket has the least: A has 6, B has 2, C has 5? | B | A ~ C | Look for the smallest count.
+Comparing quantities | A tray has 3 red and 3 blue blocks. Which colour has more? | neither; they are equal | red ~ blue | Compare the two numbers.
+Comparing quantities | Which is more than 5 but less than 7? | 6 | 4 ~ 8 | The number must fit both clues. | 6
+Comparing quantities | One row has 7 beads; another has 6. Which row has one extra? | the row with 7 | the row with 6 | Match the beads one to one.
+Comparing quantities | Which is less than 2? | 1 | 3 ~ 4 | Think of a smaller count. | 1
+Comparing quantities | Which group matches five claps? | five dots | four dots ~ six dots | Match one dot to each clap.
+Comparing quantities | You have 2 red and 4 green buttons. Which colour has fewer? | red | green | Compare the counts without adding them.
+Position | A teddy sits inside a box. Which word tells its place? | inside | outside ~ above | It is surrounded by the box.
+Position | The ball is outside the basket. Is it in the basket? | no | yes | Think of the difference between in and out.
+Position | A bird is above a roof. Which is lower? | the roof | the bird | Picture one thing over the other.
+Position | A cup is beside a plate. Where is the cup? | next to the plate | under the plate ~ inside the plate | Beside means at the side.
+Position | A doll is behind a box. Is the box in front of the doll? | yes | no | Look from the same side for both objects.
+Position | In the row ★ ● ■, which shape is first from the left? | star | circle ~ square | Begin at the left end.
+Position | In the row ▲ ■ ●, which shape is last from the left? | circle | triangle ~ square | Follow the row to its end.
+Position | In the row ● ★ ▲, which shape is in the middle? | star | circle ~ triangle | One shape is on each side of it.
+Position | A kite flies high and a ball rests on the ground. Which is higher? | the kite | the ball | Compare their distances above the ground.
+Position | You stand at a door. One toy is by your feet and one is across the room. Which is nearer? | the toy by your feet | the toy across the room | Near means a shorter distance away.
+Flat shapes | Which shape has no straight sides: a circle or a square? | circle | square | Trace the edge with your finger.
+Flat shapes | Which has more corners: a triangle or a square? | square | triangle | Count the corners of each shape.
+Flat shapes | A square is turned on one corner. Is it still a square? | yes | no | Turning it does not change its sides.
+Flat shapes | Which shape has four corners and is longer than it is wide? | a non-square rectangle | a circle ~ a triangle | Think of the outline of a long book cover.
+Flat shapes | Which shape has three corners? | triangle | circle ~ rectangle | Corners are where two straight sides meet.
+Flat shapes | How many straight sides does a circle have? | 0 | 1 ~ 4 | Its edge keeps curving. | 0
+Flat shapes | Which pair are both shapes with corners? | square and triangle | circle and oval ~ circle and square | Check both shapes in the pair.
+Flat shapes | Which shape looks like a stretched circle? | oval | triangle ~ square | Its edge is curved, but it is longer in one direction.
+Flat shapes | Which has more straight sides: a rectangle or a triangle? | rectangle | triangle | Count each shape's edges.
+Flat shapes | Can two same-size triangles join to make a square when each is half of that square? | yes | no | Match their long cut edges together.
+Solid shapes | Which solid shape looks like an ice-cream cone? | cone | cube ~ sphere | Think of a round base narrowing to a point.
+Solid shapes | Which solid shape looks like a dice block? | cube | cone ~ sphere | It has flat square faces.
+Solid shapes | Which solid shape looks like a closed tin can? | cylinder | cone ~ cube | It has two flat round ends and a curved side.
+Solid shapes | Which can roll smoothly in many directions: a ball or a cube? | ball | cube | A curved surface can keep touching the ground as it rolls.
+Solid shapes | Which usually stacks more steadily: flat blocks or balls? | flat blocks | balls | Think of flat surfaces resting on each other.
+Solid shapes | Does turning a cube make it into a ball? | no | yes | Its flat faces stay the same when turned.
+Solid shapes | Which object has a flat surface: a block or a round marble? | block | marble | Think of a surface that can rest flat on a table.
+Solid shapes | Which shape has a point at one end and a round base? | cone | cube ~ cylinder | Picture the shape of a party hat.
+Shapes in objects | Which flat shape is the outline of a round coin? | circle | square ~ triangle | Look at its outside edge.
+Shapes in objects | Which flat shape is the usual outline of a rectangular door? | rectangle | circle ~ triangle | Trace the four sides of the doorway.
+Length | A pencil reaches 4 blocks long. A crayon reaches 2 of the same blocks. Which is longer? | pencil | crayon | Compare how many equal blocks each reaches.
+Length | Two ribbons start at the same point. One reaches farther. Which is longer? | the one that reaches farther | the one that stops sooner | Keep their starting ends lined up.
+Length | Which is shorter: a 2-block stick or a 5-block stick? | the 2-block stick | the 5-block stick | The measuring blocks are all the same size.
+Height | One tower is 6 equal blocks tall, another 4. Which is taller? | the 6-block tower | the 4-block tower | Compare the number of stacked blocks.
+Height | Two towers have 3 equal blocks each. Are their heights equal? | yes | no | The blocks and counts are the same.
+Height | A plant reaches your knee. Another reaches your waist. Which is taller? | the waist-high plant | the knee-high plant | Compare the two points on your body.
+Width | Which opening is wider: one that fits a big box or one that fits only a small box? | the one that fits the big box | the one that fits only the small box | Think about space from side to side.
+Length | A rope is folded in half. Does folding make the whole rope shorter if you straighten it again? | no | yes | Folding does not cut off any rope.
+Mass | A balance has a stone on one side and a feather on the other. The stone side goes down. Which is heavier? | stone | feather | The lower side holds more weight.
+Mass | An empty bag is filled with books. Does it become heavier? | yes | no | The books add weight.
+Mass | You take toys out of a full box. Does the box become lighter? | yes | no | Less is left inside to carry.
+Mass | Two balance pans stay level. What does that tell us? | the weights are equal | one side must be heavier ~ both things must be the same colour | Compare the pans' positions.
+Size | Which ball fits through a hole smaller than a big ball but larger than a small ball? | small ball | big ball | Compare each ball with the opening.
+Size | Which is tallest: a 2-block tower, a 5-block tower or a 3-block tower? | the 5-block tower | the 2-block tower ~ the 3-block tower | All the blocks are equal in height.
+Measurement | What should you use to compare two ribbons fairly? | line up one end of each | crumple one into a ball ~ hide one ribbon | Begin both measurements at the same point.
+Capacity | Which holds more water: a large bucket or a small cup? | large bucket | small cup | Picture filling each one to the top.
+Capacity | A cup has water up to its rim. Is it full or empty? | full | empty | Look at how much space is left for water.
+Capacity | A jug has no water in it. Is it full or empty? | empty | full | No water means nothing is inside to pour.
+Capacity | Water fills half of a glass. Is the glass completely full? | no | yes | There is still space above the water.
+Capacity | You pour a full cup into an empty bowl that is much larger. Must the bowl become full? | no | yes | The bowl has room for more than one cup.
+Capacity | Which tool helps pour water into a bottle with a narrow opening? | funnel | flat plate ~ ruler | Look for a wide top and narrow lower opening.
+Capacity | Two identical cups are full. One is poured out halfway. Which now holds more water? | the cup still full | the half-full cup | The cups have equal size, so compare their fill levels.
+Capacity | If water spills out when you add more to a full cup, what does that show? | the cup has no room for more | the cup is empty ~ water has no volume | A full container has reached its capacity.
+Capacity | You pour water from one cup into an identical empty cup without spilling. Is the amount the same? | yes | no | Nothing was added or lost.
+Capacity | A small jug fills exactly 2 cups. How many full cups does one jug provide? | 2 | 1 ~ 3 | Use the stated filling amount. | 2
+Time and order | Which takes less time: one clap or a night's sleep? | one clap | a night's sleep | Think of how quickly each finishes.
+Time and order | Which usually comes first in a day: breakfast or dinner? | breakfast | dinner | Think of morning before evening.
+Time and order | Which is later: morning or afternoon? | afternoon | morning | Follow a day from waking onward.
+Time and order | What do we call the day before today? | yesterday | tomorrow ~ next week | Think of a day that has already passed.
+Time and order | What do we call the day after today? | tomorrow | yesterday ~ last week | Think of the next day to come.
+Time and order | You brush your teeth, then go to bed. Which happens later? | going to bed | brushing your teeth | The action after then comes later.
+Time and order | A sand timer is finished when all sand reaches the bottom. All its sand is now at the bottom. Is the time up? | yes | no | Check the timer against its stated finishing rule.
+Time and order | Which lasts longer: saying hello or eating a meal? | eating a meal | saying hello | Think about the time needed for each activity.
+Time and order | One race starts after another ends. Do they happen at the same time? | no | yes | The second waits until the first is finished.
+Time and order | You are waiting for your birthday next week. Is it in the past or the future? | the future | the past | The day has not arrived yet.
+Joining groups | You have 1 block and get 1 more. How many blocks now? | 2 | 1 ~ 3 | Put the two small groups together. | 1+1
+Joining groups | Two birds sit on a branch. One joins them. How many birds are there? | 3 | 2 ~ 4 | Count the birds already there and the new one. | 2+1
+Joining groups | Join 2 red beads and 2 blue beads. How many beads? | 4 | 3 ~ 5 | Count both colours together. | 2+2
+Joining groups | There are 3 cups. Add 2 cups. How many cups in all? | 5 | 4 ~ 6 | Count on from the first group. | 3+2
+Joining groups | A plate has 4 grapes. Add 1 grape. How many now? | 5 | 3 ~ 6 | Move one number forward. | 4+1
+Joining groups | Put 3 shells with 3 shells. How many shells altogether? | 6 | 5 ~ 7 | Make one group from the two equal groups. | 3+3
+Joining groups | Six ducks are joined by 4 ducks. How many ducks now? | 10 | 8 ~ 9 | Keep counting after six for the new ducks. | 6+4
+Joining groups | You have 5 crayons and find 2 more. How many crayons? | 7 | 6 ~ 8 | Keep counting from five. | 5+2
+Joining groups | Join a group of 4 buttons and a group of 3 buttons. How many? | 7 | 5 ~ 8 | Count all the buttons once. | 4+3
+Joining groups | Six children are playing. One more arrives. How many children now? | 7 | 6 ~ 8 | Add one child to the count. | 6+1
+Joining groups | Two baskets hold 4 oranges each. How many oranges in both? | 8 | 6 ~ 7 | Count each orange in the two baskets. | 4+4
+Joining groups | You make 5 marks, then 3 more. How many marks? | 8 | 7 ~ 9 | Continue counting after the first five. | 5+3
+Joining groups | Six dots and 2 dots make how many dots? | 8 | 7 ~ 10 | Join the groups without skipping any. | 6+2
+Joining groups | There are 7 balloons. Add 1 balloon. How many in all? | 8 | 6 ~ 9 | Count one step beyond seven. | 7+1
+Joining groups | Five red flowers and 4 yellow flowers make how many flowers? | 9 | 8 ~ 10 | Count both colours. | 5+4
+Joining groups | There are 6 stones in one hand and 3 in the other. How many stones? | 9 | 7 ~ 8 | Combine the two groups. | 6+3
+Joining groups | Seven toy cars and 2 toy buses make how many toys? | 9 | 8 ~ 10 | Every car and bus counts as one toy. | 7+2
+Joining groups | Two children sit down. Eight more sit with them. How many now? | 10 | 8 ~ 9 | Count the new children after the first two. | 2+8
+Joining groups | You place 5 blocks in a box, then another 5. How many blocks? | 10 | 8 ~ 9 | Count the second group after the first. | 5+5
+Joining groups | A box has 4 toys. You add no toys. How many are still in it? | 4 | 0 ~ 5 | Adding nothing leaves the count unchanged. | 4+0
+Taking away | You have 2 crackers and eat 1. How many remain? | 1 | 0 ~ 2 | Remove one from the group. | 2-1
+Taking away | Four birds sit on a wall. Three fly away. How many stay? | 1 | 2 ~ 3 | Count only the birds still on the wall. | 4-3
+Taking away | You put 2 of 3 blocks away. How many are left out? | 1 | 2 ~ 3 | Move two aside and count what remains. | 3-2
+Taking away | Seven ducks are on a pond. Three leave. How many remain? | 4 | 3 ~ 5 | Count back once for each duck that leaves. | 7-3
+Taking away | A plate has 4 pieces of fruit. You eat 2. How many are left? | 2 | 1 ~ 3 | Take two away from four. | 4-2
+Taking away | Five children are playing. One goes home. How many stay? | 4 | 3 ~ 5 | Reduce the group by one. | 5-1
+Taking away | Five pencils are on a desk. Two are put away. How many remain? | 3 | 2 ~ 4 | Count back twice from five. | 5-2
+Taking away | A box has 5 balls. You take out 3. How many stay inside? | 2 | 1 ~ 3 | Keep track of the balls not taken out. | 5-3
+Taking away | You have 6 stickers and give away 1. How many are left? | 5 | 4 ~ 6 | Remove one sticker from the count. | 6-1
+Taking away | Eight apples are in a bowl. Three are eaten. How many remain? | 5 | 4 ~ 6 | Count back once for each apple eaten. | 8-3
+Taking away | You have 6 beads. You use 3. How many are unused? | 3 | 2 ~ 4 | Split off the used group and count the rest. | 6-3
+Taking away | Seven cups are on a tray. One is removed. How many remain? | 6 | 5 ~ 7 | Take one counting step backward. | 7-1
+Taking away | Seven toy cars are parked. Two move away. How many stay? | 5 | 4 ~ 6 | Remove the cars that left. | 7-2
+Taking away | There are 8 leaves. One blows away. How many are left? | 7 | 6 ~ 8 | Count one less than the starting group. | 8-1
+Taking away | Eight blocks are in a tower. Two are taken off. How many remain? | 6 | 5 ~ 7 | Count back twice. | 8-2
+Taking away | Nine crackers are on a plate. One is eaten. How many remain? | 8 | 7 ~ 9 | One cracker is no longer on the plate. | 9-1
+Taking away | A box has 10 balls. Three are removed. How many stay? | 7 | 6 ~ 8 | Count back three from ten. | 10-3
+Taking away | Three shells are on a mat. All three are removed. How many remain? | 0 | 1 ~ 3 | None of the original shells stay. | 3-3
+Taking away | Four toys are in a box. None are taken out. How many remain? | 4 | 0 ~ 3 | Taking away nothing does not change the count. | 4-0
+Taking away | Six stars are drawn. Four are rubbed out. How many can you still see? | 2 | 1 ~ 3 | Count the stars not rubbed out. | 6-4
+Sharing | Share 2 biscuits equally between 2 children. How many does each get? | 1 | 2 ~ 0 | Give one biscuit to each child in turn. | 2//2
+Sharing | Share 4 blocks equally between 2 children. How many each? | 2 | 1 ~ 3 | Make two groups with the same count. | 4//2
+Sharing | Share 6 grapes equally onto 2 plates. How many on each? | 3 | 2 ~ 4 | Place one grape on each plate in turn. | 6//2
+Sharing | Put 6 blocks into 3 equal groups. How many blocks per group? | 2 | 1 ~ 3 | Give each group the same number. | 6//3
+Pairing | Two socks make a pair. How many socks are in 2 pairs? | 4 | 2 ~ 3 | Count two socks for each pair. | 2*2
+Pairing | You have 3 shoes. Can all three make complete pairs with no shoe left? | no | yes | Pair two at a time and look for a leftover.
+Pairing | Four gloves make how many pairs of two? | 2 | 1 ~ 3 | Group the gloves two at a time. | 4//2
+Sharing | Two children share a round roti equally. How many equal pieces are needed for one each? | 2 | 1 ~ 3 | Match one equal piece to each child. | 2
+Sharing | A sandwich is cut into two equal pieces. What do we call one piece? | a half | a whole ~ a pair | The whole has been shared into two equal parts.
+Sharing | Two equal halves are put together. What do they make? | one whole | three wholes ~ nothing | Join both parts of the original shape.
+Simple data | A chart says cats: ● ●; dogs: ● ● ●. Which animal has more votes? | dogs | cats | Each dot stands for one vote.
+Simple data | A chart says apples: ★ ★ ★; pears: ★. How many pear votes? | 1 | 2 ~ 3 | Count only the marks on the pear row. | 1
+Simple data | Children choose colours: red 2, blue 4, yellow 1. Which colour is most chosen? | blue | red ~ yellow | Find the largest count.
+Simple data | A toy list shows cars 3, dolls 1, balls 2. Which has the fewest? | dolls | cars ~ balls | Find the smallest count.
+Simple data | A picture chart shows 2 bikes and 2 scooters. Are the counts equal? | yes | no | Compare the numbers beside each name.
+Simple data | A weather chart shows 3 sunny days and 1 rainy day. How many days are recorded? | 4 | 2 ~ 3 | Count both kinds of day. | 3+1
+Simple data | A tally has four marks: / / / /. How many does it show? | 4 | 3 ~ 5 | Each mark counts once. | 4
+Simple data | A row has 2 red beads and 1 blue bead. How many beads are NOT red? | 1 | 2 ~ 3 | Look only at the other colour. | 1
+Simple data | A chart shows 5 toy cars. Two are red and the rest blue. How many are blue? | 3 | 2 ~ 4 | Remove the red cars from the total. | 5-2
+Simple data | Three children each choose one fruit. How many votes should their chart show in total? | 3 | 2 ~ 4 | Count one vote for each child. | 3
+Ordinal positions | In the line A, B, C, D, E, which letter is fourth from the left? | D | C ~ E | Count positions from the beginning.
+Coins | A coin is marked ₹5. How many rupees does it show? | 5 | 2 ~ 1 | Read the number beside the rupee sign. | 5
+Counting parts | A tricycle has one front wheel and two back wheels. How many wheels in all? | 3 | 2 ~ 4 | Count both the front and back wheels. | 1+2
+Shape parts | How many corners does a square have? | 4 | 3 ~ 5 | Trace its edge and count each turn. | 4
+Distance | The slide is 8 steps away. The swing is 3 steps away. Which is closer? | the swing | the slide | Use fewer steps to find the nearer place.

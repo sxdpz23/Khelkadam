@@ -1,0 +1,747 @@
+[
+  {
+    "id": 501,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which word completes “Birds __ nests”?",
+    "options": [
+      "round",
+      "build",
+      "blue"
+    ],
+    "correct_index": 1,
+    "hint": "Choose an action, not a colour or shape.",
+    "source": "generated"
+  },
+  {
+    "id": 502,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Action words",
+    "question": "Which action can a gardener do to dry soil?",
+    "options": [
+      "wear it",
+      "read it",
+      "water it"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what plants need.",
+    "source": "generated"
+  },
+  {
+    "id": 503,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes the bag in “a heavy bag”?",
+    "options": [
+      "a",
+      "heavy",
+      "bag"
+    ],
+    "correct_index": 1,
+    "hint": "Find the word telling what the bag is like.",
+    "source": "generated"
+  },
+  {
+    "id": 504,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes how a ripe banana may taste?",
+    "options": [
+      "sweet",
+      "noisy",
+      "sharp"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a word about taste.",
+    "source": "generated"
+  },
+  {
+    "id": 505,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Complete: The giraffe has a __ neck.",
+    "options": [
+      "loud",
+      "long",
+      "sour"
+    ],
+    "correct_index": 1,
+    "hint": "Think about its shape and size.",
+    "source": "generated"
+  },
+  {
+    "id": 506,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Describing words",
+    "question": "Which word describes a sound?",
+    "options": [
+      "smooth",
+      "loud",
+      "green"
+    ],
+    "correct_index": 1,
+    "hint": "Think of something your ears notice.",
+    "source": "generated"
+  },
+  {
+    "id": 507,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "What do we call more than one bus?",
+    "options": [
+      "buses",
+      "busies",
+      "buss"
+    ],
+    "correct_index": 0,
+    "hint": "Words ending in s often add es.",
+    "source": "generated"
+  },
+  {
+    "id": 508,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "What is the plural of box?",
+    "options": [
+      "boxies",
+      "boxs",
+      "boxes"
+    ],
+    "correct_index": 2,
+    "hint": "The ending needs an extra syllable.",
+    "source": "generated"
+  },
+  {
+    "id": 509,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "One child, two __.",
+    "options": [
+      "childes",
+      "childs",
+      "children"
+    ],
+    "correct_index": 2,
+    "hint": "This word does not simply add s.",
+    "source": "generated"
+  },
+  {
+    "id": 510,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "One foot, two __.",
+    "options": [
+      "feet",
+      "feets",
+      "foots"
+    ],
+    "correct_index": 0,
+    "hint": "The vowel changes in the plural.",
+    "source": "generated"
+  },
+  {
+    "id": 511,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Plural words",
+    "question": "Which word is singular?",
+    "options": [
+      "leaves",
+      "branches",
+      "leaf"
+    ],
+    "correct_index": 2,
+    "hint": "Singular means just one.",
+    "source": "generated"
+  },
+  {
+    "id": 512,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "The puppy is asleep. __ is on the mat.",
+    "options": [
+      "It",
+      "They",
+      "We"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a word for one animal here.",
+    "source": "generated"
+  },
+  {
+    "id": 513,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "Sam and Ben are brothers. __ play together.",
+    "options": [
+      "They",
+      "It",
+      "He"
+    ],
+    "correct_index": 0,
+    "hint": "The word must refer to both boys.",
+    "source": "generated"
+  },
+  {
+    "id": 514,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "I am speaking to you. Which word means the person I am speaking to?",
+    "options": [
+      "he",
+      "they",
+      "you"
+    ],
+    "correct_index": 2,
+    "hint": "Think of how we address someone directly.",
+    "source": "generated"
+  },
+  {
+    "id": 515,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Pronouns",
+    "question": "“My name is Asha. __ like drawing.”",
+    "options": [
+      "They",
+      "I",
+      "She"
+    ],
+    "correct_index": 1,
+    "hint": "Asha is talking about herself.",
+    "source": "generated"
+  },
+  {
+    "id": 516,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Articles",
+    "question": "Choose a or an: __ apple.",
+    "options": [
+      "an",
+      "a"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the first sound of apple.",
+    "source": "generated"
+  },
+  {
+    "id": 517,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Articles",
+    "question": "Choose a or an: __ rabbit.",
+    "options": [
+      "a",
+      "an"
+    ],
+    "correct_index": 0,
+    "hint": "Listen to the consonant sound at the start.",
+    "source": "generated"
+  },
+  {
+    "id": 518,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Articles",
+    "question": "Choose a or an: __ umbrella.",
+    "options": [
+      "an",
+      "a"
+    ],
+    "correct_index": 0,
+    "hint": "Say umbrella and listen to its opening sound.",
+    "source": "generated"
+  },
+  {
+    "id": 519,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "The shoes are beneath the bed. Which word means beneath?",
+    "options": [
+      "over",
+      "beside",
+      "under"
+    ],
+    "correct_index": 2,
+    "hint": "Think of the space below the bed.",
+    "source": "generated"
+  },
+  {
+    "id": 520,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "The book is __ the table, resting on its top.",
+    "options": [
+      "on",
+      "under",
+      "behind"
+    ],
+    "correct_index": 0,
+    "hint": "It touches the table's upper surface.",
+    "source": "generated"
+  },
+  {
+    "id": 521,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "The ball is __ the box; you must open it to take the ball out.",
+    "options": [
+      "in",
+      "beside",
+      "above"
+    ],
+    "correct_index": 0,
+    "hint": "The ball is enclosed by the box.",
+    "source": "generated"
+  },
+  {
+    "id": 522,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Prepositions",
+    "question": "A boy stands between two trees. Where is he?",
+    "options": [
+      "inside a tree",
+      "in the space separating them",
+      "above both trees"
+    ],
+    "correct_index": 1,
+    "hint": "Think of one tree on each side.",
+    "source": "generated"
+  },
+  {
+    "id": 523,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Which is a complete sentence?",
+    "options": [
+      "Under the tree",
+      "The dog runs.",
+      "The brown dog"
+    ],
+    "correct_index": 1,
+    "hint": "A complete sentence tells a whole idea.",
+    "source": "generated"
+  },
+  {
+    "id": 524,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Choose the correct order.",
+    "options": [
+      "Like we mangoes.",
+      "We like mangoes.",
+      "Mangoes we like the."
+    ],
+    "correct_index": 1,
+    "hint": "Start with who, then what they do.",
+    "source": "generated"
+  },
+  {
+    "id": 525,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Which word completes “She __ a red bag”?",
+    "options": [
+      "have",
+      "having",
+      "has"
+    ],
+    "correct_index": 2,
+    "hint": "Choose the form used with she.",
+    "source": "generated"
+  },
+  {
+    "id": 526,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Which word completes “They __ happy”?",
+    "options": [
+      "are",
+      "am",
+      "is"
+    ],
+    "correct_index": 0,
+    "hint": "The sentence talks about more than one person.",
+    "source": "generated"
+  },
+  {
+    "id": 527,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Sentence building",
+    "question": "Which word completes “I __ ready”?",
+    "options": [
+      "is",
+      "am",
+      "are"
+    ],
+    "correct_index": 1,
+    "hint": "Choose the form used with I.",
+    "source": "generated"
+  },
+  {
+    "id": 528,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which sentence begins correctly?",
+    "options": [
+      "my dog is small.",
+      "mY dog is small.",
+      "My dog is small."
+    ],
+    "correct_index": 2,
+    "hint": "The first letter of a sentence is capitalized.",
+    "source": "generated"
+  },
+  {
+    "id": 529,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which mark separates items in “pens, books and rulers”?",
+    "options": [
+      "full stop",
+      "question mark",
+      "comma"
+    ],
+    "correct_index": 2,
+    "hint": "Look at the mark after pens.",
+    "source": "generated"
+  },
+  {
+    "id": 530,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which sentence needs a question mark?",
+    "options": [
+      "The blue bag is here",
+      "My bag is blue",
+      "Is your bag blue"
+    ],
+    "correct_index": 2,
+    "hint": "Find the sentence asking something.",
+    "source": "generated"
+  },
+  {
+    "id": 531,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Punctuation",
+    "question": "Which word must always be capitalized when it means yourself?",
+    "options": [
+      "me",
+      "I",
+      "my"
+    ],
+    "correct_index": 1,
+    "hint": "It stands alone as one letter.",
+    "source": "generated"
+  },
+  {
+    "id": 532,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Question words",
+    "question": "__ is your name?",
+    "options": [
+      "When",
+      "Where",
+      "What"
+    ],
+    "correct_index": 2,
+    "hint": "Ask for a piece of information, not a place or time.",
+    "source": "generated"
+  },
+  {
+    "id": 533,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Question words",
+    "question": "__ do you live?",
+    "options": [
+      "Who",
+      "Why",
+      "Where"
+    ],
+    "correct_index": 2,
+    "hint": "You are asking about a place.",
+    "source": "generated"
+  },
+  {
+    "id": 534,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Question words",
+    "question": "__ is knocking at the door?",
+    "options": [
+      "When",
+      "How many",
+      "Who"
+    ],
+    "correct_index": 2,
+    "hint": "Ask about a person.",
+    "source": "generated"
+  },
+  {
+    "id": 535,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Question words",
+    "question": "__ apples are in the bowl?",
+    "options": [
+      "Who",
+      "How many",
+      "Where"
+    ],
+    "correct_index": 1,
+    "hint": "You want a number.",
+    "source": "generated"
+  },
+  {
+    "id": 536,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Renu lent her blue pencil to Kabir. Who borrowed it?",
+    "options": [
+      "both lent it",
+      "Renu",
+      "Kabir"
+    ],
+    "correct_index": 2,
+    "hint": "Look for the person who received the pencil.",
+    "source": "generated"
+  },
+  {
+    "id": 537,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "The bus arrived after the rain stopped. What happened first?",
+    "options": [
+      "the bus arrived",
+      "the rain stopped"
+    ],
+    "correct_index": 1,
+    "hint": "After tells you the order.",
+    "source": "generated"
+  },
+  {
+    "id": 538,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Neel packed a towel and went swimming. Why did he need the towel?",
+    "options": [
+      "to feed a fish",
+      "to draw a map",
+      "to dry himself"
+    ],
+    "correct_index": 2,
+    "hint": "Think about what happens when you leave a pool.",
+    "source": "generated"
+  },
+  {
+    "id": 539,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“Keep off the grass” is written on a sign. Where should you walk?",
+    "options": [
+      "through the flowerbed",
+      "on the path",
+      "on the grass"
+    ],
+    "correct_index": 1,
+    "hint": "The sign asks you to avoid one place.",
+    "source": "generated"
+  },
+  {
+    "id": 540,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Sita put a bookmark on page 12. What will it help her do?",
+    "options": [
+      "find her place again",
+      "change the story",
+      "erase the words"
+    ],
+    "correct_index": 0,
+    "hint": "A bookmark stays where you stopped reading.",
+    "source": "generated"
+  },
+  {
+    "id": 541,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "The shop is closed on Sunday. Can Rohan shop there that day?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "correct_index": 0,
+    "hint": "Use the information about the shop's opening days.",
+    "source": "generated"
+  },
+  {
+    "id": 542,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "A pot fell, but it did not break. What happened to the pot?",
+    "options": [
+      "it broke into pieces",
+      "it stayed in one piece",
+      "it disappeared"
+    ],
+    "correct_index": 1,
+    "hint": "Pay attention to the word not.",
+    "source": "generated"
+  },
+  {
+    "id": 543,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "“Please return the book tomorrow.” When should it be returned?",
+    "options": [
+      "the next day",
+      "last week",
+      "yesterday"
+    ],
+    "correct_index": 0,
+    "hint": "Think of the day after today.",
+    "source": "generated"
+  },
+  {
+    "id": 544,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "Tara forgot her lunch. Her friend shared some food. What did the friend do?",
+    "options": [
+      "left Tara hungry",
+      "hid the lunch",
+      "helped Tara"
+    ],
+    "correct_index": 2,
+    "hint": "Think about the effect of sharing.",
+    "source": "generated"
+  },
+  {
+    "id": 545,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Comprehension",
+    "question": "The kite was stuck in a tall tree. Why did Ravi call an adult?",
+    "options": [
+      "he wanted to hide it",
+      "he needed safe help reaching it",
+      "the kite was on the floor"
+    ],
+    "correct_index": 1,
+    "hint": "Notice how high the kite was.",
+    "source": "generated"
+  },
+  {
+    "id": 546,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "You did not hear the teacher clearly. What can you say?",
+    "options": [
+      "I heard every word.",
+      "Never speak again.",
+      "Please say that again."
+    ],
+    "correct_index": 2,
+    "hint": "Ask politely for the words to be repeated.",
+    "source": "generated"
+  },
+  {
+    "id": 547,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "Which words politely ask to enter a room?",
+    "options": [
+      "May I come in?",
+      "I will break the door.",
+      "Move out now!"
+    ],
+    "correct_index": 0,
+    "hint": "Choose a request rather than a command.",
+    "source": "generated"
+  },
+  {
+    "id": 548,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "A friend wins a race. What can you say?",
+    "options": [
+      "Stop trying!",
+      "Well done!",
+      "Go away!"
+    ],
+    "correct_index": 1,
+    "hint": "Choose words that celebrate effort and success.",
+    "source": "generated"
+  },
+  {
+    "id": 549,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "Which message invites a friend?",
+    "options": [
+      "I lost my cap.",
+      "Please come to my party.",
+      "The party is over."
+    ],
+    "correct_index": 1,
+    "hint": "An invitation asks someone to join an event.",
+    "source": "generated"
+  },
+  {
+    "id": 550,
+    "age_group": "6-7",
+    "subject": "Language/English",
+    "topic": "Functional language",
+    "question": "What does “Take turns” ask you to do?",
+    "options": [
+      "keep every turn",
+      "let each person have a go",
+      "leave at once"
+    ],
+    "correct_index": 1,
+    "hint": "Everyone should get a chance.",
+    "source": "generated"
+  }
+]
