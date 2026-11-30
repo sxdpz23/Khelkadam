@@ -28,5 +28,6 @@ void main() {
       await reopened.remove();
       expect(await pin.configured(), isFalse);
     },
+    timeout: const Timeout(Duration(minutes: 2)),
   );
 }

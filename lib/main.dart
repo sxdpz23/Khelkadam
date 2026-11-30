@@ -25,6 +25,8 @@ Future<void> main() async {
   runApp(Khelkadam(store: store));
 }
 
+enum _QuizAction { retry, next, levels }
+
 class Khelkadam extends StatefulWidget {
   const Khelkadam({
     super.key,
@@ -54,6 +56,7 @@ class _KhelkadamState extends State<Khelkadam> {
   bool hintUsed = false;
   bool pickingLevel = false;
   bool expired = false;
+  final quizNavigator = GlobalKey<NavigatorState>();
   int earnedStars = 0;
   int level = 1;
   static const levelsPerPage = 25;
@@ -203,6 +206,7 @@ class _KhelkadamState extends State<Khelkadam> {
         ticker?.cancel();
         finishAttempt(AttemptOutcome.timeout);
         setState(() => expired = true);
+        unawaited(showResult(bank, next));
         return;
       }
       if (attemptId != null &&
@@ -227,43 +231,133 @@ class _KhelkadamState extends State<Khelkadam> {
   }
 
   Future<void> selectAnswer(
-    BuildContext context,
     QuestionBank bank,
     QuizQuestion current,
     int option,
   ) async {
     if (resolved) return;
     answer(current, option);
-    if (selected != option || option == current.correctIndex) return;
-    final retry = await showDialog<bool>(
-      context: context,
+    await showResult(bank, current);
+  }
+
+  Future<void> showResult(QuestionBank bank, QuizQuestion current) async {
+    final cleared = selected == current.correctIndex;
+    final canAdvance = cleared && level < levelCount;
+    final navigatorContext = quizNavigator.currentContext!;
+    final action = await showDialog<_QuizAction>(
+      context: navigatorContext,
+      barrierDismissible: false,
+      animationStyle: MediaQuery.disableAnimationsOf(navigatorContext)
+          ? AnimationStyle.noAnimation
+          : const AnimationStyle(
+              duration: Duration(milliseconds: 240),
+              reverseDuration: Duration(milliseconds: 200),
+              curve: motionCurve,
+              reverseCurve: motionCurve,
+            ),
       builder: (dialogContext) => AlertDialog(
-        title: Text(localized('Wrong Answer', 'गलत जवाब', 'चुकीचे उत्तर')),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext, false),
-            child: Text(
-              localized(
-                'Go back to Level Selector',
-                'स्तर चयन पर वापस जाएँ',
-                'पातळी निवडीवर परत जा',
-              ),
-            ),
+        insetPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
+        titlePadding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
+        contentPadding: const EdgeInsets.fromLTRB(20, 8, 20, 8),
+        actionsPadding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
+        scrollable: true,
+        titleTextStyle: Theme.of(dialogContext).textTheme.headlineMedium
+            ?.copyWith(color: GameTheme.ink, fontWeight: FontWeight.w600),
+        title: Text(
+          expired
+              ? localized('Time’s Up', 'समय समाप्त', 'वेळ संपली')
+              : cleared
+              ? localized('Correct!', 'सही!', 'बरोबर!')
+              : localized('Wrong Answer', 'गलत जवाब', 'चुकीचे उत्तर'),
+          textAlign: TextAlign.center,
+        ),
+        content: Semantics(
+          label: localized(
+            'Stars earned: $earnedStars',
+            'मिले सितारे: $earnedStars',
+            'मिळालेले तारे: $earnedStars',
           ),
-          FilledButton(
-            onPressed: () => Navigator.pop(dialogContext, true),
-            child: Text(
-              localized('Retry Level', 'स्तर फिर खेलें', 'पातळी पुन्हा खेळा'),
-            ),
+          excludeSemantics: true,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              for (var star = 0; star < 3; star++)
+                Icon(
+                  star < earnedStars
+                      ? Icons.star_rounded
+                      : Icons.star_border_rounded,
+                  color: const Color(0xff986000),
+                  size: 40,
+                ),
+            ],
+          ),
+        ),
+        actions: [
+          Row(
+            children: [
+              Expanded(
+                flex: 3,
+                child: TextButton(
+                  onPressed: () =>
+                      Navigator.pop(dialogContext, _QuizAction.levels),
+                  child: Text(
+                    localized(
+                      'Go back to Level Selector',
+                      'स्तर चयन पर वापस जाएँ',
+                      'पातळी निवडीवर परत जा',
+                    ),
+                    textAlign: TextAlign.center,
+                  ),
+                ),
+              ),
+              if (canAdvance || !cleared) ...[
+                const SizedBox(width: 8),
+                Expanded(
+                  flex: 2,
+                  child: FilledButton(
+                    style: FilledButton.styleFrom(
+                      backgroundColor: canAdvance
+                          ? const Color(0xff24663e)
+                          : const Color(0xffa33332),
+                      foregroundColor: Colors.white,
+                      minimumSize: const Size(0, 56),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 8,
+                        vertical: 12,
+                      ),
+                    ),
+                    onPressed: () => Navigator.pop(
+                      dialogContext,
+                      canAdvance ? _QuizAction.next : _QuizAction.retry,
+                    ),
+                    child: Text(
+                      canAdvance
+                          ? localized('Next Level', 'अगला स्तर', 'पुढची पातळी')
+                          : localized(
+                              'Retry Level',
+                              'स्तर फिर खेलें',
+                              'पातळी पुन्हा खेळा',
+                            ),
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
+                ),
+              ],
+            ],
           ),
         ],
       ),
     );
-    if (!mounted || retry == null) return;
-    if (retry) {
-      draw(bank, retry: true);
-    } else {
-      leaveQuestion(toLevels: true);
+    if (!mounted) return;
+    switch (action) {
+      case _QuizAction.next:
+        level++;
+        draw(bank);
+      case _QuizAction.retry:
+        draw(bank, retry: true);
+      case _QuizAction.levels:
+      case null:
+        leaveQuestion(toLevels: true);
     }
   }
 
@@ -346,19 +440,18 @@ class _KhelkadamState extends State<Khelkadam> {
         builder: (context, bounds) {
           final compact = bounds.maxHeight < 400;
           final gap = compact ? 4.0 : 8.0;
-          final twoColumns = compact && bounds.maxWidth >= 460;
+          final twoColumns = compact && bounds.maxWidth >= 280;
           final rows = twoColumns
               ? (answerOrder.length + 1) ~/ 2
               : answerOrder.length;
-          final choiceHeight =
-              ((bounds.maxHeight - (resolved ? 150 : 84)) / (rows + 2)).clamp(
-                twoColumns
-                    ? 44.0
-                    : compact
-                    ? 20.0
-                    : 32.0,
-                68.0,
-              );
+          final choiceHeight = ((bounds.maxHeight - 84) / (rows + 2)).clamp(
+            twoColumns
+                ? 44.0
+                : compact
+                ? 20.0
+                : 32.0,
+            68.0,
+          );
           Widget answerTile(int slot, int i) => OutlinedButton(
             style: OutlinedButton.styleFrom(
               fixedSize: Size.fromHeight(choiceHeight),
@@ -378,9 +471,7 @@ class _KhelkadamState extends State<Khelkadam> {
                 borderRadius: BorderRadius.circular(16),
               ),
             ),
-            onPressed: !resolved
-                ? () => selectAnswer(context, data, current, i)
-                : null,
+            onPressed: !resolved ? () => selectAnswer(data, current, i) : null,
             child: Row(
               children: [
                 Text(
@@ -448,6 +539,42 @@ class _KhelkadamState extends State<Khelkadam> {
                       .clamp(0.0, 1.0),
                 ),
               SizedBox(height: gap),
+              AnimatedSwitcher(
+                duration: motion,
+                switchInCurve: motionCurve,
+                switchOutCurve: motionCurve,
+                transitionBuilder: (child, animation) => SizeTransition(
+                  sizeFactor: animation,
+                  alignment: Alignment.topCenter,
+                  child: child,
+                ),
+                child: showHint
+                    ? Container(
+                        key: const ValueKey('quiz-hint'),
+                        constraints: BoxConstraints(
+                          maxHeight: compact ? 40 : 76,
+                        ),
+                        padding: EdgeInsets.symmetric(
+                          horizontal: 12,
+                          vertical: compact ? 4 : 8,
+                        ),
+                        decoration: BoxDecoration(
+                          color: GameTheme.honey,
+                          borderRadius: BorderRadius.circular(14),
+                        ),
+                        child: Semantics(
+                          liveRegion: true,
+                          child: fitText(
+                            current.hint,
+                            Theme.of(context).textTheme.bodyMedium?.copyWith(
+                              color: GameTheme.ink,
+                            ),
+                            textAlign: TextAlign.center,
+                          ),
+                        ),
+                      )
+                    : const SizedBox.shrink(),
+              ),
               if (language != 0 && current.prompt == original?.prompt)
                 Text(
                   localized(
@@ -465,31 +592,12 @@ class _KhelkadamState extends State<Khelkadam> {
                     key: ValueKey(current.id),
                     constraints: const BoxConstraints.expand(),
                     padding: const EdgeInsets.all(12),
-                    decoration: BoxDecoration(
-                      color: GameTheme.blue,
-                      borderRadius: BorderRadius.circular(20),
-                    ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        Expanded(
-                          child: fitText(
-                            current.prompt,
-                            Theme.of(context).textTheme.headlineSmall?.copyWith(
-                              color: GameTheme.card,
-                            ),
-                          ),
-                        ),
-                        if (showHint)
-                          Expanded(
-                            child: fitText(
-                              current.hint,
-                              Theme.of(context).textTheme.bodyMedium?.copyWith(
-                                color: GameTheme.card,
-                              ),
-                            ),
-                          ),
-                      ],
+                    child: fitText(
+                      current.prompt,
+                      Theme.of(context).textTheme.headlineSmall?.copyWith(
+                        color: GameTheme.blue,
+                      ),
+                      textAlign: TextAlign.center,
                     ),
                   ),
                 ),
@@ -517,108 +625,6 @@ class _KhelkadamState extends State<Khelkadam> {
                     padding: EdgeInsets.only(bottom: gap),
                     child: answerTile(slot, i),
                   ),
-              if (resolved) ...[
-                SizedBox(
-                  height: compact ? 24 : 32,
-                  child: Semantics(
-                    liveRegion: true,
-                    child: Row(
-                      children: [
-                        Expanded(
-                          child: fitText(
-                            selected == current.correctIndex
-                                ? localized('Correct!', 'सही!', 'बरोबर!')
-                                : expired
-                                ? localized(
-                                    'Time’s Up',
-                                    'समय समाप्त',
-                                    'वेळ संपली',
-                                  )
-                                : localized(
-                                    'Wrong Answer',
-                                    'गलत जवाब',
-                                    'चुकीचे उत्तर',
-                                  ),
-                            Theme.of(context).textTheme.titleLarge,
-                          ),
-                        ),
-                        if (earnedStars > 0)
-                          Semantics(
-                            label: localized(
-                              'Stars earned: $earnedStars',
-                              'मिले सितारे: $earnedStars',
-                              'मिळालेले तारे: $earnedStars',
-                            ),
-                            excludeSemantics: true,
-                            child: Row(
-                              children: [
-                                for (var star = 0; star < 3; star++)
-                                  Icon(
-                                    star < earnedStars
-                                        ? Icons.star_rounded
-                                        : Icons.star_border_rounded,
-                                    color: const Color(0xff986000),
-                                    size: compact ? 20 : 24,
-                                  ),
-                              ],
-                            ),
-                          ),
-                      ],
-                    ),
-                  ),
-                ),
-                Row(
-                  children: [
-                    Expanded(
-                      child: FilledButton(
-                        style: FilledButton.styleFrom(
-                          fixedSize: Size.fromHeight(compact ? 42 : 52),
-                          minimumSize: Size.zero,
-                          padding: const EdgeInsets.symmetric(horizontal: 12),
-                        ),
-                        onPressed: () {
-                          final cleared = selected == current.correctIndex;
-                          if (cleared && level == levelCount) {
-                            leaveQuestion(toLevels: true);
-                            return;
-                          }
-                          if (cleared) level++;
-                          draw(data, retry: !cleared);
-                        },
-                        child: fitText(
-                          selected == current.correctIndex
-                              ? (level == levelCount
-                                    ? localized(
-                                        'Level Selector',
-                                        'स्तर चुनें',
-                                        'पातळी निवडा',
-                                      )
-                                    : localized(
-                                        'Next Level',
-                                        'अगला स्तर',
-                                        'पुढची पातळी',
-                                      ))
-                              : localized(
-                                  'Retry Level',
-                                  'स्तर फिर खेलें',
-                                  'पातळी पुन्हा खेळा',
-                                ),
-                          Theme.of(context).textTheme.labelLarge,
-                        ),
-                      ),
-                    ),
-                    IconButton(
-                      onPressed: () => leaveQuestion(toLevels: true),
-                      tooltip: localized(
-                        'Go back to Level Selector',
-                        'स्तर चयन पर वापस जाएँ',
-                        'पातळी निवडीवर परत जा',
-                      ),
-                      icon: const Icon(Icons.grid_view_rounded),
-                    ),
-                  ],
-                ),
-              ],
             ],
           );
         },
@@ -626,16 +632,17 @@ class _KhelkadamState extends State<Khelkadam> {
     ),
   );
 
-  Widget fitText(String text, TextStyle? style) => LayoutBuilder(
-    builder: (context, bounds) => FittedBox(
-      fit: BoxFit.scaleDown,
-      alignment: Alignment.centerLeft,
-      child: SizedBox(
-        width: bounds.maxWidth,
-        child: Text(text, style: style),
-      ),
-    ),
-  );
+  Widget fitText(String text, TextStyle? style, {TextAlign? textAlign}) =>
+      LayoutBuilder(
+        builder: (context, bounds) => FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: Alignment.centerLeft,
+          child: SizedBox(
+            width: bounds.maxWidth,
+            child: Text(text, style: style, textAlign: textAlign),
+          ),
+        ),
+      );
 
   Widget levelSelector(BuildContext context, QuestionBank bank) => SafeArea(
     top: false,
@@ -792,7 +799,105 @@ class _KhelkadamState extends State<Khelkadam> {
     ),
   );
 
-  Widget homeControls(BuildContext context) {
+  Widget homeControls(BuildContext context) => SafeArea(
+    child: Padding(
+      padding: const EdgeInsets.fromLTRB(16, 20, 16, 20),
+      child: Column(
+        children: [
+          DecoratedBox(
+            decoration: BoxDecoration(
+              color: GameTheme.card,
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
+              child: Text(
+                localized(
+                  'Hello, ${profile!.name}!',
+                  'नमस्ते, ${profile!.name}!',
+                  'नमस्कार, ${profile!.name}!',
+                ),
+                textAlign: TextAlign.center,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+                  color: const Color(0xff94401f),
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+            ),
+          ),
+          const Spacer(),
+          Row(
+            children: [
+              IconButton.filledTonal(
+                tooltip: soundLabel,
+                onPressed: toggleSound,
+                icon: Icon(soundIcon),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: FilledButton.icon(
+                  icon: const Icon(Icons.play_arrow_rounded, size: 28),
+                  onPressed: () {
+                    ScaffoldMessenger.of(context).removeCurrentSnackBar();
+                    setState(() => pickingLevel = true);
+                  },
+                  label: Text(
+                    localized('Start Game', 'खेल शुरू करें', 'खेळ सुरू करा'),
+                    textAlign: TextAlign.center,
+                  ),
+                ),
+              ),
+              const SizedBox(width: 12),
+              IconButton.filledTonal(
+                tooltip: localized('Achievements', 'उपलब्धियाँ', 'कामगिरी'),
+                icon: const Icon(Icons.emoji_events_outlined),
+                onPressed: () => Navigator.of(context).push(
+                  screenRoute(
+                    context,
+                    (_) =>
+                        AchievementsScreen(progress: progression, t: localized),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+    ),
+  );
+
+  void changeLanguage(int value) => setState(() {
+    language = value;
+    widget.store?.saveSetting('language', locales[value].languageCode);
+  });
+
+  Widget languageField(ValueChanged<int> onChanged) =>
+      DropdownButtonFormField<int>(
+        key: ValueKey(language),
+        initialValue: language,
+        decoration: InputDecoration(
+          labelText: localized('App language', 'ऐप की भाषा', 'ॲपची भाषा'),
+        ),
+        items: [
+          for (var i = 0; i < languages.length; i++)
+            DropdownMenuItem(
+              value: i,
+              child: Text(
+                languages[i],
+                style: TextStyle(
+                  fontFamily: i == 0 ? 'Nunito' : 'NotoSansDevanagari',
+                ),
+              ),
+            ),
+        ],
+        onChanged: (value) {
+          if (value != null) onChanged(value);
+        },
+      );
+
+  Widget settingsScreen(BuildContext context, StateSetter update) {
     Widget shortcut(IconData icon, String label, VoidCallback action) =>
         ListTile(
           leading: Icon(icon, size: 24, color: GameTheme.blue),
@@ -801,127 +906,79 @@ class _KhelkadamState extends State<Khelkadam> {
           onTap: action,
         );
     final store = widget.store;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        DecoratedBox(
-          decoration: BoxDecoration(
-            color: GameTheme.card.withValues(alpha: 0.96),
-            borderRadius: BorderRadius.circular(24),
-          ),
-          child: Padding(
-            padding: const EdgeInsets.all(20),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(localized('Settings', 'सेटिंग्स', 'सेटिंग्ज')),
+      ),
+      body: SafeArea(
+        child: ListView(
+          padding: const EdgeInsets.all(24),
+          children: [
+            languageField((value) {
+              changeLanguage(value);
+              update(() {});
+            }),
+            const SizedBox(height: 16),
+            Text(
+              localized(
+                'Choose your age group',
+                'अपना आयु समूह चुनें',
+                'तुमचा वयोगट निवडा',
+              ),
+            ),
+            Wrap(
+              spacing: 8,
               children: [
-                Text(
-                  localized(
-                    'Choose your age group',
-                    'अपना आयु समूह चुनें',
-                    'तुमचा वयोगट निवडा',
+                for (final ageGroup in AgeGroup.values)
+                  ChoiceChip(
+                    label: Text(ageGroup.assetValue),
+                    selected: group == ageGroup,
+                    onSelected: (_) {
+                      setState(() {
+                        group = ageGroup;
+                        levelPage = 0;
+                        store?.saveSetting('group', ageGroup.assetValue);
+                      });
+                      update(() {});
+                    },
                   ),
-                  style: Theme.of(context).textTheme.headlineSmall,
-                ),
-                const SizedBox(height: 12),
-                Wrap(
-                  spacing: 8,
-                  runSpacing: 8,
-                  children: [
-                    for (final ageGroup in AgeGroup.values)
-                      ChoiceChip(
-                        label: Text(ageGroup.assetValue),
-                        labelStyle: const TextStyle(fontSize: 18),
-                        selected: group == ageGroup,
-                        selectedColor: GameTheme.honey,
-                        side: const BorderSide(color: GameTheme.outline),
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 12,
-                          vertical: 12,
-                        ),
-                        onSelected: (_) => setState(() {
-                          group = ageGroup;
-                          levelPage = 0;
-                          store?.saveSetting('group', ageGroup.assetValue);
-                        }),
-                      ),
-                  ],
-                ),
-                const SizedBox(height: 16),
-                FilledButton.icon(
-                  icon: const Icon(Icons.play_arrow_rounded, size: 28),
-                  onPressed: () {
-                    ScaffoldMessenger.of(context).removeCurrentSnackBar();
-                    setState(() => pickingLevel = true);
-                  },
-                  label: Text(
-                    localized('Start Game', 'खेल शुरू करें', 'खेळ सुरू करा'),
-                  ),
-                ),
               ],
             ),
-          ),
-        ),
-        const SizedBox(height: 20),
-        Card(
-          child: Column(
-            children: [
+            if (store != null)
               shortcut(
-                Icons.emoji_events_outlined,
-                localized('Achievements', 'उपलब्धियाँ', 'कामगिरी'),
-                () {
-                  Navigator.of(context).push(
+                Icons.bar_chart,
+                localized('Parents Analysis', 'अभिभावक रिपोर्ट', 'पालक अहवाल'),
+                () async {
+                  await Navigator.of(context).push(
                     screenRoute(
                       context,
-                      (_) => AchievementsScreen(
-                        progress: progression,
-                        t: localized,
-                      ),
+                      (_) => ParentsScreen(store: store, translate: localized),
                     ),
                   );
-                },
-              ),
-              if (store != null)
-                shortcut(
-                  Icons.bar_chart,
-                  localized(
-                    'Parents Analysis',
-                    'अभिभावक रिपोर्ट',
-                    'पालक अहवाल',
-                  ),
-                  () async {
-                    await Navigator.of(context).push(
-                      screenRoute(
-                        context,
-                        (_) =>
-                            ParentsScreen(store: store, translate: localized),
-                      ),
+                  if (mounted) {
+                    setState(
+                      () => timerEnabled = store.setting('timer') != 'off',
                     );
-                    if (mounted) {
-                      setState(
-                        () => timerEnabled = store.setting('timer') != 'off',
-                      );
-                    }
-                  },
-                ),
-              shortcut(
-                Icons.privacy_tip_outlined,
-                localized('Privacy Policy', 'गोपनीयता नीति', 'गोपनीयता धोरण'),
-                () {
-                  Navigator.of(context).push(
-                    screenRoute(context, (_) => PrivacyScreen(t: localized)),
-                  );
+                  }
                 },
               ),
-              shortcut(
-                Icons.share_outlined,
-                localized('Share App', 'ऐप साझा करें', 'ॲप शेअर करा'),
-                () => showInvite(context, localized),
-              ),
-              soundButton(),
-            ],
-          ),
+            shortcut(
+              Icons.privacy_tip_outlined,
+              localized('Privacy Policy', 'गोपनीयता नीति', 'गोपनीयता धोरण'),
+              () {
+                Navigator.of(context).push(
+                  screenRoute(context, (_) => PrivacyScreen(t: localized)),
+                );
+              },
+            ),
+            shortcut(
+              Icons.share_outlined,
+              localized('Share App', 'ऐप साझा करें', 'ॲप शेअर करा'),
+              () => showInvite(context, localized),
+            ),
+          ],
         ),
-      ],
+      ),
     );
   }
 
@@ -939,14 +996,9 @@ class _KhelkadamState extends State<Khelkadam> {
       ? localized('Sound on', 'आवाज़ चालू', 'आवाज सुरू')
       : localized('Sound off', 'आवाज़ बंद', 'आवाज बंद');
 
-  Widget soundButton() => TextButton.icon(
-    onPressed: toggleSound,
-    icon: Icon(soundIcon),
-    label: Text(soundLabel),
-  );
-
   @override
   Widget build(BuildContext context) => MaterialApp(
+    navigatorKey: quizNavigator,
     debugShowCheckedModeBanner: false,
     locale: locales[language],
     supportedLocales: locales,
@@ -977,37 +1029,21 @@ class _KhelkadamState extends State<Khelkadam> {
             ),
           ),
           actions: [
-            PopupMenuButton<int>(
-              tooltip: localized('Change Language', 'भाषा बदलें', 'भाषा बदला'),
-              popUpAnimationStyle: MediaQuery.disableAnimationsOf(context)
-                  ? AnimationStyle.noAnimation
-                  : const AnimationStyle(
-                      curve: motionCurve,
-                      reverseCurve: motionCurve,
-                      duration: Duration(milliseconds: 180),
-                    ),
-              icon: const Icon(Icons.language),
-              onSelected: (value) => setState(() {
-                language = value;
-                widget.store?.saveSetting(
-                  'language',
-                  locales[value].languageCode,
-                );
-              }),
-              itemBuilder: (_) => [
-                for (var i = 0; i < languages.length; i++)
-                  CheckedPopupMenuItem(
-                    value: i,
-                    checked: language == i,
-                    child: Text(
-                      languages[i],
-                      style: TextStyle(
-                        fontFamily: i == 0 ? 'Nunito' : 'NotoSansDevanagari',
+            if (profile != null && question == null && !pickingLevel)
+              Builder(
+                builder: (context) => IconButton(
+                  tooltip: localized('Settings', 'सेटिंग्स', 'सेटिंग्ज'),
+                  icon: const Icon(Icons.settings_outlined),
+                  onPressed: () => Navigator.of(context).push(
+                    screenRoute(
+                      context,
+                      (_) => ScaffoldMessenger(
+                        child: StatefulBuilder(builder: settingsScreen),
                       ),
                     ),
                   ),
-              ],
-            ),
+                ),
+              ),
           ],
         ),
         body: FutureBuilder<QuestionBank>(
@@ -1087,6 +1123,8 @@ class _KhelkadamState extends State<Khelkadam> {
                           ? quizScreen(context, data, current, original, motion)
                           : pickingLevel
                           ? levelSelector(context, data)
+                          : profile != null
+                          ? homeControls(context)
                           : ListView(
                               padding: const EdgeInsets.all(24),
                               children: [
@@ -1245,6 +1283,8 @@ class _KhelkadamState extends State<Khelkadam> {
                                         setState(() => childAge = value!),
                                   ),
                                   const SizedBox(height: 16),
+                                  languageField(changeLanguage),
+                                  const SizedBox(height: 16),
                                   Text(
                                     localized(
                                       'Pick one answer. Tap the light bulb for a hint. Get it right to open the next level!',
@@ -1266,8 +1306,6 @@ class _KhelkadamState extends State<Khelkadam> {
                                       ),
                                     ),
                                   ),
-                                ] else ...[
-                                  homeControls(context),
                                 ],
                               ],
                             ),

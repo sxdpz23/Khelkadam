@@ -24,6 +24,7 @@ migrate_working_dir/
 /tmp/hf-translation/
 /tmp/translation-python/
 /tmp/ui-video-tools/
+/tmp/android-avd/
 /tmp/home-video-palette.png
 
 # IntelliJ related

@@ -17,7 +17,7 @@ fun signingValue(name: String): String = signingProperties.getProperty(name)
     ?: error("Missing ${name} in android/key.properties")
 
 android {
-    namespace = "com.khelkadam.khelkadam"
+    namespace = "com.sxdpz23.khelkadam"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -28,7 +28,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.khelkadam.khelkadam"
+        applicationId = "com.sxdpz23.khelkadam"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

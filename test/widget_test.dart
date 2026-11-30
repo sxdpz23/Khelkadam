@@ -33,6 +33,21 @@ void main() {
         (widget) => widget is Container && widget.key is ValueKey<int>,
       );
       final original = tester.widget(prompt).key;
+      final hintPanel = find.byKey(const ValueKey('quiz-hint'));
+      final timerBar = find.byType(LinearProgressIndicator);
+      await tester.tap(find.byTooltip('Hint'));
+      await tester.pumpAndSettle();
+      expect(
+        tester.getTopLeft(hintPanel).dy,
+        greaterThan(tester.getBottomLeft(timerBar).dy),
+      );
+      expect(
+        tester.getBottomLeft(hintPanel).dy,
+        lessThanOrEqualTo(tester.getTopLeft(prompt).dy),
+      );
+      await tester.tap(find.byTooltip('Hint'));
+      await tester.pumpAndSettle();
+      expect(hintPanel, findsNothing);
       timer.advance(const Duration(seconds: 20));
       await tester.pump(const Duration(milliseconds: 100));
       final countdown = find.byType(LinearProgressIndicator);
@@ -50,7 +65,9 @@ void main() {
       tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
       timer.advance(const Duration(seconds: 25));
       await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
       expect(find.text('Time’s Up'), findsOneWidget);
+      expect(find.text('Next Level'), findsNothing);
       expect(store.report(DateTime.now()).answered, 0);
       await tester.tap(find.text('Retry Level'));
       await tester.pumpAndSettle();
@@ -98,12 +115,25 @@ void main() {
       expect(find.byType(HomeVideo), findsNothing);
 
       Future<void> tapLabel(String label) async {
-        final item = find.text(label);
+        final text = find.text(label);
+        final item = text.evaluate().isEmpty ? find.byTooltip(label) : text;
         await tester.ensureVisible(item);
         await tester.tap(item);
         await tester.pumpAndSettle();
       }
 
+      final play = find.widgetWithText(FilledButton, 'Start Game');
+      final sound = find.byTooltip('Sound on');
+      final achievements = find.byTooltip('Achievements');
+      expect(tester.getCenter(play).dx, closeTo(215, 1));
+      expect(tester.getCenter(sound).dx, lessThan(tester.getCenter(play).dx));
+      expect(
+        tester.getCenter(achievements).dx,
+        greaterThan(tester.getCenter(play).dx),
+      );
+      expect(tester.getSize(play).height, greaterThanOrEqualTo(60));
+      expect(tester.getSize(sound).height, greaterThanOrEqualTo(48));
+      expect(tester.getSize(achievements).height, greaterThanOrEqualTo(48));
       await tapLabel('Sound on');
       expect(store.setting('sound'), 'off');
       await tapLabel('Achievements');
@@ -115,6 +145,7 @@ void main() {
       expect(achievementRoute.reverseTransitionDuration, Duration.zero);
       await tester.pageBack();
       await tester.pumpAndSettle();
+      await tapLabel('Settings');
       await tapLabel('Privacy Policy');
       expect(find.textContaining('Khelkadam works offline'), findsOneWidget);
       await tester.pageBack();
@@ -126,6 +157,8 @@ void main() {
       expect(find.text('Last 24 hours'), findsOneWidget);
       await tapLabel('Level timer');
       expect(store.setting('timer'), 'off');
+      await tester.pageBack();
+      await tester.pumpAndSettle();
       await tester.pageBack();
       await tester.pumpAndSettle();
       await tapLabel('Start Game');
@@ -167,6 +200,11 @@ void main() {
     await tester.pumpAndSettle();
     await tester.enterText(find.byType(TextField), 'Mira');
     await tester.pump();
+    expect(find.text('App language'), findsOneWidget);
+    expect(
+      tester.getTopLeft(find.text('App language')).dy,
+      greaterThan(tester.getTopLeft(find.text('Your age')).dy),
+    );
     await tester.tap(find.widgetWithText(FilledButton, 'Continue'));
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(FilledButton, '2'));
@@ -178,6 +216,7 @@ void main() {
     await tester.tap(find.widgetWithText(FilledButton, 'Let’s play'));
     await tester.pumpAndSettle();
     expect(store.readProfile(), (name: 'Mira', age: 3));
+    expect(find.text('Hello, Mira!'), findsOneWidget);
     expect(store.report(DateTime.now()).levels, 0);
     expect(store.readProgress().totalStars, 0);
   });
@@ -194,17 +233,18 @@ void main() {
       await Future<void>.delayed(const Duration(milliseconds: 100));
     });
     await tester.pumpAndSettle();
-    await tester.tap(find.byTooltip('Change Language'));
+    await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
-    await tester.tap(find.widgetWithText(CheckedPopupMenuItem<int>, 'मराठी'));
+    await tester.tap(find.byType(DropdownButton<int>));
     await tester.pumpAndSettle();
-    expect(
-      Localizations.localeOf(tester.element(find.text('खेळ सुरू करा'))),
-      const Locale('mr'),
-    );
-    await tester.tap(find.byTooltip('भाषा बदला'));
+    await tester.tap(find.text('मराठी').last);
     await tester.pumpAndSettle();
-    await tester.tap(find.widgetWithText(CheckedPopupMenuItem<int>, 'हिन्दी'));
+    expect(find.text('सेटिंग्ज'), findsOneWidget);
+    await tester.tap(find.byType(DropdownButton<int>));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('हिन्दी').last);
+    await tester.pumpAndSettle();
+    await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();
     expect(
       Localizations.localeOf(tester.element(find.text('खेल शुरू करें'))),
@@ -256,6 +296,7 @@ void main() {
     );
     await tester.pumpAndSettle();
     final dialog = find.byType(AlertDialog);
+    expect(find.text('अगला स्तर'), findsNothing);
     await tester.tap(
       find.descendant(of: dialog, matching: find.byType(FilledButton)),
     );
@@ -270,6 +311,29 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('सही!'), findsOneWidget);
     expect(find.bySemanticsLabel(RegExp('मिले सितारे: [1-3]')), findsOneWidget);
+    tester.view.physicalSize = const Size(640, 360);
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(find.text('अगला स्तर').hitTestable(), findsOneWidget);
+    tester.platformDispatcher.clearTextScaleFactorTestValue();
+    tester.view.physicalSize = const Size(390, 844);
+    await tester.pumpAndSettle();
+    expect(find.text('स्तर फिर खेलें'), findsNothing);
+    final next = find.widgetWithText(FilledButton, 'अगला स्तर');
+    final selector = find.widgetWithText(TextButton, 'स्तर चयन पर वापस जाएँ');
+    expect(tester.getCenter(selector).dx, lessThan(tester.getCenter(next).dx));
+    expect(
+      tester.getCenter(selector).dy,
+      closeTo(tester.getCenter(next).dy, 1),
+    );
+    await tester.tap(next);
+    await tester.pumpAndSettle();
+    expect(dialog, findsNothing);
+    expect(
+      (tester.widget(prompt).key as ValueKey<int>).value,
+      isNot(questionId),
+    );
     tester.view.physicalSize = const Size(320, 568);
     tester.platformDispatcher.textScaleFactorTestValue = 2;
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
